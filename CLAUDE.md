@@ -13,6 +13,10 @@ André pide los cambios desde el chat; Claude los hace aquí y los sube.
 
 El contenido vive en archivos de datos; las páginas HTML se generan con un script.
 
+Páginas: portada (`/`: presentación + novedades; el contacto va en el pie de todas las
+páginas), `/research/` (líneas + publicaciones destacadas), `/publications/` (lista completa),
+`/teaching/`, `/book/`, `/projects/` (proyectos + archivo IIOA) y `/outreach/`.
+
 | Para cambiar…                         | Edita                          |
 |---------------------------------------|--------------------------------|
 | Nombre, bio, email, perfiles, cargos  | `src/data/site.yml`            |
@@ -44,7 +48,7 @@ Cada archivo `.yml` explica sus campos en los comentarios del principio.
    GitHub Pages publica en uno o dos minutos.
 5. Dile a André qué cambiaste.
 
-Nunca edites a mano `index.html`, `publications/index.html`, `teaching/index.html`, `404.html`
+Nunca edites a mano los `index.html` (de la raíz y de cada carpeta de sección), `404.html`
 ni `sitemap.xml`: se sobrescriben al generar.
 
 ## Cuándo subir directamente y cuándo enseñar antes
@@ -71,6 +75,11 @@ ni `sitemap.xml`: se sobrescriben al generar.
   `materials:` de esa asignatura en `teaching.yml`. Licencia CC BY-NC 4.0 (ver `LICENSE.md`).
   Si André no lo indica, añade en la portada del PDF la línea «© André Carrascal-Incera ·
   CC BY-NC 4.0 · andrecarrascal.github.io».
+- **Repositorios de asignaturas (modelo de E. Tranos, github.com/etranos):** cada asignatura
+  tiene su propio repositorio público, hecho con Quarto (fuentes en `src/` o en la raíz,
+  web generada en `docs/`), publicado en `https://andrecarrascal.github.io/<repositorio>/`,
+  con licencia CC BY-NC 4.0 y una *release* por curso (con Zenodo da un DOI citable). En
+  `teaching.yml` pon `website:` y `repo:` para que la página Teaching enlace a ella.
 - **Código y datos de artículos:** cada artículo va en su propio repositorio de GitHub, conectado
   a Zenodo para tener DOI. Cuando exista, pon `code: 10.5281/zenodo.NNNN` en la publicación.
 
@@ -83,5 +92,9 @@ ni `sitemap.xml`: se sobrescriben al generar.
   informes (Observatorio REGIOlab Nº 73 y 79, C_InnovA Nº 01, 08, 10, 13), de la página del
   archivo IIOA y del catálogo de la exposición.
 - Diapositivas de la conferencia de Neiva (solo si André quiere publicarlas).
-- Materiales de las asignaturas 2026–27.
+- Materiales de las asignaturas 2026–27. Primero: repositorio de Análisis Económico del
+  Turismo (piloto); el curso siguiente, el resto de asignaturas.
+- Ideas de cursos abiertos: programación lineal con simulación micro y macro; introducción
+  al análisis input-output y multirregional (puede ser el libro online, con Quarto).
+- README de perfil de GitHub (repositorio `AndreCarrascal/AndreCarrascal`).
 - Aviso y botón en la web antigua de Google Sites apuntando a la nueva (lo hace André).

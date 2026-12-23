@@ -3,7 +3,7 @@
 
 Usage (from the repository root):
     pip install -r src/requirements.txt
-    python3 src/build.py          # writes index.html, publications/, teaching/, 404.html, sitemap.xml
+    python3 src/build.py          # writes index.html, the section pages, 404.html, sitemap.xml
 
 The generated HTML files are committed to the repository: GitHub Pages serves them as they are
 (.nojekyll turns off GitHub's own Jekyll build).
@@ -128,12 +128,12 @@ person = {
 }
 
 nav = [
-    {"key": "research", "text": "Research", "href": "/#research"},
+    {"key": "research", "text": "Research", "href": "/research/"},
     {"key": "publications", "text": "Publications", "href": "/publications/"},
     {"key": "teaching", "text": "Teaching", "href": "/teaching/"},
-    {"key": "book", "text": "Book", "href": "/#book"},
-    {"key": "projects", "text": "Projects", "href": "/#projects"},
-    {"key": "outreach", "text": "Outreach", "href": "/#outreach"},
+    {"key": "book", "text": "Book", "href": "/book/"},
+    {"key": "projects", "text": "Projects", "href": "/projects/"},
+    {"key": "outreach", "text": "Outreach", "href": "/outreach/"},
 ]
 if site.get("cv"):
     nav.append({"key": "cv", "text": "CV", "href": site["cv"]})
@@ -176,16 +176,21 @@ def render(template, out, path, current=None, **ctx):
 
 print("Building site …")
 render("index.html", "index.html", "/", current="home",
-       news_cards=news_cards, news_rows=news_rows, research=research, home_pubs=home_pubs,
-       pub_count=len(pubs), book=book, teaching=teaching, archive=archive, projects=projects,
-       outreach=outreach, matrix_svg=matrix_svg(), person_json=json.dumps(person, ensure_ascii=False))
+       news_cards=news_cards, news_rows=news_rows,
+       person_json=json.dumps(person, ensure_ascii=False))
+render("research.html", "research/index.html", "/research/", current="research",
+       research=research, home_pubs=home_pubs, pub_count=len(pubs))
 render("publications.html", "publications/index.html", "/publications/", current="publications",
        groups=groups)
 render("teaching.html", "teaching/index.html", "/teaching/", current="teaching", teaching=teaching)
+render("book.html", "book/index.html", "/book/", current="book", book=book, matrix_svg=matrix_svg())
+render("projects.html", "projects/index.html", "/projects/", current="projects",
+       projects=projects, archive=archive)
+render("outreach.html", "outreach/index.html", "/outreach/", current="outreach", outreach=outreach)
 render("404.html", "404.html", "/404.html")
 
 today = datetime.date.today().isoformat()
-urls = ["/", "/publications/", "/teaching/"]
+urls = ["/", "/research/", "/publications/", "/teaching/", "/book/", "/projects/", "/outreach/"]
 sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 sitemap += [f"  <url><loc>{site['url']}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls]

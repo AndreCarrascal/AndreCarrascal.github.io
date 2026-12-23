@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% from "macros.html" import page_head %}
+{% block title %}Outreach and media · {{ site.name }}{% endblock %}
+{% block description %}Talks, reports, blogs and media appearances by {{ site.name }}.{% endblock %}
+{% block main %}
+{{ page_head('Outreach', 'Outreach and media', 'Talks, policy reports, blogs and media: research for audiences beyond academia.') }}
+
+<section style="padding-bottom:88px">
+<div class="wrap">
+{%- set f = outreach.feature %}
+<div class="feature">
+<figure>
+<img src="/assets/img/{{ f.image }}" alt="{{ f.alt }}" width="{{ img[f.image].w }}" height="{{ img[f.image].h }}">
+<figcaption>{{ f.caption }}</figcaption>
+</figure>
+<div class="text">
+<p class="eyebrow">{{ f.label }}</p>
+<h2 class="feature-h"{% if f.lang %} lang="{{ f.lang }}"{% endif %}>{{ f.title }}</h2>
+<p>{{ f.text }}</p>
+{%- if f.url %}<a class="more" href="{{ f.url }}">{{ f.link_text }} →</a>{% endif %}
+</div>
+</div>
+<div class="orows">
+{%- for r in outreach.rows %}
+<div class="orow"><span class="kind">{{ r.kind }}</span><p>{{ r.text|safe }}{% if r.url %} · <a href="{{ r.url }}">{{ r.link_text or 'Link' }}</a>{% endif %}</p>
+{%- if r.image %}<img src="/assets/img/{{ r.image }}" alt="{{ r.alt }}" width="{{ img[r.image].w }}" height="{{ img[r.image].h }}" loading="lazy">{% endif %}</div>
+{%- endfor %}
+</div>
+</div>
+</section>
+{% endblock %}

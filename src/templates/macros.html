@@ -23,3 +23,15 @@
 {%- endif %}
 </div>
 {%- endmacro %}
+
+{% macro page_head(eyebrow, title, lead=None) -%}
+<section class="page-head">
+<div class="wrap">
+<p class="eyebrow">{{ eyebrow }}</p>
+<h1>{{ title }}</h1>
+{%- if lead %}
+<p class="lead">{{ lead|safe }}</p>
+{%- endif %}
+</div>
+</section>
+{%- endmacro %}

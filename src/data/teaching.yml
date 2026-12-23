@@ -1,6 +1,8 @@
 # Teaching. "slug" is the anchor on the Teaching page (and the folder name for materials:
 # teaching/<slug>/). Materials are listed under each course; leave "materials" empty until
 # there is something to share.
+# "website" / "repo": the course's own site and GitHub repository, when it has one
+# (e.g. website: https://andrecarrascal.github.io/analisis-economico-turismo/).
 year: 2026–27
 intro: >-
   My courses in 2026–27. Slides, problem sets and readings are free to reuse with credit under

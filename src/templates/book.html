@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}{{ book.title }} · {{ site.name }}{% endblock %}
+{% block description %}{{ book.text }}{% endblock %}
+{% block main %}
+<section class="book" aria-labelledby="book-h">
+<div class="wrap">
+<div class="text">
+<p class="eyebrow">{{ book.label }}</p>
+<h1 id="book-h">{{ book.title }}</h1>
+<p class="desc">{{ book.text }}</p>
+<ol class="chapters">
+{%- for c in book.chapters %}
+<li><span class="n">{{ '%02d' % loop.index }}</span>{{ c }}</li>
+{%- endfor %}
+</ol>
+<p class="note">{{ book.note }}</p>
+</div>
+<div class="art" aria-hidden="true">{{ matrix_svg|safe }}</div>
+</div>
+</section>
+
+<section class="section">
+<div class="wrap">
+<div class="two-col" style="margin-top:0;padding-top:0;border-top:0">
+<div>
+<h2 class="label">From the archive</h2>
+<p style="font-size:16px;line-height:1.65">The book draws on the IIOA Historical Archive, now at the University of Oviedo: Leontief's papers, official input–output tables from more than thirty countries and the full run of <em>Economic Systems Research</em>.</p>
+<a class="more" href="/projects/#archive">About the archive →</a>
+</div>
+<div>
+<h2 class="label">Open by design</h2>
+<p style="font-size:16px;line-height:1.65">Every chapter will be free to read online, with the code and data behind its figures on GitHub, so students can reproduce and extend each example.</p>
+<a class="more" href="https://github.com/AndreCarrascal">GitHub →</a>
+</div>
+</div>
+</div>
+</section>
+{% endblock %}

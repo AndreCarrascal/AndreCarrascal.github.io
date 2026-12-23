@@ -5,7 +5,7 @@
 <section class="page-head">
 <div class="wrap">
 <p class="eyebrow">Teaching · {{ teaching.year }}</p>
-<h1 style="margin-top:10px">Teaching</h1>
+<h1>Teaching</h1>
 <p class="lead">{{ teaching.intro }}</p>
 </div>
 </section>
@@ -15,13 +15,19 @@
 <div class="course-block" id="{{ c.slug }}">
 <h2>{{ c.name }}</h2>
 <p class="sub">{% if c.name_es %}<span lang="es">{{ c.name_es }}</span> · {% endif %}{{ c.programme }}{% if c.role %} · {{ c.role }}{% endif %}</p>
+{%- if c.website or c.repo %}
+<div class="course-links">
+{%- if c.website %}<a class="btn primary" href="{{ c.website }}">Course website →</a>{% endif %}
+{%- if c.repo %}<a class="btn" href="{{ c.repo }}">Materials on GitHub</a>{% endif %}
+</div>
+{%- endif %}
 {%- if c.materials %}
 <ul class="materials">
 {%- for m in c.materials %}
 <li><span class="kind">{{ m.kind or 'File' }}</span><a href="{{ m.file }}">{{ m.title }}</a></li>
 {%- endfor %}
 </ul>
-{%- else %}
+{%- elif not c.website %}
 <span class="empty">Materials coming soon</span>
 {%- endif %}
 </div>
