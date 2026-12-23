@@ -16,8 +16,8 @@ El contenido vive en archivos de datos; las páginas HTML se generan con un scri
 Páginas (en el orden del menú): portada (`/`: presentación + novedades; el contacto va en el
 pie de todas las páginas), `/research/` (líneas + publicaciones destacadas), `/publications/`
 (cifras de Google Scholar en `metrics.yml`, filtros por línea y lista por años; cada
-publicación lleva `lines:`), `/projects/` (proyectos + archivo IIOA), `/teaching/`, `/book/` y
-`/outreach/`.
+publicación lleva `lines:`), `/projects/` (proyectos), `/teaching/`, `/book/` y `/outreach/` (archivo IIOA arriba, como
+trabajo para la sociedad; luego charlas, informes y medios).
 
 | Para cambiar…                         | Edita                          |
 |---------------------------------------|--------------------------------|

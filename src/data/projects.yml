@@ -1,10 +1,18 @@
+# Fields: name, text (optional), meta, url (optional: the name becomes a link). Newest first.
 ongoing:
+  - name: Economic, regional and social determinants of emissions
+    text: >-
+      What drives greenhouse gas emissions across regions, and how effective and fair climate
+      policies are in the twin green and digital transition
+    meta: Spanish Research Agency (PID2025-174120OB-I00), led by the Universitat Autònoma de Barcelona · since 2026 · team member
   - name: ISABEL
     text: Minimise costs and maximise benefits in Europe's transitioning regional labour markets
     meta: Horizon Europe · 2025–2027 · team member
+    url: https://isabelproject.eu/
   - name: Cátedra C_InnovA
     text: Measuring research and innovation in Asturias and its economic impact
     meta: Government of Asturias (Sekuens) · since 2021 · team member
+    url: https://www.cinnova.es/es/
 recent:
   - name: "DISCREG: discrepancies in the FIGARO-REG regional tables"
     meta: European Commission, JRC · 2024–2025

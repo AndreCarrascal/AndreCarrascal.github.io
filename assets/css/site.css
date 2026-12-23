@@ -203,6 +203,7 @@ figcaption{font-size:13px;line-height:1.5;color:var(--muted)}
 .split h2{font-size:34px;font-weight:700;line-height:1.15;letter-spacing:-.02em}
 .split .text > p:not(.eyebrow){font-size:16px;line-height:1.65}
 .links{display:flex;flex-wrap:wrap;gap:0 24px}
+.press{font-size:14px;color:var(--muted)}
 
 /* Projects */
 .proj-cols{display:flex;flex-wrap:wrap;gap:32px 48px;margin-top:32px}

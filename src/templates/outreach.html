@@ -1,12 +1,34 @@
 {% extends "base.html" %}
 {% from "macros.html" import page_head %}
 {% block title %}Outreach and media · {{ site.name }}{% endblock %}
-{% block description %}Talks, reports, blogs and media appearances by {{ site.name }}.{% endblock %}
+{% block description %}The IIOA Historical Archive in Oviedo, talks, reports, blogs and media appearances by {{ site.name }}.{% endblock %}
 {% block main %}
-{{ page_head('Outreach', 'Outreach and media', 'Talks, policy reports, blogs and media: research for audiences beyond academia.') }}
+{{ page_head('Outreach', 'Outreach and media', 'Research for audiences beyond academia: the IIOA Historical Archive, talks, policy reports, blogs and media.') }}
 
-<section style="padding-bottom:88px">
+<section class="section" id="archive" style="padding-top:24px" aria-labelledby="archive-h">
+<div class="wrap split">
+<figure>
+<img src="/assets/img/{{ archive.image }}" alt="{{ archive.alt }}" width="{{ img[archive.image].w }}" height="{{ img[archive.image].h }}" loading="lazy">
+<figcaption>{{ archive.caption }}</figcaption>
+</figure>
+<div class="text">
+<p class="eyebrow">{{ archive.label }}</p>
+<h2 id="archive-h">{{ archive.title }}</h2>
+<p>{{ archive.text|safe }}</p>
+{%- set alinks = archive.links|selectattr('url')|list %}
+{%- if alinks %}
+<div class="links">{% for l in alinks %}<a class="more" href="{{ l.url }}">{{ l.text }} →</a>{% endfor %}</div>
+{%- endif %}
+{%- if archive.press %}
+<p class="press">In the press: {% for l in archive.press %}<a href="{{ l.url }}">{{ l.text }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+{%- endif %}
+</div>
+</div>
+</section>
+
+<section class="section alt" aria-labelledby="talks-h">
 <div class="wrap">
+<h2 class="h2" id="talks-h">Talks, reports and media</h2>
 {%- set f = outreach.feature %}
 <div class="feature">
 <figure>

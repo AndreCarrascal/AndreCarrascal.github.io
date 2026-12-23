@@ -196,9 +196,9 @@ render("publications.html", "publications/index.html", "/publications/", current
        groups=groups, years=years, filters=filters, metrics=metrics, pub_count=len(pubs))
 render("teaching.html", "teaching/index.html", "/teaching/", current="teaching", teaching=teaching)
 render("book.html", "book/index.html", "/book/", current="book", book=book, matrix_svg=matrix_svg())
-render("projects.html", "projects/index.html", "/projects/", current="projects",
-       projects=projects, archive=archive)
-render("outreach.html", "outreach/index.html", "/outreach/", current="outreach", outreach=outreach)
+render("projects.html", "projects/index.html", "/projects/", current="projects", projects=projects)
+render("outreach.html", "outreach/index.html", "/outreach/", current="outreach", outreach=outreach,
+       archive=archive)
 render("404.html", "404.html", "/404.html")
 
 today = datetime.date.today().isoformat()

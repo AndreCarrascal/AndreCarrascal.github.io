@@ -16,5 +16,11 @@ alt: >-
 caption: "Opening of the exhibition, 29 June 2026. Photo: Marcial Gómez Martín, University of Oviedo."
 # Links appear only when they have a url.
 links:
-  - {text: About the archive, url: ""}
-  - {text: Exhibition catalogue (PDF), url: ""}
+  - {text: About the archive and exhibition guide (IIOA), url: "https://www.iioa.org/iioa_archives/iioa_archives.html"}
+  - {text: Opening of the exhibition, url: "https://econo.uniovi.es/eventos/-/asset_publisher/UH5g/content/input-output?redirect=%2Finicio"}
+# Press and other coverage, shown as a short line of links.
+press:
+  - {text: La Nueva España, url: "https://www.lne.es/asturias/2026/06/29/funciona-economia-economicas-cierra-actos-131945265.html"}
+  - {text: La Voz de Asturias, url: "https://www.lavozdeasturias.es/noticia/asturias/2026/06/26/universidad-oviedo-exhibe-muestra-piezas-internacionales-sobre-economia-moderna/00031782470349325333406.htm"}
+  - {text: SHAIO, url: "https://www.shaio.es/exposicion-la-arquitectura-de-las-economias-85-anos-de-analisis-input-output-1941-2026/"}
+  - {text: IIOA on LinkedIn, url: "https://www.linkedin.com/posts/iioa_oviedo-one-of-the-european-centers-of-input-output-activity-7477653282316865537-4hfp"}

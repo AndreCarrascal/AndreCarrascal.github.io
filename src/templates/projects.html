@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "macros.html" import page_head %}
 {% block title %}Projects · {{ site.name }}{% endblock %}
-{% block description %}Research projects of {{ site.name }}, and the IIOA Historical Archive at the University of Oviedo.{% endblock %}
+{% block description %}Research projects of {{ site.name }}: Horizon Europe, Spanish Research Agency, ESRC and regional projects.{% endblock %}
 {% block main %}
 {{ page_head('Research', 'Projects') }}
 
@@ -12,7 +12,7 @@
 <h2 class="label">Ongoing</h2>
 {%- for p in projects.ongoing %}
 <div class="proj">
-<p class="name">{{ p.name }}</p>
+<p class="name">{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</p>
 <p class="text">{{ p.text }}</p>
 <p class="meta">{{ p.meta }}</p>
 </div>
@@ -21,7 +21,7 @@
 <div>
 <h2 class="label">Recent</h2>
 {%- for p in projects.recent %}
-<div class="proj small"><p class="name">{{ p.name }}</p><p class="meta">{{ p.meta }}</p></div>
+<div class="proj small"><p class="name">{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</p><p class="meta">{{ p.meta }}</p></div>
 {%- endfor %}
 </div>
 </div>
@@ -29,21 +29,4 @@
 </div>
 </section>
 
-<section class="section alt" id="archive" aria-labelledby="archive-h">
-<div class="wrap split">
-<figure>
-<img src="/assets/img/{{ archive.image }}" alt="{{ archive.alt }}" width="{{ img[archive.image].w }}" height="{{ img[archive.image].h }}" loading="lazy">
-<figcaption>{{ archive.caption }}</figcaption>
-</figure>
-<div class="text">
-<p class="eyebrow">{{ archive.label }}</p>
-<h2 id="archive-h">{{ archive.title }}</h2>
-<p>{{ archive.text|safe }}</p>
-{%- set alinks = archive.links|selectattr('url')|list %}
-{%- if alinks %}
-<div class="links">{% for l in alinks %}<a class="more" href="{{ l.url }}">{{ l.text }} →</a>{% endfor %}</div>
-{%- endif %}
-</div>
-</div>
-</section>
 {% endblock %}
