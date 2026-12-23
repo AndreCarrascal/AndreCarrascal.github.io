@@ -13,8 +13,8 @@ feature:
     Network diagram of the Asturian economy in 2021: industries drawn as circles coloured by
     sector and joined by their input–output flows
   caption: Input–output network of the Asturian economy, 2021, from SADEI tables.
-  url: ""
-  link_text: Read the report
+  url: /assets/docs/regiolab-observatorio-79.pdf
+  link_text: Read the report (PDF, in Spanish)
 
 rows:
   - kind: Keynote
@@ -43,19 +43,23 @@ rows:
       Financial Times, The Guardian and The Conversation.
   - kind: Observatory
     text: >-
-      REGIOlab Regional Observatory: Nº 73 <span lang="es">“La concentración espacial de la
-      producción en Asturias: una perspectiva de las últimas 4 décadas”</span> (2024) and Nº 79
-      <span lang="es">“La transformación del tejido productivo asturiano (1995–2021): una
-      perspectiva de redes”</span> (2026)
+      <a href="https://www.regiolab.es/observatorio/">REGIOlab Regional Observatory</a>:
+      Nº 73 <a href="/assets/docs/regiolab-observatorio-73.pdf" lang="es">“La concentración espacial de la
+      producción en Asturias: una perspectiva de las últimas 4 décadas”</a> (2024) and Nº 79
+      <a href="/assets/docs/regiolab-observatorio-79.pdf" lang="es">“La transformación del tejido productivo
+      asturiano (1995–2021): una perspectiva de redes”</a> (2026). PDF, in Spanish.
   - kind: Reports
     text: >-
-      Cátedra C_InnovA reports Nº 01, 08, 10 and 13: the Asturian economy and its smart
-      specialisation strategy, the impact and fiscal return of public R&amp;D support, and the
-      transformation of the region's productive structure (2026). With press and TV coverage.
+      Cátedra C_InnovA reports (PDF, in Spanish):
+      <a href="/assets/docs/cinnova-informe-13-2026.pdf">Nº 13 (2026)</a>, the transformation of the Asturian productive structure and its smart specialisation strategy;
+      <a href="/assets/docs/cinnova-informe-10-2024.pdf">Nº 10 (2024)</a>, impact and fiscal return of public R&amp;D support;
+      <a href="/assets/docs/cinnova-informe-08-2023.pdf">Nº 08 (2023)</a>, short- and long-term impact of public R&amp;D support;
+      <a href="/assets/docs/cinnova-informe-01-2020.pdf">Nº 01 (2020)</a>, sectoral analysis for a regional smart specialisation strategy.
+      With press and TV coverage.
   - kind: Blog
     text: >-
-      <span lang="es">“Impacto a corto plazo de la I+D+i: una aproximación para el caso de
-      Asturias”</span>, <em lang="es">La riqueza de las regiones</em> (ABC and AECR), 2024
+      <a href="https://aecr.org/es/impacto-a-corto-plazo-de-la-idi-una-aproximacion-para-el-caso-de-asturias/" lang="es">“Impacto a corto plazo de la I+D+i: una aproximación para el caso de
+      Asturias”</a>, <em lang="es">La riqueza de las regiones</em> (ABC and AECR), 2024
   - kind: TV
     text: Interviews on TPA about Mario Draghi's visit to the Faculty of Economics and Business
   - kind: Birmingham

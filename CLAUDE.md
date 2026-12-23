@@ -79,6 +79,8 @@ ni `sitemap.xml`: se sobrescriben al generar.
   usa `url`; si no hay ninguno, déjalo sin enlace. Para que salga en la portada, pon `home:` con
   su posición.
 - **Noticias:** la más reciente arriba. Las cuatro primeras con foto salen como tarjetas.
+- **Docencia por titulación:** `experience` en `teaching.yml` (de su historial docente). Al empezar
+  cada curso, añade las asignaturas nuevas ahí y en `courses`.
 - **Materiales docentes:** PDF en `teaching/<slug-de-la-asignatura>/` y una entrada en
   `materials:` de esa asignatura en `teaching.yml`. Licencia CC BY-NC 4.0 (ver `LICENSE.md`).
   Si André no lo indica, añade en la portada del PDF la línea «© André Carrascal-Incera ·
@@ -99,9 +101,8 @@ ni `sitemap.xml`: se sobrescriben al generar.
 - Libro/curso online de introducción al input-output y multirregional: irá en su propio
   repositorio y se enlazará desde `own_courses` en Teaching (no hay página Book; `book.yml` es
   solo un borrador).
-- DOI del artículo de *Humanities and Social Sciences Communications* (2026) y enlaces de los
-  informes (Observatorio REGIOlab Nº 73 y 79, C_InnovA Nº 01, 08, 10, 13), de la página del
-  archivo IIOA y del catálogo de la exposición.
+- DOI del artículo de *Humanities and Social Sciences Communications* (2026) y enlaces a las
+  entrevistas en TPA. (Los observatorios y los informes C_InnovA están en `assets/docs/`.)
 - Diapositivas de la conferencia de Neiva (solo si André quiere publicarlas).
 - Materiales de las asignaturas 2026–27. Primero: repositorio de Análisis Económico del
   Turismo (piloto); el curso siguiente, el resto de asignaturas.

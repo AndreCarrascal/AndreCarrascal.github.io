@@ -28,14 +28,25 @@ courses:
 # Example of a material entry, for later:
 #   materials:
 #     - {title: "Topic 1. The labour market", file: /teaching/labour-economics/topic-1.pdf, kind: Slides}
-# Courses taught in earlier years (not the current ones above).
-previous:
-  - where: University of Oviedo
-    years: 2020–2026
-    courses: Introduction to Macroeconomics; Introduction to Microeconomics; Introduction to Economics; Economic Analysis for Business
-  - where: University of Santiago de Compostela
+# All teaching so far, by university and degree (academic years in brackets; 2020–22 means
+# 2020–21 and 2021–22). From André's teaching record.
+experience:
+  - university: University of Oviedo
+    years: since 2020
+    degrees:
+      - {degree: BSc Labour Relations and Human Resources, courses: "Labour Economics (since 2022–23, course coordinator)"}
+      - {degree: BSc Tourism, courses: "Economic Analysis of Tourism (since 2025–26, course coordinator); Introduction to Economics (2021–23)"}
+      - {degree: "MSc in Economics: Instruments of Economic Analysis", courses: "Microeconomics (since 2023–24)"}
+      - {degree: BSc Business Administration, courses: "Introduction to Macroeconomics (2020–22, 2025–26)"}
+      - {degree: BSc Economics, courses: "Introduction to Macroeconomics (2020–22, 2025–26; partly taught in English)"}
+      - {degree: Double degree in Business Administration and Law, courses: "Introduction to Microeconomics (2020–21); Economic Analysis for Business (2022–23); Introduction to Macroeconomics (2023–25)"}
+      - {degree: BSc Commerce and Marketing, courses: "Introduction to Macroeconomics (2020–21)"}
+      - {degree: BSc Social Work, courses: "Introduction to Economics (2021–23)"}
+  - university: University of Santiago de Compostela
     years: 2011–2018
-    courses: Microeconomics II; Labour Economics; Principles of Economics
+    degrees:
+      - {degree: BSc Labour Relations and Human Resources, courses: "Labour Economics; Economics (2017–18)"}
+      - {degree: BSc Business Administration, courses: "Microeconomics II (2011–12)"}
 
 # Courses of André's own outside his university subjects (short courses, open courses).
 # Newest first. When one gets its own website or GitHub repository, add website: and/or repo:

@@ -33,11 +33,16 @@
 </div>
 {%- endfor %}
 
-{%- if teaching.previous %}
-<div class="previous">
-<h2 class="label">Previously taught</h2>
-{%- for p in teaching.previous %}
-<p class="plain-list"><strong style="font-weight:600;color:var(--ink)">{{ p.where }}</strong> <span class="mono" style="font-size:13px;color:var(--muted)">{{ p.years }}</span><br>{{ p.courses }}</p>
+{%- if teaching.experience %}
+<div class="previous" id="experience">
+<h2 class="label">Teaching experience by degree</h2>
+{%- for u in teaching.experience %}
+<div class="uni">
+<p class="uni-name">{{ u.university }} <span class="mono">{{ u.years }}</span></p>
+{%- for d in u.degrees %}
+<div class="deg"><span class="deg-name">{{ d.degree }}</span><span class="deg-courses">{{ d.courses }}</span></div>
+{%- endfor %}
+</div>
 {%- endfor %}
 </div>
 {%- endif %}

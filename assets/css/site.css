@@ -193,6 +193,14 @@ a.badge:hover{text-decoration:underline}
 .empty{margin-top:14px;display:inline-block;font-family:var(--mono);font-size:12px;line-height:16px;padding:6px 9px;border-radius:6px;border:1px dashed #9AA6B3;color:var(--muted)}
 .previous{margin-top:8px;padding-top:28px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
 .previous .label{margin-bottom:0}
+.uni{margin-top:6px}
+.uni-name{font-size:16px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.uni-name .mono{font-size:13px;font-weight:400;color:var(--muted);margin-left:6px}
+.deg{display:flex;flex-wrap:wrap;gap:2px 24px;padding:9px 0;border-top:1px solid var(--line-soft);font-size:15px;line-height:1.5}
+.deg:last-child{border-bottom:1px solid var(--line-soft)}
+.deg-name{flex:0 0 300px;color:var(--ink)}
+.deg-courses{flex:1 1 360px;color:var(--body)}
+@media (max-width:720px){.deg-name{flex-basis:100%;font-weight:500}}
 .own{margin-top:48px;padding-top:40px;border-top:1px solid var(--line)}
 .supervision{margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
 .supervision p{max-width:860px}
