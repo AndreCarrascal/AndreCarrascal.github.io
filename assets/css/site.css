@@ -62,7 +62,7 @@ p{margin:0}
   .nav{width:calc(100% + 40px);margin:0 -20px;padding:0 20px}}
 
 /* Hero */
-.hero .wrap{padding-top:72px;padding-bottom:80px;display:flex;flex-wrap:wrap-reverse;align-items:center;gap:56px}
+.hero .wrap{padding-top:72px;padding-bottom:80px;display:flex;flex-wrap:wrap-reverse;align-items:center;gap:40px 72px}
 .hero-text{flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:22px}
 .hero h1{font-size:clamp(40px,5vw,60px);font-weight:700;line-height:1.04;letter-spacing:-.03em}
 .hero .role{font-size:17px;font-weight:500;line-height:1.5;color:var(--ink)}
@@ -75,10 +75,10 @@ p{margin:0}
 .btn svg{flex:none}
 .profiles{display:flex;flex-wrap:wrap;gap:0 20px;font-family:var(--mono);font-size:14px}
 .profiles a{line-height:20px;padding:12px 0}
-.portrait{flex:0 1 380px;min-width:0;position:relative;padding:0 18px 18px 0}
-.portrait::before{content:"";position:absolute;top:18px;left:18px;right:0;bottom:0;border-radius:20px;background:var(--tint)}
+.portrait{flex:0 1 290px;max-width:290px;min-width:0;position:relative;padding:0 14px 14px 0}
+.portrait::before{content:"";position:absolute;top:14px;left:14px;right:0;bottom:0;border-radius:20px;background:var(--tint)}
 .portrait img{position:relative;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 35%;border-radius:20px;display:block}
-@media (max-width:720px){.hero .wrap{padding-top:40px;padding-bottom:56px;gap:36px}.portrait{flex-basis:300px;max-width:320px}}
+@media (max-width:720px){.hero .wrap{padding-top:40px;padding-bottom:56px;gap:36px}.portrait{flex-basis:220px;max-width:220px}}
 
 /* News */
 .news{background:var(--alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
