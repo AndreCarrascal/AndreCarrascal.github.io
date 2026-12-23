@@ -33,18 +33,32 @@
 </div>
 {%- endfor %}
 
-<div class="two-col">
-<div>
-<h2 class="label">Workshops and short courses</h2>
-<p class="plain-list">{% for w in teaching.workshops %}{{ w }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
+<div class="own" id="courses">
+<h2 class="h2" style="font-size:28px">Short courses</h2>
+<p class="lead" style="font-size:16px">Courses of my own for students and researchers, outside my university subjects. Open courses with their own website will be listed here too.</p>
+<div class="courses">
+{%- for c in teaching.own_courses %}
+<div class="course">
+<h3>{{ c.title }}</h3>
+{%- if c.subtitle %}<p style="color:var(--body)">{{ c.subtitle }}</p>{% endif %}
+<p>{{ c.where }} · {{ c.date }}</p>
+{%- if c.website or c.repo %}
+<p style="margin-top:auto;display:flex;flex-wrap:wrap;gap:0 16px">
+{%- if c.website %}<a class="more" style="padding-bottom:0" href="{{ c.website }}">Course website →</a>{% endif %}
+{%- if c.repo %}<a class="more" style="padding-bottom:0" href="{{ c.repo }}">GitHub →</a>{% endif %}
+</p>
+{%- endif %}
 </div>
-<div>
+{%- endfor %}
+</div>
+</div>
+
+<div class="supervision">
 <h2 class="label">Supervision</h2>
 <p class="plain-list"><strong style="font-weight:600;color:var(--ink)">PhD:</strong> {% for w in teaching.phd %}{{ w }}{% if not loop.last %}; {% endif %}{% endfor %}.</p>
 {%- if teaching.theses %}
-<p class="plain-list" style="margin-top:10px">{{ teaching.theses }}</p>
+<p class="plain-list" style="margin-top:10px"><strong style="font-weight:600;color:var(--ink)">Bachelor's and master's theses:</strong> {{ teaching.theses }}</p>
 {%- endif %}
-</div>
 </div>
 
 <div class="licence" id="licence">

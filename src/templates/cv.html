@@ -12,7 +12,7 @@
 @font-face{font-family:"PlexMono";font-weight:500;src:url({{ fonts }}/ibm-plex-mono-latin-500-normal.woff2)}
 @page{size:A4;margin:18mm 18mm 18mm 18mm}
 *{box-sizing:border-box}
-body{margin:0;font-family:"Plex",sans-serif;font-size:9.5pt;line-height:1.4;color:#36424F}
+body{margin:0;font-family:"Plex",sans-serif;font-size:9.4pt;line-height:1.4;color:#36424F}
 a{color:#1B5A8C;text-decoration:none}
 h1{margin:0;font-size:24pt;font-weight:700;letter-spacing:-.02em;color:#0F1F2E;line-height:1.1}
 .role{margin:4px 0 0;font-size:11pt;font-weight:600;color:#0F1F2E}
@@ -91,7 +91,7 @@ p{margin:0}
 {{ rows(cv.teaching_history) }}
 <div class="row"><span class="y">PhD</span><span class="t">{% for w in teaching.phd %}{{ w }}{% if not loop.last %}; {% endif %}{% endfor %}</span></div>
 {%- if teaching.theses %}<div class="row"><span class="y">TFG/TFM</span><span class="t">{{ teaching.theses }}</span></div>{% endif %}
-<div class="row"><span class="y">courses</span><span class="t">{% for w in teaching.workshops %}{{ w }}{% if not loop.last %}; {% endif %}{% endfor %}</span></div>
+<div class="row"><span class="y">courses</span><span class="t">{% for c in teaching.own_courses %}“{{ c.title }}” ({{ c.where }}, {{ c.date.split(' ')[-1] }}){% if not loop.last %}; {% endif %}{% endfor %}</span></div>
 
 <h2>Service to the profession</h2>
 {{ rows(cv.service) }}

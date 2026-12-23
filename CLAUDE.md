@@ -16,7 +16,8 @@ El contenido vive en archivos de datos; las páginas HTML se generan con un scri
 Páginas (en el orden del menú): portada (`/`: presentación + novedades; el contacto va en el
 pie de todas las páginas), `/research/` (líneas + publicaciones destacadas), `/publications/`
 (cifras de Google Scholar en `metrics.yml`, filtros por línea y lista por años; cada
-publicación lleva `lines:`), `/projects/` (proyectos), `/teaching/`, `/book/` y `/outreach/` (archivo IIOA arriba, como
+publicación lleva `lines:`), `/projects/` (proyectos), `/teaching/` (asignaturas, cursos propios en `own_courses`,
+dirección de tesis y licencia) y `/outreach/` (archivo IIOA arriba, como
 trabajo para la sociedad; luego charlas, informes y medios).
 
 | Para cambiar…                         | Edita                          |
@@ -28,7 +29,6 @@ trabajo para la sociedad; luego charlas, informes y medios).
 | Docencia y materiales                 | `src/data/teaching.yml`        |
 | Proyectos                             | `src/data/projects.yml`        |
 | Difusión y medios                     | `src/data/outreach.yml`        |
-| Libro online                          | `src/data/book.yml`            |
 | Archivo histórico IIOA                | `src/data/archive.yml`         |
 | Apartados que solo salen en el CV     | `src/data/cv.yml`              |
 | Diseño (colores, tamaños)             | `assets/css/site.css`          |
@@ -96,7 +96,9 @@ ni `sitemap.xml`: se sobrescriben al generar.
 ## Pendiente (a fecha de diciembre de 2026)
 
 - Versión en español (`/es/`) con selector EN/ES.
-- Libro online «Input–Output and Spatial Inequality» (título y capítulos son una propuesta).
+- Libro/curso online de introducción al input-output y multirregional: irá en su propio
+  repositorio y se enlazará desde `own_courses` en Teaching (no hay página Book; `book.yml` es
+  solo un borrador).
 - DOI del artículo de *Humanities and Social Sciences Communications* (2026) y enlaces de los
   informes (Observatorio REGIOlab Nº 73 y 79, C_InnovA Nº 01, 08, 10, 13), de la página del
   archivo IIOA y del catálogo de la exposición.

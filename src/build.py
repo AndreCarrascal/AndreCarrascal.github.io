@@ -144,7 +144,6 @@ nav = [
     {"key": "publications", "text": "Publications", "href": "/publications/"},
     {"key": "projects", "text": "Projects", "href": "/projects/"},
     {"key": "teaching", "text": "Teaching", "href": "/teaching/"},
-    {"key": "book", "text": "Book", "href": "/book/"},
     {"key": "outreach", "text": "Outreach", "href": "/outreach/"},
 ]
 if site.get("cv"):
@@ -195,14 +194,15 @@ render("research.html", "research/index.html", "/research/", current="research",
 render("publications.html", "publications/index.html", "/publications/", current="publications",
        groups=groups, years=years, filters=filters, metrics=metrics, pub_count=len(pubs))
 render("teaching.html", "teaching/index.html", "/teaching/", current="teaching", teaching=teaching)
-render("book.html", "book/index.html", "/book/", current="book", book=book, matrix_svg=matrix_svg())
+# The online book is not published for now: it will be its own repository, linked from Teaching.
+# (src/templates/book.html and src/data/book.yml are kept as drafts.)
 render("projects.html", "projects/index.html", "/projects/", current="projects", projects=projects)
 render("outreach.html", "outreach/index.html", "/outreach/", current="outreach", outreach=outreach,
        archive=archive)
 render("404.html", "404.html", "/404.html")
 
 today = datetime.date.today().isoformat()
-urls = ["/", "/research/", "/publications/", "/projects/", "/teaching/", "/book/", "/outreach/"]
+urls = ["/", "/research/", "/publications/", "/projects/", "/teaching/", "/outreach/"]
 sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 sitemap += [f"  <url><loc>{site['url']}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls]

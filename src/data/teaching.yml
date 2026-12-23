@@ -28,9 +28,21 @@ courses:
 # Example of a material entry, for later:
 #   materials:
 #     - {title: "Topic 1. The labour market", file: /teaching/labour-economics/topic-1.pdf, kind: Slides}
-workshops:
-  - "“You can do it! (with Input–Output)”, a hands-on introduction to input–output analysis · City-REDI, 2020"
-  - "“Input–Output Analysis: Past, Present and Future” · PhD programme, University of Macerata, 2018"
+# Courses of André's own outside his university subjects (short courses, open courses).
+# Newest first. When one gets its own website or GitHub repository, add website: and/or repo:
+# (e.g. the planned introduction to input–output and multiregional analysis, or the linear
+# programming course with micro and macro simulation).
+own_courses:
+  - title: "You can do it! (with Input–Output)"
+    subtitle: A workshop for learning the basics of input–output analysis
+    where: City-REDI, University of Birmingham
+    date: June 2020
+  - title: A gentle introduction to economy-wide models
+    where: City-REDI, University of Birmingham
+    date: June 2019
+  - title: "Input–Output Analysis: Past, Present and Future"
+    where: PhD Program on Quantitative Methods for Economic Policy, University of Macerata
+    date: May 2018
 phd:
   - M. C. Vilariño-López, Santiago de Compostela, 2023 (co-supervised)
   - Currently co-supervising V. Llaneza Menéndez (Oviedo) and R. Zhang (Barcelona)

@@ -45,7 +45,7 @@ async def main():
                        footer_template='<div style="width:100%;font-size:7pt;color:#5A6573;'
                        'font-family:sans-serif;text-align:center">André Carrascal-Incera · CV · '
                        '<span class="pageNumber"></span>/<span class="totalPages"></span></div>',
-                       margin={"top": "18mm", "bottom": "18mm", "left": "18mm", "right": "18mm"})
+                       margin={"top": "16mm", "bottom": "16mm", "left": "18mm", "right": "18mm"})
         await browser.close()
 
 asyncio.run(main())
