@@ -79,7 +79,7 @@ p{margin:0}
 {%- for p in cv.other_projects %}
 <div class="row"><span class="y">earlier</span><span class="t"><strong>{{ p.name }}</strong>. <span class="muted">{{ p.meta }}</span></span></div>
 {%- endfor %}
-<p style="margin-top:4px">{{ projects.note }}</p>
+<p style="margin-top:4px">{{ projects.note|safe }}</p>
 
 <h2>Invited talks</h2>
 {{ rows(cv.invited) }}
@@ -99,7 +99,7 @@ p{margin:0}
 <div class="row"><span class="y">member</span><span class="t">{{ cv.memberships }}</span></div>
 
 <h2>Outreach</h2>
-{%- for r in outreach.rows if r.kind not in ['Keynote', 'Webinar'] %}
+{%- for r in outreach.rows if r.kind not in ['Keynote', 'Webinar', 'Press'] %}
 <div class="row"><span class="y">{{ r.kind|lower }}</span><span class="t">{{ r.text|safe }}</span></div>
 {%- endfor %}
 
