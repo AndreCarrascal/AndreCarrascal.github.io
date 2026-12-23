@@ -1,9 +1,9 @@
 {% extends "base.html" %}
-{% from "macros.html" import pub_row, page_head %}
-{% block title %}Research · {{ site.name }}{% endblock %}
-{% block description %}Research lines of {{ site.name }}: interregional inequality, income distribution, structural change, resilience and input–output methods.{% endblock %}
+{% from "macros.html" import pub_row, page_head with context %}
+{% block title %}{{ t.research }} · {{ site.name }}{% endblock %}
+{% block description %}{{ t.research_desc }}{% endblock %}
 {% block main %}
-{{ page_head('Research', 'Research', research.intro) }}
+{{ page_head(t.research, t.research, research.intro) }}
 
 <section style="padding-top:8px;padding-bottom:88px">
 <div class="wrap">
@@ -12,9 +12,9 @@
 <div class="tile">
 <span class="num">{{ '%02d' % loop.index }}</span>
 <h2 class="tile-h">{{ r.title }}</h2>
-<p>{{ r.text }}</p>
+<p>{{ r.text|safe }}</p>
 <p class="papers">{{ r.papers|safe }}</p>
-<a class="more" style="padding-bottom:0;margin-top:auto" href="/publications/#line-{{ loop.index }}">All {{ r.count }} publications in this line →</a>
+<a class="more" style="padding-bottom:0;margin-top:auto" href="{{ pre }}/publications/#line-{{ loop.index }}">{{ t.line_pubs|replace("{n}", r.count) }}</a>
 </div>
 {%- endfor %}
 </div>
@@ -25,10 +25,10 @@
 <div class="wrap">
 <div class="head-row">
 <div style="max-width:680px">
-<h2 class="h2" id="pubs-h">Selected publications</h2>
-<p class="lead" style="font-size:16px">Each paper links to its publisher page and, where available, to its code and data.</p>
+<h2 class="h2" id="pubs-h">{{ t.selected_pubs }}</h2>
+<p class="lead" style="font-size:16px">{{ t.selected_lead }}</p>
 </div>
-<a class="more" href="/publications/">Full list ({{ pub_count }}) →</a>
+<a class="more" href="{{ pre }}/publications/">{{ t.full_list|replace("{n}", pub_count) }}</a>
 </div>
 <div class="pubs">
 {%- for p in home_pubs %}

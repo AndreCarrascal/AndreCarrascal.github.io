@@ -1,9 +1,9 @@
 {% extends "base.html" %}
-{% from "macros.html" import page_head %}
-{% block title %}Outreach and media · {{ site.name }}{% endblock %}
-{% block description %}The IIOA Historical Archive in Oviedo, talks, reports, blogs and media appearances by {{ site.name }}.{% endblock %}
+{% from "macros.html" import page_head with context %}
+{% block title %}{{ t.outreach_title }} · {{ site.name }}{% endblock %}
+{% block description %}{{ t.outreach_desc }}{% endblock %}
 {% block main %}
-{{ page_head('Outreach', 'Outreach and media', 'Research for audiences beyond academia: the IIOA Historical Archive, talks, policy reports, blogs and media.') }}
+{{ page_head(t.outreach, t.outreach_title, t.outreach_lead) }}
 
 <section class="section" id="archive" style="padding-top:24px" aria-labelledby="archive-h">
 <div class="wrap split">
@@ -20,7 +20,7 @@
 <div class="links">{% for l in alinks %}<a class="more" href="{{ l.url }}">{{ l.text }} →</a>{% endfor %}</div>
 {%- endif %}
 {%- if archive.press %}
-<p class="press">In the press: {% for l in archive.press %}<a href="{{ l.url }}">{{ l.text }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+<p class="press">{{ t.in_press }} {% for l in archive.press %}<a href="{{ l.url }}">{{ l.text }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
 {%- endif %}
 </div>
 </div>
@@ -28,7 +28,7 @@
 
 <section class="section alt" aria-labelledby="talks-h">
 <div class="wrap">
-<h2 class="h2" id="talks-h">Talks, reports and media</h2>
+<h2 class="h2" id="talks-h">{{ t.talks }}</h2>
 {%- set f = outreach.feature %}
 <div class="feature">
 <figure>
@@ -44,7 +44,7 @@
 </div>
 <div class="orows">
 {%- for r in outreach.rows %}
-<div class="orow"><span class="kind">{{ r.kind }}</span><p>{{ r.text|safe }}{% if r.url %} · <a href="{{ r.url }}">{{ r.link_text or 'Link' }}</a>{% endif %}{% if r.video %} · <a class="video" href="{{ r.video }}">▶ Video</a>{% endif %}</p>
+<div class="orow"><span class="kind">{{ r.kind }}</span><p>{{ r.text|safe }}{% if r.url %} · <a href="{{ r.url }}">{{ r.link_text or t.link }}</a>{% endif %}{% if r.video %} · <a class="video" href="{{ r.video }}">{{ t.video }}</a>{% endif %}</p>
 {%- if r.image %}<img{% if r.image_wide %} class="wide"{% endif %} src="/assets/img/{{ r.image }}" alt="{{ r.alt }}" width="{{ img[r.image].w }}" height="{{ img[r.image].h }}" loading="lazy">{% endif %}</div>
 {%- endfor %}
 </div>

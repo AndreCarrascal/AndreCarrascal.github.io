@@ -1,15 +1,15 @@
 {% extends "base.html" %}
-{% from "macros.html" import page_head %}
-{% block title %}Projects · {{ site.name }}{% endblock %}
-{% block description %}Research projects of {{ site.name }}: Horizon Europe, Spanish Research Agency, ESRC and regional projects.{% endblock %}
+{% from "macros.html" import page_head with context %}
+{% block title %}{{ t.projects }} · {{ site.name }}{% endblock %}
+{% block description %}{{ t.projects_desc }}{% endblock %}
 {% block main %}
-{{ page_head('Research', 'Projects') }}
+{{ page_head(t.research, t.projects) }}
 
 <section style="padding-bottom:88px">
 <div class="wrap">
 <div class="proj-cols" style="margin-top:16px">
 <div>
-<h2 class="label">Ongoing</h2>
+<h2 class="label">{{ t.ongoing }}</h2>
 {%- for p in projects.ongoing %}
 <div class="proj">
 <p class="name">{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</p>
@@ -19,7 +19,7 @@
 {%- endfor %}
 </div>
 <div>
-<h2 class="label">Recent</h2>
+<h2 class="label">{{ t.recent }}</h2>
 {%- for p in projects.recent %}
 <div class="proj small"><p class="name">{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</p><p class="meta">{{ p.meta }}</p></div>
 {%- endfor %}

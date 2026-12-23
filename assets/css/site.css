@@ -42,7 +42,13 @@ p{margin:0}
 .nav a{font-size:15px;font-weight:500;line-height:20px;padding:12px 0;color:var(--ink);text-decoration:none}
 .nav a:hover{color:var(--accent)}
 .nav a[aria-current="page"]{color:var(--accent);box-shadow:inset 0 -2px 0 var(--accent)}
+.nav{margin-left:auto}
+.lang{font-family:var(--mono);font-size:13px;font-weight:500;letter-spacing:.04em;line-height:20px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;margin-left:-8px}
+.lang:hover{border-color:var(--accent);color:var(--accent)}
 @media (max-width:720px){
+  .brand{order:1}
+  .lang{order:2;margin-left:0}
+  .nav{order:3}
   .site-header .wrap{padding-top:6px;padding-bottom:0;gap:0}
   .nav{flex-wrap:nowrap;overflow-x:auto;width:calc(100% + 64px);margin:0 -32px;padding:0 32px;gap:0 20px;scrollbar-width:none;border-top:1px solid var(--line-soft)}
   .nav::-webkit-scrollbar{display:none}

@@ -1,29 +1,50 @@
 # Fields: name, text (optional), meta, url (optional: the name becomes a link). Newest first.
+# Fields ending in _es are the Spanish version.
 ongoing:
   - name: Economic, regional and social determinants of emissions
+    name_es: Determinantes económicos, regionales y sociales de las emisiones
     text: >-
       What drives greenhouse gas emissions across regions, and how effective and fair climate
       policies are in the twin green and digital transition
+    text_es: >-
+      Qué impulsa las emisiones de gases de efecto invernadero en las regiones, y la eficacia y
+      la equidad de las políticas climáticas en la doble transición verde y digital
     meta: Spanish Research Agency (PID2025-174120OB-I00), led by the Universitat Autònoma de Barcelona · since 2026 · team member
+    meta_es: Agencia Estatal de Investigación (PID2025-174120OB-I00), liderado por la Universitat Autònoma de Barcelona · desde 2026 · miembro del equipo
   - name: ISABEL
     text: Minimise costs and maximise benefits in Europe's transitioning regional labour markets
+    text_es: Minimizar costes y maximizar beneficios en los mercados de trabajo regionales europeos en transición
     meta: Horizon Europe · 2025–2027 · team member
+    meta_es: Horizonte Europa · 2025–2027 · miembro del equipo
     url: https://isabelproject.eu/
   - name: Cátedra C_InnovA
     text: Measuring research and innovation in Asturias and its economic impact
+    text_es: Medición de la investigación y la innovación en Asturias y de su impacto económico
     meta: Government of Asturias (Sekuens) · since 2021 · team member
+    meta_es: Principado de Asturias (Sekuens) · desde 2021 · miembro del equipo
     url: https://www.cinnova.es/es/
 recent:
   - name: "DISCREG: discrepancies in the FIGARO-REG regional tables"
+    name_es: "DISCREG: discrepancias en las tablas regionales FIGARO-REG"
     meta: European Commission, JRC · 2024–2025
+    meta_es: Comisión Europea, JRC · 2024–2025
   - name: "Spain's capacity to face shocks: resilience, innovation, productivity and employment"
+    name_es: "Estudio de la capacidad de España para afrontar los shocks: resiliencia, innovación, productividad y empleo"
     meta: Spanish Research Agency · 2021–2024
+    meta_es: Agencia Estatal de Investigación · 2021–2024
   - name: Inter-sectoral and regional effects of institutional responses to COVID-19
+    name_es: Efectos intersectoriales y regionales de las respuestas institucionales a la COVID-19
     meta: Spanish Research Agency · 2021–2023
+    meta_es: Agencia Estatal de Investigación · 2021–2023
   - name: "Rebuilding Macroeconomics: Regional Divergence"
     meta: ESRC (UK) · 2019–2020 · co-investigator
+    meta_es: ESRC (Reino Unido) · 2019–2020 · coinvestigador
 # note: HTML allowed.
 note: >-
   Economic impact studies as principal investigator: Espacio Tormaleo cable car, Ibias (2025)
   · Oviedo Cup (2023; in La Nueva España: <a href="https://www.lne.es/oviedo/2023/05/28/estudio-universitario-cifra-impacto-oviedo-87982521.html">28 May</a>, <a href="https://www.lne.es/oviedo/2023/09/04/oviedo-cup-genero-facturacion-8-91670251.html">4 September</a>
   and <a href="https://www.lne.es/oviedo/2023/09/12/oviedo-cup-atrae-turismo-genera-91979616.html">12 September 2023</a>).
+note_es: >-
+  Estudios de impacto económico como investigador principal: teleférico del Espacio Tormaleo,
+  Ibias (2025) · Oviedo Cup (2023; en La Nueva España: <a href="https://www.lne.es/oviedo/2023/05/28/estudio-universitario-cifra-impacto-oviedo-87982521.html">28 de mayo</a>, <a href="https://www.lne.es/oviedo/2023/09/04/oviedo-cup-genero-facturacion-8-91670251.html">4 de septiembre</a>
+  y <a href="https://www.lne.es/oviedo/2023/09/12/oviedo-cup-atrae-turismo-genera-91979616.html">12 de septiembre de 2023</a>).

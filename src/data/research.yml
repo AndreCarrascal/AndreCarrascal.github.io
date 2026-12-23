@@ -1,28 +1,55 @@
+# Research lines. Fields ending in _es are the Spanish version. "papers" (journal names) are
+# the same in both languages.
 intro: >-
   Four connected lines, all about interdependence: how what happens in one sector or region
   travels through the rest of the economy.
+intro_es: >-
+  Cuatro líneas conectadas, todas sobre la interdependencia: cómo lo que ocurre en un sector o
+  en una región se transmite al resto de la economía.
 lines:
   - title: Income distribution and interregional inequality
+    title_es: Distribución de la renta y desigualdad interregional
     short: "Income &amp; inequality"
+    short_es: "Renta y desigualdad"
     text: >-
       How income is formed and shared out across regions, from tourism in Galicia to income
       links between the UK regions.
+    text_es: >-
+      Cómo se forma y se reparte la renta entre regiones, desde el turismo en Galicia hasta los
+      vínculos de renta entre las regiones del Reino Unido.
     papers: Spatial Economic Analysis 2026 · Int. Regional Science Review 2024 · NIER 2020
   - title: Transitions, sustainability and labour markets
+    title_es: Transiciones, sostenibilidad y mercados de trabajo
     short: "Transitions &amp; labour"
+    short_es: "Transiciones y empleo"
     text: >-
       What structural change and the green and digital transitions mean for emissions, waste
       and jobs.
+    text_es: >-
+      Qué suponen el cambio estructural y las transiciones verde y digital para las emisiones,
+      los residuos y el empleo.
     papers: Ecological Economics 2020 · Economic Systems Research 2017 · J. Cleaner Production 2017
   - title: Economic structure, productivity and resilience
+    title_es: Estructura económica, productividad y resiliencia
     short: "Structure &amp; resilience"
+    short_es: "Estructura y resiliencia"
     text: >-
       Why some regions withstand shocks better, from local embeddedness and trade networks to
       the defence readiness of EU regions after the war in Ukraine.
+    text_es: >-
+      Por qué algunas regiones resisten mejor los shocks: del arraigo productivo local
+      (<em>embeddedness</em>) y las redes comerciales a la preparación en defensa de las regiones
+      de la UE tras la guerra de Ucrania.
     papers: Regional Science Policy &amp; Practice 2026 · J. Productivity Analysis 2025 · Economic Geography 2023
   - title: Methods for multisectoral and regional analysis
+    title_es: Métodos de análisis multisectorial y regional
     short: "Methods"
+    short_es: "Métodos"
     text: >-
       New tools: bidimensional location quotients (a registered method now licensed to a
       spin-off), Miyazawa's income equation revisited, and web data to predict trade flows.
+    text_es: >-
+      Herramientas nuevas: los cocientes de localización bidimensionales (un método registrado y
+      licenciado a una spin-off), una revisión de la ecuación de renta de Miyazawa y el uso de
+      datos web para predecir flujos comerciales.
     papers: Annals AAG 2023 · Spatial Economic Analysis 2020 · SCED 2020

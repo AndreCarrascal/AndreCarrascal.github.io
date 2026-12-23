@@ -10,7 +10,9 @@
 #   doi: 10.xxxx/...                          (optional; makes the "DOI" button)
 #   url: link to the article if there is no DOI (optional)
 #   lang: es | gl | pt                        (when the title is not in English)
-#   badges: list of {text, kind: award|info, url (optional)}
+#   badges: list of {text, text_es (Spanish), kind: award|info, url (optional)}
+#   Titles, journals and authors are not translated; the Spanish pages only change "and" to "y",
+#   "with" to "con" and "In" to "En" automatically (see build.py).
 #   code: Zenodo DOI (10.5281/zenodo.NNN) or URL (Mendeley Data, GitHub…)  (optional; "Code & data" button)
 #         "soon" shows a dashed "Code & data · soon" label; use it only if André asks for it.
 #   home: position on the home page (1, 2, 3 …). Leave it out to show it only in the full list.
@@ -143,7 +145,7 @@
   details: 253, 4–17
   doi: 10.1017/nie.2020.26
   badges:
-    - {text: Cited in the Levelling Up White Paper · FT · The Guardian, kind: info}
+    - {text: Cited in the Levelling Up White Paper · FT · The Guardian, text_es: Citado en el Levelling Up White Paper · FT · The Guardian, kind: info}
   home: 7
 
 - year: 2020
@@ -154,7 +156,7 @@
   details: 53, 377–387
   doi: 10.1016/j.strueco.2019.04.007
   badges:
-    - {text: Best Paper Award 2020, kind: award, url: "https://www.sciencedirect.com/journal/structural-change-and-economic-dynamics/about/announcements/best-paper-award-winners-for-2020-2025"}
+    - {text: Best Paper Award 2020, text_es: Premio al mejor artículo 2020, kind: award, url: "https://www.sciencedirect.com/journal/structural-change-and-economic-dynamics/about/announcements/best-paper-award-winners-for-2020-2025"}
   home: 6
 
 - year: 2020
@@ -221,7 +223,7 @@
   details: 48, 11–20
   doi: 10.1016/j.tourman.2014.10.016
   badges:
-    - {text: Valentín Paz Andrade Award 2015, kind: award, url: "https://www.usc.gal/gl/xornal/novas/traballo-efectos-turismo-economia-rexional-gana-premio-investigacion-economia-galicia"}
+    - {text: Valentín Paz Andrade Award 2015, text_es: Premio Valentín Paz Andrade 2015, kind: award, url: "https://www.usc.gal/gl/xornal/novas/traballo-efectos-turismo-economia-rexional-gana-premio-investigacion-economia-galicia"}
 
 - year: 2015
   title: "Spillover effects of tourism consumption between Galicia and the rest of Spain"

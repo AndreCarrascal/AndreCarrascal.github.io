@@ -3,69 +3,122 @@
 # there is something to share.
 # "website" / "repo": the course's own site and GitHub repository, when it has one
 # (e.g. website: https://andrecarrascal.github.io/analisis-economico-turismo/).
+# Fields ending in _es are the Spanish version (name_es is also shown under the English name).
 year: 2026–27
 intro: >-
   My courses in 2026–27. Slides, problem sets and readings are free to reuse with credit under
   a Creative Commons licence (CC BY-NC 4.0).
+intro_es: >-
+  Mis asignaturas en el curso 2026–27. Las diapositivas, los ejercicios y las lecturas se pueden
+  reutilizar citando la fuente, con licencia Creative Commons (CC BY-NC 4.0).
 courses:
   - name: Labour Economics
+    name_es: Economía Laboral
     slug: labour-economics
     programme: BSc Labour Relations and Human Resources
+    programme_es: Grado en Relaciones Laborales y Recursos Humanos
     role: course coordinator
-    name_es: Economía Laboral
+    role_es: coordinador de la asignatura
     materials: []
   - name: Economic Analysis of Tourism
+    name_es: Análisis Económico del Turismo
     slug: economic-analysis-of-tourism
     programme: BSc Tourism
+    programme_es: Grado en Turismo
     role: course coordinator
-    name_es: Análisis Económico del Turismo
+    role_es: coordinador de la asignatura
     materials: []
   - name: Microeconomics
+    name_es: Microeconomía
     slug: microeconomics
     programme: "MSc in Economics: Instruments of Economic Analysis"
-    name_es: Microeconomía
+    programme_es: "Máster Universitario en Economía: Instrumentos del Análisis Económico"
     materials: []
 # Example of a material entry, for later:
 #   materials:
-#     - {title: "Topic 1. The labour market", file: /teaching/labour-economics/topic-1.pdf, kind: Slides}
+#     - {title: "Topic 1. The labour market", title_es: "Tema 1. El mercado de trabajo", file: /teaching/labour-economics/topic-1.pdf, kind: Slides, kind_es: Diapositivas}
+
 # All teaching so far, by university and degree (academic years in brackets; 2020–22 means
 # 2020–21 and 2021–22). From André's teaching record.
 experience:
   - university: University of Oviedo
+    university_es: Universidad de Oviedo
     years: since 2020
+    years_es: desde 2020
     degrees:
-      - {degree: BSc Labour Relations and Human Resources, courses: "Labour Economics (since 2022–23, course coordinator)"}
-      - {degree: BSc Tourism, courses: "Economic Analysis of Tourism (since 2025–26, course coordinator); Introduction to Economics (2021–23)"}
-      - {degree: "MSc in Economics: Instruments of Economic Analysis", courses: "Microeconomics (since 2023–24)"}
-      - {degree: BSc Business Administration, courses: "Introduction to Macroeconomics (2020–22, 2025–26)"}
-      - {degree: BSc Economics, courses: "Introduction to Macroeconomics (2020–22, 2025–26; partly taught in English)"}
-      - {degree: Double degree in Business Administration and Law, courses: "Introduction to Microeconomics (2020–21); Economic Analysis for Business (2022–23); Introduction to Macroeconomics (2023–25)"}
-      - {degree: BSc Commerce and Marketing, courses: "Introduction to Macroeconomics (2020–21)"}
-      - {degree: BSc Social Work, courses: "Introduction to Economics (2021–23)"}
+      - degree: BSc Labour Relations and Human Resources
+        degree_es: Grado en Relaciones Laborales y Recursos Humanos
+        courses: "Labour Economics (since 2022–23, course coordinator)"
+        courses_es: "Economía Laboral (desde 2022–23, coordinador)"
+      - degree: BSc Tourism
+        degree_es: Grado en Turismo
+        courses: "Economic Analysis of Tourism (since 2025–26, course coordinator); Introduction to Economics (2021–23)"
+        courses_es: "Análisis Económico del Turismo (desde 2025–26, coordinador); Introducción a la Economía (2021–23)"
+      - degree: "MSc in Economics: Instruments of Economic Analysis"
+        degree_es: "Máster en Economía: Instrumentos del Análisis Económico"
+        courses: "Microeconomics (since 2023–24)"
+        courses_es: "Microeconomía (desde 2023–24)"
+      - degree: BSc Business Administration
+        degree_es: Grado en Administración y Dirección de Empresas
+        courses: "Introduction to Macroeconomics (2020–22, 2025–26)"
+        courses_es: "Introducción a la Macroeconomía (2020–22, 2025–26)"
+      - degree: BSc Economics
+        degree_es: Grado en Economía
+        courses: "Introduction to Macroeconomics (2020–22, 2025–26; partly taught in English)"
+        courses_es: "Introducción a la Macroeconomía (2020–22, 2025–26; en parte en inglés)"
+      - degree: Double degree in Business Administration and Law
+        degree_es: Doble grado en ADE y Derecho (PCEO)
+        courses: "Introduction to Microeconomics (2020–21); Economic Analysis for Business (2022–23); Introduction to Macroeconomics (2023–25)"
+        courses_es: "Introducción a la Microeconomía (2020–21); Análisis Económico para la Empresa (2022–23); Introducción a la Macroeconomía (2023–25)"
+      - degree: BSc Commerce and Marketing
+        degree_es: Grado en Comercio y Marketing
+        courses: "Introduction to Macroeconomics (2020–21)"
+        courses_es: "Introducción a la Macroeconomía (2020–21)"
+      - degree: BSc Social Work
+        degree_es: Grado en Trabajo Social
+        courses: "Introduction to Economics (2021–23)"
+        courses_es: "Introducción a la Economía (2021–23)"
   - university: University of Santiago de Compostela
+    university_es: Universidad de Santiago de Compostela
     years: 2011–2018
     degrees:
-      - {degree: BSc Labour Relations and Human Resources, courses: "Labour Economics; Economics (2017–18)"}
-      - {degree: BSc Business Administration, courses: "Microeconomics II (2011–12)"}
+      - degree: BSc Labour Relations and Human Resources
+        degree_es: Grado en Relaciones Laborales y Recursos Humanos
+        courses: "Labour Economics; Economics (2017–18)"
+        courses_es: "Economía Laboral; Economía (2017–18)"
+      - degree: BSc Business Administration
+        degree_es: Grado en Administración y Dirección de Empresas
+        courses: "Microeconomics II (2011–12)"
+        courses_es: "Microeconomía II (2011–12)"
 
 # Courses of André's own outside his university subjects (short courses, open courses).
 # Newest first. When one gets its own website or GitHub repository, add website: and/or repo:
 # (e.g. the planned introduction to input–output and multiregional analysis, or the linear
-# programming course with micro and macro simulation).
+# programming course with micro and macro simulation). Titles stay in English.
 own_courses:
   - title: "You can do it! (with Input–Output)"
     subtitle: A workshop for learning the basics of input–output analysis
+    subtitle_es: Taller para aprender lo básico del análisis input-output
     where: City-REDI, University of Birmingham
+    where_es: City-REDI, Universidad de Birmingham
     date: June 2020
+    date_es: junio de 2020
   - title: A gentle introduction to economy-wide models
     where: City-REDI, University of Birmingham
+    where_es: City-REDI, Universidad de Birmingham
     date: June 2019
+    date_es: junio de 2019
   - title: "Input–Output Analysis: Past, Present and Future"
     where: PhD Program on Quantitative Methods for Economic Policy, University of Macerata
+    where_es: Programa de doctorado en Métodos Cuantitativos para la Política Económica, Universidad de Macerata
     date: May 2018
+    date_es: mayo de 2018
 phd:
   - M. C. Vilariño-López, Santiago de Compostela, 2023 (co-supervised)
   - Currently co-supervising V. Llaneza Menéndez (Oviedo) and R. Zhang (Barcelona)
+phd_es:
+  - M. C. Vilariño-López, Santiago de Compostela, 2023 (en codirección)
+  - actualmente codirijo las de V. Llaneza Menéndez (Oviedo) y R. Zhang (Barcelona)
 # Totals only (no student names). Count only defended theses ("Superado"); theses assigned
 # this year ("Adjudicado") go in "in progress". Update when André sends the new list.
 theses: >-
@@ -73,3 +126,7 @@ theses: >-
   Business Administration (7, two of them in the double degree with Law), Economics (2),
   Tourism (1) and Social Work (1); 2 master's theses (TFM) in the MSc in Economics; and 3 more
   bachelor's theses in progress in 2026–27. All at the University of Oviedo.
+theses_es: >-
+  17 TFG defendidos desde 2022: Relaciones Laborales y Recursos Humanos (6), ADE (7, dos de ellos
+  en el doble grado con Derecho), Economía (2), Turismo (1) y Trabajo Social (1); 2 TFM en el
+  Máster en Economía; y 3 TFG más en curso en 2026–27. Todos en la Universidad de Oviedo.

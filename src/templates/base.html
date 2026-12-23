@@ -1,12 +1,18 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{ lang }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}{{ site.name }}{% endblock %}</title>
 <meta name="description" content="{% block description %}{{ site.description }}{% endblock %}">
 <link rel="canonical" href="{{ site.url }}{{ path }}">
+{%- if alt_path %}
+<link rel="alternate" hreflang="{{ lang }}" href="{{ site.url }}{{ path }}">
+<link rel="alternate" hreflang="{{ t.other_lang }}" href="{{ site.url }}{{ alt_path }}">
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ path if lang == 'en' else alt_path }}">
+{%- endif %}
 <meta property="og:type" content="{% block og_type %}website{% endblock %}">
+<meta property="og:locale" content="{{ t.locale }}">
 <meta property="og:title" content="{{ self.title() }}">
 <meta property="og:description" content="{{ self.description() }}">
 <meta property="og:url" content="{{ site.url }}{{ path }}">
@@ -20,15 +26,18 @@
 {% block head %}{% endblock %}
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">{{ t.skip }}</a>
 <header class="site-header">
 <div class="wrap">
-<a class="brand" href="/">{{ site.name }}</a>
+<a class="brand" href="{{ pre }}/">{{ site.name }}</a>
 <nav class="nav" aria-label="Main">
 {%- for item in nav %}
 <a href="{{ item.href }}"{% if item.key == current %} aria-current="page"{% endif %}>{{ item.text }}</a>
 {%- endfor %}
 </nav>
+{%- if alt_path %}
+<a class="lang" href="{{ alt_path }}" hreflang="{{ t.other_lang }}" lang="{{ t.other_lang }}" title="{{ t.switch_label }}" aria-label="{{ t.switch_label }}">{{ t.other_label }}</a>
+{%- endif %}
 </div>
 </header>
 <main id="main">
@@ -38,23 +47,23 @@
 <div class="wrap">
 <div class="foot-cols">
 <div>
-<h2>Contact</h2>
+<h2>{{ t.contact }}</h2>
 <a class="email" href="mailto:{{ site.email }}">{{ site.email }}</a>
 <p>{{ site.address|safe }}</p>
 </div>
 <div>
-<h2 class="label">Service</h2>
+<h2 class="label">{{ t.service }}</h2>
 <p>{% for s in site.service %}{{ s|safe }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
 </div>
 <nav class="foot-nav" aria-label="Profiles">
-{%- for p in site.profiles %}
-<a href="{{ p.url }}" rel="me">{{ p.name }}</a>
+{%- for pr in site.profiles %}
+<a href="{{ pr.url }}" rel="me">{{ pr.name }}</a>
 {%- endfor %}
 </nav>
 </div>
 <div class="foot-bottom">
 <span>© {{ year }} {{ site.name }}</span>
-<span>Teaching materials under <a href="/teaching/#licence">CC BY-NC 4.0</a> · Code and data on <a href="https://github.com/AndreCarrascal">GitHub</a> and Zenodo</span>
+<span>{{ t.footer_licence|replace("{p}", pre)|safe }}</span>
 </div>
 </div>
 </footer>

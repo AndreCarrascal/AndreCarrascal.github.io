@@ -1,6 +1,9 @@
-# The IIOA Historical Archive block on the home page.
+# The IIOA Historical Archive block (top of the Outreach page). Fields ending in _es are the
+# Spanish version.
 label: IIOA Historical Archive
+label_es: Archivo Histórico de la IIOA
 title: 85 years of input–output analysis, now in Oviedo
+title_es: 85 años de análisis input-output, ahora en Oviedo
 text: >-
   In 2025 the International Input–Output Association entrusted the printed materials of its
   historical archive to the University of Oviedo: 383 items, including official input–output
@@ -9,18 +12,30 @@ text: >-
   and curated its first exhibition, “The Architecture of Economies” (29 June – 20 November
   2026), organised with SADEI and REGIOlab for the 50th anniversary of Economics and Business
   studies at the University.
+text_es: >-
+  En 2025 la International Input–Output Association confió a la Universidad de Oviedo los fondos
+  impresos de su archivo histórico: 383 piezas, entre ellas tablas input-output oficiales de más
+  de treinta países, documentos personales de Wassily Leontief y la colección completa de
+  <em>Economic Systems Research</em>. Trabajé para traer el archivo a Oviedo y fui comisario de
+  su primera exposición, «La arquitectura de las economías» (29 de junio – 20 de noviembre de
+  2026), organizada con SADEI y REGIOlab con motivo del 50 aniversario de los estudios de
+  Economía y Empresa en la Universidad.
 image: iioa-opening.jpg
 alt: >-
   Guests at the opening of the exhibition The Architecture of Economies, next to the
   exhibition poster, 29 June 2026
+alt_es: >-
+  Asistentes a la inauguración de la exposición La arquitectura de las economías, junto al
+  cartel de la exposición, 29 de junio de 2026
 caption: "Opening of the exhibition, 29 June 2026. Photo: Marcial Gómez Martín, University of Oviedo."
+caption_es: "Inauguración de la exposición, 29 de junio de 2026. Foto: Marcial Gómez Martín, Universidad de Oviedo."
 # Links appear only when they have a url.
 links:
-  - {text: About the archive and exhibition guide (IIOA), url: "https://www.iioa.org/iioa_archives/iioa_archives.html"}
-  - {text: Opening of the exhibition, url: "https://econo.uniovi.es/eventos/-/asset_publisher/UH5g/content/input-output?redirect=%2Finicio"}
+  - {text: About the archive and exhibition guide (IIOA), text_es: El archivo y la guía de la exposición (IIOA), url: "https://www.iioa.org/iioa_archives/iioa_archives.html"}
+  - {text: Opening of the exhibition, text_es: Inauguración de la exposición, url: "https://econo.uniovi.es/eventos/-/asset_publisher/UH5g/content/input-output?redirect=%2Finicio"}
 # Press and other coverage, shown as a short line of links.
 press:
   - {text: La Nueva España, url: "https://www.lne.es/asturias/2026/06/29/funciona-economia-economicas-cierra-actos-131945265.html"}
   - {text: La Voz de Asturias, url: "https://www.lavozdeasturias.es/noticia/asturias/2026/06/26/universidad-oviedo-exhibe-muestra-piezas-internacionales-sobre-economia-moderna/00031782470349325333406.htm"}
   - {text: SHAIO, url: "https://www.shaio.es/exposicion-la-arquitectura-de-las-economias-85-anos-de-analisis-input-output-1941-2026/"}
-  - {text: IIOA on LinkedIn, url: "https://www.linkedin.com/posts/iioa_oviedo-one-of-the-european-centers-of-input-output-activity-7477653282316865537-4hfp"}
+  - {text: IIOA on LinkedIn, text_es: La IIOA en LinkedIn, url: "https://www.linkedin.com/posts/iioa_oviedo-one-of-the-european-centers-of-input-output-activity-7477653282316865537-4hfp"}

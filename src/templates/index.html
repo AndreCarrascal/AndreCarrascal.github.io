@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block title %}{{ site.name }} · Economics, University of Oviedo{% endblock %}
+{% block title %}{{ site.name }} · {{ t.home_title }}{% endblock %}
 {% block og_type %}profile{% endblock %}
 {% block head %}
 <script type="application/ld+json">{{ person_json|safe }}</script>
@@ -14,16 +14,16 @@
 <p class="role">{{ site.role }}</p>
 <p class="bio">{{ site.bio }}</p>
 <div class="btns">
-<a class="btn primary" href="mailto:{{ site.email }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email me</a>
+<a class="btn primary" href="mailto:{{ site.email }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>{{ t.email_me }}</a>
 {%- if site.cv %}
-<a class="btn" href="{{ site.cv }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>CV (PDF)</a>
+<a class="btn" href="{{ site.cv }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>{{ t.cv_pdf }}</a>
 {%- else %}
-<a class="btn" href="/publications/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Publications</a>
+<a class="btn" href="{{ pre }}/publications/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>{{ t.publications }}</a>
 {%- endif %}
 </div>
 <div class="profiles">
-{%- for p in site.profiles %}
-<a href="{{ p.url }}" rel="me">{{ p.name }}</a>
+{%- for pr in site.profiles %}
+<a href="{{ pr.url }}" rel="me">{{ pr.name }}</a>
 {%- endfor %}
 </div>
 </div>
@@ -36,7 +36,7 @@
 <section class="news" aria-labelledby="news-h">
 <div class="wrap">
 <div class="head-row">
-<h2 class="h2" id="news-h">News</h2>
+<h2 class="h2" id="news-h">{{ t.news }}</h2>
 </div>
 <div class="cards">
 {%- for n in news_cards %}

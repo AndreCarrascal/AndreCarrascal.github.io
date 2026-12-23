@@ -4,8 +4,8 @@ Este repositorio es la web académica de André Carrascal-Incera (Profesor Titul
 Universidad de Oviedo), publicada con GitHub Pages en **https://andrecarrascal.github.io**.
 André pide los cambios desde el chat; Claude los hace aquí y los sube.
 
-- **Idioma:** André escribe en español; respóndele siempre en español. El contenido de la web
-  está en inglés (hay una versión en español pendiente: ver «Pendiente»).
+- **Idioma:** André escribe en español; respóndele siempre en español. La web es bilingüe:
+  inglés en `/` y español en `/es/`, con un botón EN/ES en la cabecera (ver «Versión en español»).
 - **Tono de las respuestas:** breve; di qué cambiaste y dónde se ve. Nada de jerga técnica
   innecesaria.
 
@@ -31,6 +31,7 @@ trabajo para la sociedad; luego charlas, informes y medios).
 | Difusión y medios                     | `src/data/outreach.yml`        |
 | Archivo histórico IIOA                | `src/data/archive.yml`         |
 | Apartados que solo salen en el CV     | `src/data/cv.yml`              |
+| Textos fijos de la interfaz (EN y ES) | `src/data/i18n.yml`            |
 | Diseño (colores, tamaños)             | `assets/css/site.css`          |
 | Estructura de las páginas             | `src/templates/*.html`         |
 
@@ -56,7 +57,19 @@ Cada archivo `.yml` explica sus campos en los comentarios del principio.
 difusión de los demás archivos. Necesita Playwright y Chrome/Chromium. Regenéralo siempre que
 cambien publicaciones, cargos o proyectos, y actualiza `updated:` en `cv.yml`.
 
-Nunca edites a mano los `index.html` (de la raíz y de cada carpeta de sección), `404.html`
+### Versión en español
+
+- Cada texto tiene su traducción en el mismo `.yml`, en un campo que termina en `_es`
+  (`text_es`, `name_es`, `date_es`, `alt_es`…). Si falta el `_es`, la página en español
+  muestra el texto en inglés: **al añadir algo, escribe siempre las dos versiones.**
+- Los textos fijos (menú, títulos de sección, botones, pie) están en `src/data/i18n.yml`.
+- **No se traducen** (decisión de André): títulos de artículos, revistas, editoriales y
+  terminología técnica. En las publicaciones solo cambian «and/with/In» por «y/con/En»
+  (lo hace `build.py`). Los títulos de cursos propios y de charlas en inglés tampoco.
+- Los enlaces internos en textos en español empiezan por `/es/` (p. ej. `/es/outreach/#archive`).
+- El CV en PDF solo existe en inglés.
+
+Nunca edites a mano los `index.html` (de la raíz, de cada carpeta de sección y de `es/`), `404.html`
 ni `sitemap.xml`: se sobrescriben al generar.
 
 ## Cuándo subir directamente y cuándo enseñar antes
@@ -97,7 +110,6 @@ ni `sitemap.xml`: se sobrescriben al generar.
 
 ## Pendiente (a fecha de diciembre de 2026)
 
-- Versión en español (`/es/`) con selector EN/ES.
 - Libro/curso online de introducción al input-output y multirregional: irá en su propio
   repositorio y se enlazará desde `own_courses` en Teaching (no hay página Book; `book.yml` es
   solo un borrador).

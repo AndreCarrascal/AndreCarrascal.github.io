@@ -69,9 +69,6 @@ for p in pubs:
 for i, line in enumerate(research["lines"], start=1):
     line["n"] = i
     line["count"] = sum(1 for p in pubs if i in (p.get("lines") or []))
-filters = [{"key": "all", "label": "All", "count": len(pubs)}]
-filters += [{"key": str(l["n"]), "label": l.get("short") or l["title"], "count": l["count"]} for l in research["lines"]]
-filters.append({"key": "chapter", "label": "Book chapters", "count": sum(1 for p in pubs if p["type"] == "chapter")})
 
 news_cards = [n for n in news if n.get("image")][:4]
 news_rows = [n for n in news if n not in news_cards][:4]
@@ -139,22 +136,34 @@ person = {
                    "Income distribution", "Multisectoral analysis"],
 }
 
-nav = [
-    {"key": "research", "text": "Research", "href": "/research/"},
-    {"key": "publications", "text": "Publications", "href": "/publications/"},
-    {"key": "projects", "text": "Projects", "href": "/projects/"},
-    {"key": "teaching", "text": "Teaching", "href": "/teaching/"},
-    {"key": "outreach", "text": "Outreach", "href": "/outreach/"},
-]
-if site.get("cv"):
-    nav.append({"key": "cv", "text": "CV", "href": site["cv"]})
-nav.append({"key": "contact", "text": "Contact", "href": "#contact"})
-
 css = (ROOT / "assets" / "css" / "site.css").read_bytes()
-common = {
-    "site": site, "nav": nav, "img": img, "year": datetime.date.today().year,
-    "version": hashlib.sha1(css).hexdigest()[:8],
-}
+i18n = load("i18n")
+common = {"img": img, "year": datetime.date.today().year, "version": hashlib.sha1(css).hexdigest()[:8]}
+
+
+def localize(value, lang):
+    """Spanish version of a data structure: a key ending in _es replaces the key without it."""
+    if lang == "en":
+        return value
+    if isinstance(value, dict):
+        out = {}
+        for k, v in value.items():
+            if k.endswith("_es"):
+                continue
+            out[k] = localize(value.get(k + "_es", v), lang)
+        return out
+    if isinstance(value, list):
+        return [localize(v, lang) for v in value]
+    return value
+
+
+def make_nav(lang, pre, t):
+    items = [{"key": k, "text": t["nav"][k], "href": f"{pre}/{k}/"}
+             for k in ("research", "publications", "projects", "teaching", "outreach")]
+    if site.get("cv"):
+        items.append({"key": "cv", "text": t["nav"]["cv"], "href": site["cv"]})
+    items.append({"key": "contact", "text": t["nav"]["contact"], "href": "#contact"})
+    return items
 
 env = Environment(loader=FileSystemLoader(SRC / "templates"), autoescape=True,
                   undefined=StrictUndefined, trim_blocks=False, lstrip_blocks=False)
@@ -185,24 +194,58 @@ def render(template, out, path, current=None, **ctx):
     print(f"  wrote {out}")
 
 
+PAGES = [  # (template, folder, nav key)
+    ("index.html", "", "home"), ("research.html", "research", "research"),
+    ("publications.html", "publications", "publications"), ("projects.html", "projects", "projects"),
+    ("teaching.html", "teaching", "teaching"), ("outreach.html", "outreach", "outreach"),
+]
+
 print("Building site …")
-render("index.html", "index.html", "/", current="home",
-       news_cards=news_cards, news_rows=news_rows,
-       person_json=json.dumps(person, ensure_ascii=False))
-render("research.html", "research/index.html", "/research/", current="research",
-       research=research, home_pubs=home_pubs, pub_count=len(pubs))
-render("publications.html", "publications/index.html", "/publications/", current="publications",
-       groups=groups, years=years, filters=filters, metrics=metrics, pub_count=len(pubs))
-render("teaching.html", "teaching/index.html", "/teaching/", current="teaching", teaching=teaching)
+for lang, pre in (("en", ""), ("es", "/es")):
+    t = i18n[lang]
+    L = lambda value: localize(value, lang)  # noqa: E731
+    lsite = L(site)
+    lresearch = L(research)
+    lfilters = [{"key": "all", "label": t["filter_all"], "count": len(pubs)}]
+    lfilters += [{"key": str(l["n"]), "label": l.get("short") or l["title"], "count": l["count"]}
+                 for l in lresearch["lines"]]
+    lfilters.append({"key": "chapter", "label": t["filter_chapters"],
+                     "count": sum(1 for p in pubs if p["type"] == "chapter")})
+    def lpub(p):
+        """Spanish pages: titles and journals stay in English; only the joining words change."""
+        p = L(p)
+        if lang == "es":
+            p = dict(p)
+            p["authors"] = p["authors"].replace(" and ", " y ")
+            if p.get("home_authors"):
+                p["home_authors"] = p["home_authors"].replace("with ", "con ", 1).replace(" and ", " y ")
+            if p["venue"].startswith("In "):
+                p["venue"] = "En " + p["venue"][3:]
+        return p
+    lyears = [{"year": y["year"], "entries": [lpub(p) for p in y["entries"]]} for y in years]
+    data = {
+        "home": dict(news_cards=L(news_cards), news_rows=L(news_rows),
+                     person_json=json.dumps(person, ensure_ascii=False)),
+        "research": dict(research=lresearch, home_pubs=[lpub(p) for p in home_pubs], pub_count=len(pubs)),
+        "publications": dict(years=lyears, filters=lfilters, metrics=L(metrics), pub_count=len(pubs)),
+        "projects": dict(projects=L(projects)),
+        "teaching": dict(teaching=L(teaching)),
+        "outreach": dict(outreach=L(outreach), archive=L(archive)),
+    }
+    other_pre = "/es" if lang == "en" else ""
+    for template, folder, key in PAGES:
+        path = f"{pre}/{folder + '/' if folder else ''}"
+        alt_path = f"{other_pre}/{folder + '/' if folder else ''}"
+        out = (f"{pre[1:]}/" if pre else "") + (f"{folder}/" if folder else "") + "index.html"
+        render(template, out, path, current=key, lang=lang, pre=pre, t=t, site=lsite,
+               nav=make_nav(lang, pre, t), alt_path=alt_path, **data[key])
 # The online book is not published for now: it will be its own repository, linked from Teaching.
 # (src/templates/book.html and src/data/book.yml are kept as drafts.)
-render("projects.html", "projects/index.html", "/projects/", current="projects", projects=projects)
-render("outreach.html", "outreach/index.html", "/outreach/", current="outreach", outreach=outreach,
-       archive=archive)
-render("404.html", "404.html", "/404.html")
+render("404.html", "404.html", "/404.html", lang="en", pre="", t=i18n["en"], site=site,
+       nav=make_nav("en", "", i18n["en"]), alt_path=None)
 
 today = datetime.date.today().isoformat()
-urls = ["/", "/research/", "/publications/", "/projects/", "/teaching/", "/outreach/"]
+urls = [f"{pre}/{folder + '/' if folder else ''}" for pre in ("", "/es") for _, folder, _ in PAGES]
 sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 sitemap += [f"  <url><loc>{site['url']}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls]

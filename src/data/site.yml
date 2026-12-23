@@ -1,11 +1,17 @@
 # General information shown in the header, the hero and the footer.
+# Fields ending in _es are the Spanish version (see i18n.yml).
 name: André Carrascal-Incera
 url: https://andrecarrascal.github.io
 description: >-
   André Carrascal-Incera, Associate Professor of Economics at the University of Oviedo.
   Research on regional economics, input–output analysis and interregional inequality.
+description_es: >-
+  André Carrascal-Incera, Profesor Titular de Economía en la Universidad de Oviedo. Investigación
+  en economía regional, análisis input-output y desigualdad interregional.
 eyebrow: Economics · University of Oviedo · REGIOlab
+eyebrow_es: Economía · Universidad de Oviedo · REGIOlab
 role: Associate Professor (Profesor Titular), Department of Economics, University of Oviedo
+role_es: Profesor Titular, Departamento de Economía, Universidad de Oviedo
 bio: >-
   I study how income is generated and distributed across regions, and the differences and
   asymmetries involved in those processes. My tools are multiregional input–output tables,
@@ -13,14 +19,25 @@ bio: >-
   fellowship at the University of Santiago de Compostela, and was a Research Fellow at
   City-REDI, University of Birmingham, before joining Oviedo. I have also been a visiting
   scholar at the University of Illinois (REAL), Groningen and Salerno.
+bio_es: >-
+  Estudio cómo se genera y se distribuye la renta entre regiones, y las diferencias y
+  asimetrías que intervienen en esos procesos. Mis herramientas son las tablas input-output
+  multirregionales, las matrices de contabilidad social y los modelos de equilibrio general.
+  Hice el doctorado y un contrato postdoctoral en la Universidad de Santiago de Compostela, y fui
+  Research Fellow en City-REDI, Universidad de Birmingham, antes de llegar a Oviedo. También he
+  sido investigador visitante en la Universidad de Illinois (REAL), Groningen y Salerno.
 portrait: portrait.jpg
 portrait_alt: Portrait of André Carrascal-Incera
+portrait_alt_es: Retrato de André Carrascal-Incera
 email: carrascalandre@uniovi.es
 # Leave cv empty until a public CV PDF is in assets/docs/. Then write e.g. cv: /assets/docs/cv.pdf
 cv: /assets/docs/Carrascal-Incera_CV.pdf
 address: |-
   Department of Economics, Faculty of Economics and Business<br>
   University of Oviedo, Avda. del Cristo s/n, 33006 Oviedo, Spain
+address_es: |-
+  Departamento de Economía, Facultad de Economía y Empresa<br>
+  Universidad de Oviedo, Avda. del Cristo s/n, 33006 Oviedo, España
 profiles:
   - {name: ORCID, url: "https://orcid.org/0000-0001-9762-1636"}
   - {name: Google Scholar, url: "https://scholar.google.es/citations?user=NmYHpNMAAAAJ"}
@@ -30,3 +47,6 @@ profiles:
 service:
   - European Organising Committee, European Regional Science Association (ERSA)
   - Executive Board, Spanish Regional Science Association (AECR)
+service_es:
+  - Comité Organizador Europeo (EOC), European Regional Science Association (ERSA)
+  - Junta Directiva, Asociación Española de Ciencia Regional (AECR)

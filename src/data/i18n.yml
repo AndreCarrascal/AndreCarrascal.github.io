@@ -1,0 +1,152 @@
+# Interface texts in English and Spanish. Content texts live in the other data files: a field
+# ending in _es (text_es, title_es…) is the Spanish version of the field without it; if it is
+# missing, the English text is used. Article titles, journal names and technical terms stay in
+# English in both versions.
+en:
+  locale: en_GB
+  other_lang: es
+  other_label: ES
+  switch_label: Leer en español
+  skip: Skip to content
+  nav: {research: Research, publications: Publications, projects: Projects, teaching: Teaching, outreach: Outreach, cv: CV, contact: Contact}
+  home_title: Economics, University of Oviedo
+  email_me: Email me
+  cv_pdf: CV (PDF)
+  news: News
+  contact: Contact
+  service: Service
+  footer_licence: Teaching materials under <a href="{p}/teaching/#licence">CC BY-NC 4.0</a> · Code and data on <a href="https://github.com/AndreCarrascal">GitHub</a> and Zenodo
+  research: Research
+  research_desc: "Research lines of André Carrascal-Incera: interregional inequality, income distribution, structural change, resilience and input–output methods."
+  line_pubs: "All {n} publications in this line →"
+  selected_pubs: Selected publications
+  selected_lead: Each paper links to its publisher page and, where available, to its code and data.
+  full_list: "Full list ({n}) →"
+  publications: Publications
+  pubs_desc: Journal articles and book chapters by André Carrascal-Incera, with links to DOIs, code and data.
+  pubs_lead: Journal articles and book chapters, newest first, with links to the publisher and, where available, to the code and data.
+  m_publications: publications
+  m_citations: citations
+  m_h: h-index
+  m_i10: i10-index
+  citations_from: Citations from
+  also_on: Also on
+  show: Show
+  filter_all: All
+  filter_chapters: Book chapters
+  showing: "Showing {n} of {total}"
+  filter_group: Filter publications
+  doi_for: DOI for
+  article: Article
+  article_for: Article page for
+  code_data: Code &amp; data
+  code_for: Code and data for
+  projects: Projects
+  projects_desc: "Research projects of André Carrascal-Incera: Horizon Europe, Spanish Research Agency, ESRC and regional projects."
+  ongoing: Ongoing
+  recent: Recent
+  teaching: Teaching
+  teaching_desc: Courses and teaching materials by André Carrascal-Incera, University of Oviedo. Materials free to reuse under CC BY-NC 4.0.
+  materials: Materials
+  materials_soon: Materials coming soon
+  course_website: Course website →
+  materials_github: Materials on GitHub
+  experience: Teaching experience by degree
+  short_courses: Short courses
+  short_lead: Courses of my own for students and researchers, outside my university subjects. Open courses with their own website will be listed here too.
+  supervision: Supervision
+  phd: "PhD:"
+  theses: "Bachelor's and master's theses:"
+  licence_html: >-
+    <strong>Reusing these materials.</strong> Unless a file says otherwise, the teaching materials
+    on this site are © André Carrascal-Incera and licensed under
+    <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">Creative Commons
+    Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)</a>. You may share and adapt them
+    for non-commercial purposes, as long as you credit the author and link to this page.
+    Uploading them to note-sharing platforms that make money from uploads is commercial use and
+    is not allowed; please link here instead.
+  outreach: Outreach
+  outreach_title: Outreach and media
+  outreach_desc: The IIOA Historical Archive in Oviedo, talks, reports, blogs and media appearances by André Carrascal-Incera.
+  outreach_lead: "Research for audiences beyond academia: the IIOA Historical Archive, talks, policy reports, blogs and media."
+  talks: Talks, reports and media
+  in_press: "In the press:"
+  video: ▶ Video
+  link: Link
+  notfound: Page not found
+  notfound_text: The page you were looking for has moved or no longer exists.
+  go_home: Go to the home page
+es:
+  locale: es_ES
+  other_lang: en
+  other_label: EN
+  switch_label: Read in English
+  skip: Saltar al contenido
+  nav: {research: Investigación, publications: Publicaciones, projects: Proyectos, teaching: Docencia, outreach: Divulgación, cv: CV, contact: Contacto}
+  home_title: Economía, Universidad de Oviedo
+  email_me: Escríbeme
+  cv_pdf: CV (PDF, en inglés)
+  news: Novedades
+  contact: Contacto
+  service: Cargos
+  footer_licence: Materiales docentes bajo licencia <a href="{p}/teaching/#licence">CC BY-NC 4.0</a> · Código y datos en <a href="https://github.com/AndreCarrascal">GitHub</a> y Zenodo
+  research: Investigación
+  research_desc: "Líneas de investigación de André Carrascal-Incera: desigualdad interregional, distribución de la renta, cambio estructural, resiliencia y métodos input-output."
+  line_pubs: "Las {n} publicaciones de esta línea →"
+  selected_pubs: Publicaciones destacadas
+  selected_lead: Cada artículo enlaza a la página de la editorial y, cuando están disponibles, a su código y sus datos.
+  full_list: "Lista completa ({n}) →"
+  publications: Publicaciones
+  pubs_desc: Artículos y capítulos de libro de André Carrascal-Incera, con enlaces a los DOI, el código y los datos.
+  pubs_lead: Artículos en revistas y capítulos de libro, del más reciente al más antiguo, con enlaces a la editorial y, cuando están disponibles, al código y los datos.
+  m_publications: publicaciones
+  m_citations: citas
+  m_h: índice h
+  m_i10: índice i10
+  citations_from: Citas de
+  also_on: También en
+  show: Mostrar
+  filter_all: Todas
+  filter_chapters: Capítulos de libro
+  showing: "Mostrando {n} de {total}"
+  filter_group: Filtrar publicaciones
+  doi_for: DOI de
+  article: Artículo
+  article_for: Página del artículo
+  code_data: Código y datos
+  code_for: Código y datos de
+  projects: Proyectos
+  projects_desc: "Proyectos de investigación de André Carrascal-Incera: Horizonte Europa, Agencia Estatal de Investigación, ESRC y proyectos regionales."
+  ongoing: En curso
+  recent: Recientes
+  teaching: Docencia
+  teaching_desc: Asignaturas y materiales docentes de André Carrascal-Incera, Universidad de Oviedo. Materiales reutilizables con licencia CC BY-NC 4.0.
+  materials: Materiales
+  materials_soon: Materiales próximamente
+  course_website: Web del curso →
+  materials_github: Materiales en GitHub
+  experience: Experiencia docente por titulación
+  short_courses: Cursos breves
+  short_lead: Cursos propios para estudiantes e investigadores, fuera de mis asignaturas. Aquí aparecerán también los cursos abiertos con web propia.
+  supervision: Dirección de trabajos
+  phd: "Tesis doctorales:"
+  theses: "TFG y TFM:"
+  licence_html: >-
+    <strong>Reutilizar estos materiales.</strong> Salvo que un archivo indique otra cosa, los
+    materiales docentes de esta web son © André Carrascal-Incera y se distribuyen con licencia
+    <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license">Creative Commons
+    Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)</a>. Puedes compartirlos y adaptarlos
+    sin fines comerciales, siempre que cites al autor y enlaces a esta página. Subirlos a
+    plataformas de apuntes que ganan dinero con ellos es un uso comercial y no está permitido;
+    enlaza aquí en su lugar.
+  outreach: Divulgación
+  outreach_title: Divulgación y medios
+  outreach_desc: El Archivo Histórico de la IIOA en Oviedo, conferencias, informes, blogs y apariciones en medios de André Carrascal-Incera.
+  outreach_lead: "Investigación para públicos más allá de la universidad: el Archivo Histórico de la IIOA, conferencias, informes, blogs y medios."
+  talks: Conferencias, informes y medios
+  in_press: "En prensa:"
+  video: ▶ Vídeo
+  link: Enlace
+  notfound: Página no encontrada
+  notfound_text: La página que buscabas se ha movido o ya no existe.
+  go_home: Ir a la portada

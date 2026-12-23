@@ -2,71 +2,123 @@
 # Row fields: kind (short label on the left), text (HTML allowed), url + link_text (optional link),
 #             video (optional YouTube link, shown as "▶ Video"), image + alt (optional thumbnail),
 #             image_wide: true for wide figures such as maps
+# Fields ending in _es are the Spanish version.
 feature:
   label: REGIOlab Regional Observatory · Nº 79 · 2026
+  label_es: Observatorio Regional de REGIOlab · Nº 79 · 2026
   title: "La transformación del tejido productivo asturiano (1995–2021): una perspectiva de redes"
   lang: es
   text: >-
     How the links between Asturian industries have changed over a quarter of a century, read
     as a network of input–output flows. The same analysis underpins C_InnovA report Nº 13.
+  text_es: >-
+    Cómo han cambiado en un cuarto de siglo los vínculos entre los sectores de la economía
+    asturiana, leídos como una red de flujos input-output. El mismo análisis sustenta el
+    informe Nº 13 de C_InnovA.
   image: asturias-network-2021.jpg
   alt: >-
     Network diagram of the Asturian economy in 2021: industries drawn as circles coloured by
     sector and joined by their input–output flows
+  alt_es: >-
+    Diagrama de red de la economía asturiana en 2021: los sectores aparecen como círculos de
+    colores según su tipo, unidos por sus flujos input-output
   caption: Input–output network of the Asturian economy, 2021, from SADEI tables.
+  caption_es: Red input-output de la economía asturiana, 2021, a partir de las tablas de SADEI.
   url: /assets/docs/regiolab-observatorio-79.pdf
   link_text: Read the report (PDF, in Spanish)
+  link_text_es: Leer el informe (PDF)
 
 rows:
   - kind: Keynote
+    kind_es: Conferencia plenaria
     text: >-
       <span lang="es">“¿Es posible el crecimiento territorialmente inclusivo? Fuerzas
       centrípetas, políticas de cohesión y la búsqueda de un <em>decoupling</em> territorial”</span>,
       XVIII Colombian Congress of Regional Science, Universidad Surcolombiana, Neiva,
       6 November 2026
+    text_es: >-
+      «¿Es posible el crecimiento territorialmente inclusivo? Fuerzas centrípetas, políticas de
+      cohesión y la búsqueda de un <em>decoupling</em> territorial», XVIII Congreso Colombiano de
+      Ciencia Regional, Universidad Surcolombiana, Neiva, 6 de noviembre de 2026
   - kind: Webinar
+    kind_es: Seminario web
     text: >-
       Speaker at the Regional Studies Association webinar for the 20th anniversary of
       <em>Spatial Economic Analysis</em>, with authors of the anniversary special issue, July 2026
+    text_es: >-
+      Ponente en el seminario web de la Regional Studies Association por el 20 aniversario de
+      <em>Spatial Economic Analysis</em>, con autores del número especial, julio de 2026
     video: https://www.youtube.com/watch?v=1EvaBoHUoG0&t=1109s
   - kind: Moderator
+    kind_es: Moderador
     text: >-
       Moderated a panel at <span lang="es">“La Asturias que funciona”</span>, the annual
       meetings of La Nueva España's Club Prensa Asturiana and the Faculty of Economics and
       Business, October 2026
+    text_es: >-
+      Moderador de una mesa en «La Asturias que funciona», las jornadas anuales del Club Prensa
+      Asturiana de La Nueva España y la Facultad de Economía y Empresa, octubre de 2026
     url: https://www.lne.es/asturias/2026/10/30/cuarta-jornada-asturias-funciona-pone-135905419.html
     link_text: La Nueva España
   - kind: Moderator
+    kind_es: Moderador
     text: >-
       Co-moderated “Whatever It Takes”, Mario Draghi's meeting with students and lecturers at
       the Faculty of Economics and Business, during the 2025 Princess of Asturias Awards week.
+    text_es: >-
+      Comoderador de «Whatever It Takes», el encuentro de Mario Draghi con estudiantes y
+      profesores en la Facultad de Economía y Empresa, durante la semana de los Premios Princesa
+      de Asturias 2025.
     image: draghi-panel.jpg
     alt: Mario Draghi on stage with the moderators of the talk, including André Carrascal-Incera
+    alt_es: Mario Draghi en el escenario con los moderadores del encuentro, entre ellos André Carrascal-Incera
   - kind: Webinar
+    kind_es: Seminario web
     text: >-
       “Once upon a time in a Pandemic: Economic exposure of the UK regions to COVID-19”, invited
       webinar at the 7th Permanent Workshop of the Hispano-American Input–Output Society (SHAIO),
       29 October 2020
+    text_es: >-
+      <span lang="en">«Once upon a time in a Pandemic: Economic exposure of the UK regions to
+      COVID-19»</span>, seminario web invitado en el 7.º Workshop Permanente de la Sociedad
+      Hispanoamericana de Análisis Input-Output (SHAIO), 29 de octubre de 2020
     video: https://www.youtube.com/watch?v=WvpDREngIgQ
   - kind: Policy
+    kind_es: Políticas
     text: >-
       Our work on UK interregional inequality was cited in the <em>Levelling Up the United
       Kingdom</em> White Paper and in OECD Regional Development Papers, and covered by the
       Financial Times, The Guardian and The Conversation.
+    text_es: >-
+      Nuestro trabajo sobre la desigualdad interregional en el Reino Unido se citó en el libro
+      blanco <em lang="en">Levelling Up the United Kingdom</em> y en los OECD Regional
+      Development Papers, y lo recogieron el Financial Times, The Guardian y The Conversation.
   - kind: Observatory
+    kind_es: Observatorio
     text: >-
       <a href="https://www.regiolab.es/observatorio/">REGIOlab Regional Observatory</a>:
       Nº 73 <a href="/assets/docs/regiolab-observatorio-73.pdf" lang="es">“La concentración espacial de la
       producción en Asturias: una perspectiva de las últimas 4 décadas”</a> (2024) and Nº 79
       <a href="/assets/docs/regiolab-observatorio-79.pdf" lang="es">“La transformación del tejido productivo
       asturiano (1995–2021): una perspectiva de redes”</a> (2026). PDF, in Spanish.
+    text_es: >-
+      <a href="https://www.regiolab.es/observatorio/">Observatorio Regional de REGIOlab</a>:
+      Nº 73 <a href="/assets/docs/regiolab-observatorio-73.pdf">«La concentración espacial de la
+      producción en Asturias: una perspectiva de las últimas 4 décadas»</a> (2024) y Nº 79
+      <a href="/assets/docs/regiolab-observatorio-79.pdf">«La transformación del tejido productivo
+      asturiano (1995–2021): una perspectiva de redes»</a> (2026), en PDF.
     image: asturias-vab-map-1980-2020.jpg
     image_wide: true
     alt: >-
       Map of Asturian municipalities coloured by their change in share of regional output between
       1980 and 2020: gains in blue around Oviedo, Gijón, Siero and Llanera, losses in red in the
       mining valleys and the rural south-west
+    alt_es: >-
+      Mapa de los concejos asturianos según el cambio en su peso en la producción regional entre
+      1980 y 2020: ganancias en azul en torno a Oviedo, Gijón, Siero y Llanera, pérdidas en rojo
+      en las cuencas mineras y el suroccidente rural
   - kind: Reports
+    kind_es: Informes
     text: >-
       Cátedra C_InnovA reports (PDF, in Spanish):
       <a href="/assets/docs/cinnova-informe-13-2026.pdf">Nº 13 (2026)</a>, the transformation of the Asturian productive structure and its smart specialisation strategy;
@@ -74,23 +126,48 @@ rows:
       <a href="/assets/docs/cinnova-informe-08-2023.pdf">Nº 08 (2023)</a>, short- and long-term impact of public R&amp;D support;
       <a href="/assets/docs/cinnova-informe-01-2020.pdf">Nº 01 (2020)</a>, sectoral analysis for a regional smart specialisation strategy.
       With press and TV coverage.
+    text_es: >-
+      Informes de la Cátedra C_InnovA (PDF):
+      <a href="/assets/docs/cinnova-informe-13-2026.pdf">Nº 13 (2026)</a>, transformación del tejido productivo asturiano y su estrategia de especialización inteligente;
+      <a href="/assets/docs/cinnova-informe-10-2024.pdf">Nº 10 (2024)</a>, impacto y retorno fiscal de las ayudas públicas a la I+D+i;
+      <a href="/assets/docs/cinnova-informe-08-2023.pdf">Nº 08 (2023)</a>, impacto a corto y largo plazo de las ayudas públicas a la I+D+i;
+      <a href="/assets/docs/cinnova-informe-01-2020.pdf">Nº 01 (2020)</a>, análisis sectorial para una estrategia regional de especialización inteligente.
+      Con eco en prensa y televisión.
     image: cinnova13-specialisation-productivity.jpg
     alt: >-
       Scatter plot of Asturian industries by specialisation (location quotient) and relative
       productivity in 2021, divided into solid, potential, weak and other sectors
+    alt_es: >-
+      Gráfico de dispersión de los sectores asturianos según su especialización (cociente de
+      localización) y su productividad relativa en 2021, divididos en sólidos, con potencial,
+      débiles y otros
   - kind: Blog
     text: >-
       <a href="https://aecr.org/es/impacto-a-corto-plazo-de-la-idi-una-aproximacion-para-el-caso-de-asturias/" lang="es">“Impacto a corto plazo de la I+D+i: una aproximación para el caso de
       Asturias”</a>, <em lang="es">La riqueza de las regiones</em> (ABC and AECR), 2024
+    text_es: >-
+      <a href="https://aecr.org/es/impacto-a-corto-plazo-de-la-idi-una-aproximacion-para-el-caso-de-asturias/">«Impacto a corto plazo de la I+D+i: una aproximación para el caso de
+      Asturias»</a>, <em>La riqueza de las regiones</em> (ABC y AECR), 2024
   - kind: Press
+    kind_es: Prensa
     text: >-
       Our economic impact study of the Oviedo Cup youth football tournament in La Nueva España,
       2023: <a href="https://www.lne.es/oviedo/2023/05/28/estudio-universitario-cifra-impacto-oviedo-87982521.html">28 May</a> · <a href="https://www.lne.es/oviedo/2023/09/04/oviedo-cup-genero-facturacion-8-91670251.html">4 September</a> · <a href="https://www.lne.es/oviedo/2023/09/12/oviedo-cup-atrae-turismo-genera-91979616.html">12 September</a>
+    text_es: >-
+      Nuestro estudio de impacto económico del torneo de fútbol base Oviedo Cup en La Nueva
+      España, 2023: <a href="https://www.lne.es/oviedo/2023/05/28/estudio-universitario-cifra-impacto-oviedo-87982521.html">28 de mayo</a> · <a href="https://www.lne.es/oviedo/2023/09/04/oviedo-cup-genero-facturacion-8-91670251.html">4 de septiembre</a> · <a href="https://www.lne.es/oviedo/2023/09/12/oviedo-cup-atrae-turismo-genera-91979616.html">12 de septiembre</a>
   - kind: TV
+    kind_es: Televisión
     text: Interviews on TPA about Mario Draghi's visit to the Faculty of Economics and Business
+    text_es: Entrevistas en TPA sobre la visita de Mario Draghi a la Facultad de Economía y Empresa
   - kind: Birmingham
     text: >-
       City-REDI blogs and briefings (2019–2020): the three-part
       <a href="https://blog.bham.ac.uk/cityredi/economic-exposure-to-covid-19-the-situation-in-the-west-midlands-region/">“Economic Exposure to COVID-19”</a>
       series, <a href="https://blog.bham.ac.uk/cityredi/?p=7405">“Universities and Regional Economies: A Peek Into the Wild Side”</a>,
       two briefings on the West Midlands economy and the video <a href="https://www.youtube.com/watch?v=YVhffGOO_6M">“What are the economic impacts of COVID-19 on the West Midlands?”</a> (May 2020).
+    text_es: >-
+      Blogs e informes breves de City-REDI (2019–2020): la serie en tres partes
+      <a href="https://blog.bham.ac.uk/cityredi/economic-exposure-to-covid-19-the-situation-in-the-west-midlands-region/" lang="en">«Economic Exposure to COVID-19»</a>,
+      <a href="https://blog.bham.ac.uk/cityredi/?p=7405" lang="en">«Universities and Regional Economies: A Peek Into the Wild Side»</a>,
+      dos informes sobre la economía de las West Midlands y el vídeo <a href="https://www.youtube.com/watch?v=YVhffGOO_6M" lang="en">«What are the economic impacts of COVID-19 on the West Midlands?»</a> (mayo de 2020).

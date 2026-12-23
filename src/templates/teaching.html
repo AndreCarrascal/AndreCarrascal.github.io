@@ -1,11 +1,11 @@
 {% extends "base.html" %}
-{% block title %}Teaching · {{ site.name }}{% endblock %}
-{% block description %}Courses and teaching materials by {{ site.name }}, University of Oviedo. Materials free to reuse under CC BY-NC 4.0.{% endblock %}
+{% block title %}{{ t.teaching }} · {{ site.name }}{% endblock %}
+{% block description %}{{ t.teaching_desc }}{% endblock %}
 {% block main %}
 <section class="page-head">
 <div class="wrap">
-<p class="eyebrow">Teaching · {{ teaching.year }}</p>
-<h1>Teaching</h1>
+<p class="eyebrow">{{ t.teaching }} · {{ teaching.year }}</p>
+<h1>{{ t.teaching }}</h1>
 <p class="lead">{{ teaching.intro }}</p>
 </div>
 </section>
@@ -14,11 +14,11 @@
 {%- for c in teaching.courses %}
 <div class="course-block" id="{{ c.slug }}">
 <h2>{{ c.name }}</h2>
-<p class="sub">{% if c.name_es %}<span lang="es">{{ c.name_es }}</span> · {% endif %}{{ c.programme }}{% if c.role %} · {{ c.role }}{% endif %}</p>
+<p class="sub">{% if lang == 'en' and c.name_es %}<span lang="es">{{ c.name_es }}</span> · {% endif %}{{ c.programme }}{% if c.role %} · {{ c.role }}{% endif %}</p>
 {%- if c.website or c.repo %}
 <div class="course-links">
-{%- if c.website %}<a class="btn primary" href="{{ c.website }}">Course website →</a>{% endif %}
-{%- if c.repo %}<a class="btn" href="{{ c.repo }}">Materials on GitHub</a>{% endif %}
+{%- if c.website %}<a class="btn primary" href="{{ c.website }}">{{ t.course_website }}</a>{% endif %}
+{%- if c.repo %}<a class="btn" href="{{ c.repo }}">{{ t.materials_github }}</a>{% endif %}
 </div>
 {%- endif %}
 {%- if c.materials %}
@@ -28,14 +28,14 @@
 {%- endfor %}
 </ul>
 {%- elif not c.website %}
-<span class="empty">Materials coming soon</span>
+<span class="empty">{{ t.materials_soon }}</span>
 {%- endif %}
 </div>
 {%- endfor %}
 
 {%- if teaching.experience %}
 <div class="previous" id="experience">
-<h2 class="label">Teaching experience by degree</h2>
+<h2 class="label">{{ t.experience }}</h2>
 {%- for u in teaching.experience %}
 <div class="uni">
 <p class="uni-name">{{ u.university }} <span class="mono">{{ u.years }}</span></p>
@@ -48,17 +48,17 @@
 {%- endif %}
 
 <div class="own" id="courses">
-<h2 class="h2" style="font-size:28px">Short courses</h2>
-<p class="lead" style="font-size:16px">Courses of my own for students and researchers, outside my university subjects. Open courses with their own website will be listed here too.</p>
+<h2 class="h2" style="font-size:28px">{{ t.short_courses }}</h2>
+<p class="lead" style="font-size:16px">{{ t.short_lead }}</p>
 <div class="courses">
 {%- for c in teaching.own_courses %}
 <div class="course">
-<h3>{{ c.title }}</h3>
+<h3 lang="en">{{ c.title }}</h3>
 {%- if c.subtitle %}<p style="color:var(--body)">{{ c.subtitle }}</p>{% endif %}
 <p>{{ c.where }} · {{ c.date }}</p>
 {%- if c.website or c.repo %}
 <p style="margin-top:auto;display:flex;flex-wrap:wrap;gap:0 16px">
-{%- if c.website %}<a class="more" style="padding-bottom:0" href="{{ c.website }}">Course website →</a>{% endif %}
+{%- if c.website %}<a class="more" style="padding-bottom:0" href="{{ c.website }}">{{ t.course_website }}</a>{% endif %}
 {%- if c.repo %}<a class="more" style="padding-bottom:0" href="{{ c.repo }}">GitHub →</a>{% endif %}
 </p>
 {%- endif %}
@@ -68,17 +68,15 @@
 </div>
 
 <div class="supervision">
-<h2 class="label">Supervision</h2>
-<p class="plain-list"><strong style="font-weight:600;color:var(--ink)">PhD:</strong> {% for w in teaching.phd %}{{ w }}{% if not loop.last %}; {% endif %}{% endfor %}.</p>
+<h2 class="label">{{ t.supervision }}</h2>
+<p class="plain-list"><strong style="font-weight:600;color:var(--ink)">{{ t.phd }}</strong> {% for w in teaching.phd %}{{ w }}{% if not loop.last %}; {% endif %}{% endfor %}.</p>
 {%- if teaching.theses %}
-<p class="plain-list" style="margin-top:10px"><strong style="font-weight:600;color:var(--ink)">Bachelor's and master's theses:</strong> {{ teaching.theses }}</p>
+<p class="plain-list" style="margin-top:10px"><strong style="font-weight:600;color:var(--ink)">{{ t.theses }}</strong> {{ teaching.theses }}</p>
 {%- endif %}
 </div>
 
 <div class="licence" id="licence">
-<strong>Reusing these materials.</strong> Unless a file says otherwise, the teaching materials on this site are © {{ site.name }} and licensed under
-<a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)</a>.
-You may share and adapt them for non-commercial purposes, as long as you credit the author and link to this page. Uploading them to note-sharing platforms that make money from uploads is commercial use and is not allowed; please link here instead.
+{{ t.licence_html|safe }}
 </div>
 </div>
 </section>

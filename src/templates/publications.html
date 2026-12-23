@@ -1,27 +1,27 @@
 {% extends "base.html" %}
-{% from "macros.html" import pub_row, page_head %}
-{% block title %}Publications · {{ site.name }}{% endblock %}
-{% block description %}Journal articles and book chapters by {{ site.name }}, with links to DOIs, code and data.{% endblock %}
+{% from "macros.html" import pub_row, page_head with context %}
+{% block title %}{{ t.publications }} · {{ site.name }}{% endblock %}
+{% block description %}{{ t.pubs_desc }}{% endblock %}
 {% block main %}
-{{ page_head('Research', 'Publications', 'Journal articles and book chapters, newest first, with links to the publisher and, where available, to the code and data.') }}
+{{ page_head(t.research, t.publications, t.pubs_lead) }}
 
 <section style="padding-bottom:88px">
 <div class="wrap">
 <div class="metrics">
-<div class="metric"><span class="num">{{ pub_count }}</span><span class="lab">publications</span></div>
-<div class="metric"><span class="num">{{ "{:,}".format(metrics.citations) }}</span><span class="lab">citations</span></div>
-<div class="metric"><span class="num">{{ metrics.h_index }}</span><span class="lab">h-index</span></div>
-<div class="metric"><span class="num">{{ metrics.i10_index }}</span><span class="lab">i10-index</span></div>
-<p class="metrics-src">Citations from <a href="{{ metrics.url }}">{{ metrics.source }}</a>, {{ metrics.date }}. Also on {% for p in site.profiles if p.name == 'ORCID' %}<a href="{{ p.url }}">ORCID</a>{% endfor %}.</p>
+<div class="metric"><span class="num">{{ pub_count }}</span><span class="lab">{{ t.m_publications }}</span></div>
+<div class="metric"><span class="num">{{ ("{:,}".format(metrics.citations)).replace(",", ".") if lang == "es" else "{:,}".format(metrics.citations) }}</span><span class="lab">{{ t.m_citations }}</span></div>
+<div class="metric"><span class="num">{{ metrics.h_index }}</span><span class="lab">{{ t.m_h }}</span></div>
+<div class="metric"><span class="num">{{ metrics.i10_index }}</span><span class="lab">{{ t.m_i10 }}</span></div>
+<p class="metrics-src">{{ t.citations_from }} <a href="{{ metrics.url }}">{{ metrics.source }}</a>, {{ metrics.date }}. {{ t.also_on }} {% for pr in site.profiles if pr.name == 'ORCID' %}<a href="{{ pr.url }}">ORCID</a>{% endfor %}.</p>
 </div>
 
-<div class="filters" role="group" aria-label="Filter publications">
-<span class="filters-lab">Show</span>
+<div class="filters" role="group" aria-label="{{ t.filter_group }}">
+<span class="filters-lab">{{ t.show }}</span>
 {%- for f in filters %}
 <button type="button" class="filter" data-filter="{{ f.key }}" aria-pressed="{{ 'true' if f.key == 'all' else 'false' }}">{{ f.label|safe }} <span class="count">{{ f.count }}</span></button>
 {%- endfor %}
 </div>
-<p class="showing" aria-live="polite"></p>
+<p class="showing" aria-live="polite" data-tpl="{{ t.showing }}"></p>
 
 <div class="pubs pubs-years">
 {%- for y in years %}
@@ -59,7 +59,7 @@
       if (vis.length) { vis[vis.length - 1].classList.add('lastv'); lastGroup = g; }
     });
     if (lastGroup) lastGroup.classList.add('lastv');
-    showing.textContent = key === 'all' ? '' : 'Showing ' + n + ' of ' + pubs.length;
+    showing.textContent = key === 'all' ? '' : showing.dataset.tpl.replace('{n}', n).replace('{total}', pubs.length);
     if (push) history.replaceState(null, '', key === 'all' ? location.pathname : (key === 'chapter' ? '#chapters' : '#line-' + key));
   }
   chips.forEach(function (c) { c.addEventListener('click', function () { apply(c.dataset.filter, true); }); });
