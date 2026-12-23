@@ -113,8 +113,8 @@ ni `sitemap.xml`: se sobrescriben al generar.
 - Libro/curso online de introducción al input-output y multirregional: irá en su propio
   repositorio y se enlazará desde `own_courses` en Teaching (no hay página Book; `book.yml` es
   solo un borrador).
-- DOI del artículo de *Humanities and Social Sciences Communications* (2026), enlaces a las
-  entrevistas en TPA. (Las diapositivas
+- Enlaces a las entrevistas en TPA. (Cuando salga la versión definitiva del artículo de
+  *Humanities and Social Sciences Communications*, añadir volumen y número en `details:`.) (Las diapositivas
   de Neiva no se publican: decisión de André.) (Los observatorios y los informes C_InnovA están en `assets/docs/`.)
 - Materiales de las asignaturas 2026–27. Primero: repositorio de Análisis Económico del
   Turismo (piloto); el curso siguiente, el resto de asignaturas.
