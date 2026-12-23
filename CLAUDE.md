@@ -28,6 +28,7 @@ páginas), `/research/` (líneas + publicaciones destacadas), `/publications/` (
 | Difusión y medios                     | `src/data/outreach.yml`        |
 | Libro online                          | `src/data/book.yml`            |
 | Archivo histórico IIOA                | `src/data/archive.yml`         |
+| Apartados que solo salen en el CV     | `src/data/cv.yml`              |
 | Diseño (colores, tamaños)             | `assets/css/site.css`          |
 | Estructura de las páginas             | `src/templates/*.html`         |
 
@@ -47,6 +48,11 @@ Cada archivo `.yml` explica sus campos en los comentarios del principio.
 4. Haz commit de **todo** (datos + HTML generado) con un mensaje claro y súbelo a `main`.
    GitHub Pages publica en uno o dos minutos.
 5. Dile a André qué cambiaste.
+
+**CV en PDF** (`assets/docs/Carrascal-Incera_CV.pdf`): se genera con `python3 src/make_cv.py`
+(que también regenera la web) a partir de `cv.yml` y de las publicaciones, proyectos, docencia y
+difusión de los demás archivos. Necesita Playwright y Chrome/Chromium. Regenéralo siempre que
+cambien publicaciones, cargos o proyectos, y actualiza `updated:` en `cv.yml`.
 
 Nunca edites a mano los `index.html` (de la raíz y de cada carpeta de sección), `404.html`
 ni `sitemap.xml`: se sobrescriben al generar.
@@ -85,7 +91,7 @@ ni `sitemap.xml`: se sobrescriben al generar.
 
 ## Pendiente (a fecha de diciembre de 2026)
 
-- CV en PDF público (sin datos personales) → `assets/docs/` y `cv:` en `site.yml`.
+- Confirmar con André la fecha en que pasó a Profesor Titular (para el CV).
 - Versión en español (`/es/`) con selector EN/ES.
 - Libro online «Input–Output and Spatial Inequality» (título y capítulos son una propuesta).
 - DOI del artículo de *Humanities and Social Sciences Communications* (2026) y enlaces de los

@@ -1,3 +1,4 @@
 PyYAML>=6
 Jinja2>=3.1
 Pillow>=10
+playwright>=1.40  # only for src/make_cv.py

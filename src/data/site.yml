@@ -7,16 +7,17 @@ description: >-
 eyebrow: Economics · University of Oviedo · REGIOlab
 role: Associate Professor (Profesor Titular), Department of Economics, University of Oviedo
 bio: >-
-  I study how income is generated and distributed across regions, and why those processes
-  differ from place to place. My tools are multiregional input–output tables, social
-  accounting matrices and general equilibrium models. Before Oviedo I was a Research Fellow
-  at City-REDI, University of Birmingham, and a visiting scholar at the University of
-  Illinois (REAL), Groningen and Salerno.
+  I study how income is generated and distributed across regions, and the differences and
+  asymmetries involved in those processes. My tools are multiregional input–output tables,
+  social accounting matrices and general equilibrium models. I did my PhD and a postdoctoral
+  fellowship at the University of Santiago de Compostela, and was a Research Fellow at
+  City-REDI, University of Birmingham, before joining Oviedo. I have also been a visiting
+  scholar at the University of Illinois (REAL), Groningen and Salerno.
 portrait: portrait.jpg
 portrait_alt: Portrait of André Carrascal-Incera
 email: carrascalandre@uniovi.es
 # Leave cv empty until a public CV PDF is in assets/docs/. Then write e.g. cv: /assets/docs/cv.pdf
-cv: ""
+cv: /assets/docs/Carrascal-Incera_CV.pdf
 address: |-
   Department of Economics, Faculty of Economics and Business<br>
   University of Oviedo, Avda. del Cristo s/n, 33006 Oviedo, Spain
@@ -28,5 +29,5 @@ profiles:
   - {name: GitHub, url: "https://github.com/AndreCarrascal"}
 service:
   - Associate Editor, <em>Regional Studies, Regional Science</em>
+  - Associate Editor, <em>Revista Galega de Economía</em>
   - Executive Board, Spanish Regional Science Association (AECR)
-  - Editorial Board, <em>Revista Galega de Economía</em>

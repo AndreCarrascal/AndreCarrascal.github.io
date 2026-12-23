@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ site.name }} · Curriculum Vitae</title>
+<style>
+@font-face{font-family:"Plex";font-weight:400;src:url({{ fonts }}/ibm-plex-sans-latin-400-normal.woff2)}
+@font-face{font-family:"Plex";font-weight:400;font-style:italic;src:url({{ fonts }}/ibm-plex-sans-latin-400-italic.woff2)}
+@font-face{font-family:"Plex";font-weight:600;src:url({{ fonts }}/ibm-plex-sans-latin-600-normal.woff2)}
+@font-face{font-family:"Plex";font-weight:700;src:url({{ fonts }}/ibm-plex-sans-latin-700-normal.woff2)}
+@font-face{font-family:"PlexMono";font-weight:400;src:url({{ fonts }}/ibm-plex-mono-latin-400-normal.woff2)}
+@font-face{font-family:"PlexMono";font-weight:500;src:url({{ fonts }}/ibm-plex-mono-latin-500-normal.woff2)}
+@page{size:A4;margin:18mm 18mm 18mm 18mm}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Plex",sans-serif;font-size:9.5pt;line-height:1.4;color:#36424F}
+a{color:#1B5A8C;text-decoration:none}
+h1{margin:0;font-size:24pt;font-weight:700;letter-spacing:-.02em;color:#0F1F2E;line-height:1.1}
+.role{margin:4px 0 0;font-size:11pt;font-weight:600;color:#0F1F2E}
+.contact{margin:8px 0 0;font-family:"PlexMono",monospace;font-size:8.4pt;color:#5A6573;line-height:1.6}
+.contact a{color:#1B5A8C}
+.top{border-bottom:2px solid #0F1F2E;padding-bottom:12px;margin-bottom:4px}
+h2{margin:14px 0 5px;font-family:"PlexMono",monospace;font-size:8.6pt;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#1B5A8C;border-bottom:1px solid #DDE3EA;padding-bottom:3px;break-after:avoid}
+h3{margin:10px 0 4px;font-size:9.6pt;font-weight:600;color:#0F1F2E;break-after:avoid}
+.row{display:flex;gap:12px;margin:0 0 3px;break-inside:avoid}
+.row .y{flex:0 0 62px;font-family:"PlexMono",monospace;font-size:8.4pt;color:#1B5A8C;padding-top:1px}
+.row .t{flex:1}
+.pub{margin:0 0 4px;break-inside:avoid}
+.pub .ti{color:#0F1F2E;font-weight:600}
+.pub .doi{font-family:"PlexMono",monospace;font-size:7.8pt}
+strong{font-weight:600;color:#0F1F2E}
+p{margin:0}
+.muted{color:#5A6573}
+.updated{margin-top:18px;font-size:8pt;color:#5A6573}
+</style>
+</head>
+<body>
+<div class="top">
+<h1>{{ site.name }}</h1>
+<p class="role">{{ site.role }}</p>
+<p class="contact">{{ site.address|replace('<br>', ' · ')|safe }}<br>
+<a href="mailto:{{ site.email }}">{{ site.email }}</a> · <a href="{{ site.url }}">{{ site.url|replace('https://', '') }}</a> · ORCID <a href="https://orcid.org/0000-0001-9762-1636">0000-0001-9762-1636</a></p>
+</div>
+
+<h2>Research interests</h2>
+<p>{{ cv.interests }}</p>
+
+{% macro rows(items) %}{% for r in items %}<div class="row"><span class="y">{{ r.year }}</span><span class="t">{{ r.text|safe }}</span></div>{% endfor %}{% endmacro %}
+
+<h2>Positions</h2>
+{{ rows(cv.positions) }}
+
+<h2>Education</h2>
+{{ rows(cv.education) }}
+
+<h2>Research stays</h2>
+{{ rows(cv.stays) }}
+
+<h2>Academic management</h2>
+{{ rows(cv.management) }}
+
+<h2>Awards</h2>
+{{ rows(cv.awards) }}
+
+<h2>Publications</h2>
+{%- for g in groups %}
+<h3>{{ g.label }} ({{ g.entries|length }})</h3>
+{%- for p in g.entries %}
+<p class="pub"><span class="muted">{{ p.year }}.</span> {{ p.authors|highlight }}. <span class="ti"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.title }}</span>. <em>{{ p.venue|safe }}</em>{% if p.details %}, {{ p.details }}{% endif %}.{% if p.doi %} <a class="doi" href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a>{% endif %}{% for b in p.badges or [] %}{% if b.kind == 'award' %} <strong>{{ b.text }}.</strong>{% endif %}{% endfor %}</p>
+{%- endfor %}
+{%- endfor %}
+
+<h2>Research projects</h2>
+{%- for p in projects.ongoing %}
+<div class="row"><span class="y">ongoing</span><span class="t"><strong>{{ p.name }}</strong>. {{ p.text }}. <span class="muted">{{ p.meta }}</span></span></div>
+{%- endfor %}
+{%- for p in projects.recent %}
+<div class="row"><span class="y">recent</span><span class="t"><strong>{{ p.name }}</strong>. <span class="muted">{{ p.meta }}</span></span></div>
+{%- endfor %}
+{%- for p in cv.other_projects %}
+<div class="row"><span class="y">earlier</span><span class="t"><strong>{{ p.name }}</strong>. <span class="muted">{{ p.meta }}</span></span></div>
+{%- endfor %}
+<p style="margin-top:4px">{{ projects.note }}</p>
+
+<h2>Invited talks</h2>
+{{ rows(cv.invited) }}
+
+<h2>Conference presentations</h2>
+{{ rows(cv.conferences) }}
+
+<h2>Teaching</h2>
+{{ rows(cv.teaching_history) }}
+<div class="row"><span class="y">PhD</span><span class="t">{% for w in teaching.phd %}{{ w }}{% if not loop.last %}; {% endif %}{% endfor %}</span></div>
+<div class="row"><span class="y">courses</span><span class="t">{% for w in teaching.workshops %}{{ w }}{% if not loop.last %}; {% endif %}{% endfor %}</span></div>
+
+<h2>Service to the profession</h2>
+{{ rows(cv.service) }}
+<div class="row"><span class="y">referee</span><span class="t">{{ cv.referee|safe }}</span></div>
+<div class="row"><span class="y">member</span><span class="t">{{ cv.memberships }}</span></div>
+
+<h2>Outreach</h2>
+{%- for r in outreach.rows %}
+<div class="row"><span class="y">{{ r.kind|lower }}</span><span class="t">{{ r.text|safe }}</span></div>
+{%- endfor %}
+
+<p class="updated">Updated {{ cv.updated }}. Full list of publications with links: {{ site.url|replace('https://', '') }}/publications/</p>
+</body>
+</html>
