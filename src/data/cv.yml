@@ -29,9 +29,9 @@ management:
   - {year: "2022–2026", text: "Vice-Dean for International Accreditations, Faculty of Economics and Business, University of Oviedo (AACSB accreditation)"}
 
 awards:
-  - {year: "2020", text: "Best Paper Award for 2020, <em>Structural Change and Economic Dynamics</em> (announced November 2026), for “Income distributions in multi-sector analysis: Miyazawa's fundamental equation of income formation revisited” (with A. E. Steenge and M. Serrano)"}
-  - {year: "2018", text: "Cuadrado Roura Award to the best conference paper by a young scholar, International Conference on Regional Science (AECR), Valencia"}
-  - {year: "2015", text: "Valentín Paz Andrade Award to the best paper on the Galician economy, for “Tourism and income distribution: evidence from a developed regional economy” (<em>Tourism Management</em>)"}
+  - {year: "2020", text: "<a href=\"https://www.sciencedirect.com/journal/structural-change-and-economic-dynamics/about/announcements/best-paper-award-winners-for-2020-2025\">Best Paper Award for 2020</a>, <em>Structural Change and Economic Dynamics</em> (announced November 2026), for “Income distributions in multi-sector analysis: Miyazawa's fundamental equation of income formation revisited” (with A. E. Steenge and M. Serrano)"}
+  - {year: "2018", text: "<a href=\"https://aecr.org/es/congresos/premios-juan-ramon-cuadrado-a-los-jovenes-investigadores/\">Juan Ramón Cuadrado Award for Young Researchers</a>, Spanish Regional Science Association (AECR), for “Consequences of the starting point: locational scarring effects in Spain” (with D. Gutiérrez-Posada), International Conference on Regional Science, València"}
+  - {year: "2015", text: "<a href=\"https://www.usc.gal/gl/xornal/novas/traballo-efectos-turismo-economia-rexional-gana-premio-investigacion-economia-galicia\">Valentín Paz Andrade Research Award on the Galician Economy</a>, University of Santiago de Compostela, for “Tourism and income distribution: evidence from a developed regional economy” (<em>Tourism Management</em>, with M. Fernández-Fernández)"}
   - {year: "2014", text: "PhD Dissertation Award in Economics and Business, University of Santiago de Compostela"}
 
 invited:

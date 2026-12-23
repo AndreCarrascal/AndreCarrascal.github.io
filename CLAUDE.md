@@ -13,9 +13,11 @@ André pide los cambios desde el chat; Claude los hace aquí y los sube.
 
 El contenido vive en archivos de datos; las páginas HTML se generan con un script.
 
-Páginas: portada (`/`: presentación + novedades; el contacto va en el pie de todas las
-páginas), `/research/` (líneas + publicaciones destacadas), `/publications/` (lista completa),
-`/teaching/`, `/book/`, `/projects/` (proyectos + archivo IIOA) y `/outreach/`.
+Páginas (en el orden del menú): portada (`/`: presentación + novedades; el contacto va en el
+pie de todas las páginas), `/research/` (líneas + publicaciones destacadas), `/publications/`
+(cifras de Google Scholar en `metrics.yml`, filtros por línea y lista por años; cada
+publicación lleva `lines:`), `/projects/` (proyectos + archivo IIOA), `/teaching/`, `/book/` y
+`/outreach/`.
 
 | Para cambiar…                         | Edita                          |
 |---------------------------------------|--------------------------------|
@@ -86,8 +88,10 @@ ni `sitemap.xml`: se sobrescriben al generar.
   web generada en `docs/`), publicado en `https://andrecarrascal.github.io/<repositorio>/`,
   con licencia CC BY-NC 4.0 y una *release* por curso (con Zenodo da un DOI citable). En
   `teaching.yml` pon `website:` y `repo:` para que la página Teaching enlace a ella.
-- **Código y datos de artículos:** cada artículo va en su propio repositorio de GitHub, conectado
-  a Zenodo para tener DOI. Cuando exista, pon `code: 10.5281/zenodo.NNNN` en la publicación.
+- **Código y datos de artículos:** pon `code:` solo cuando exista de verdad (DOI de Zenodo o
+  enlace, p. ej. Mendeley Data). André no quiere etiquetas de «soon». Para los nuevos, lo ideal es
+  un repositorio de GitHub por artículo, conectado a Zenodo para tener DOI.
+- **No** hay apartado de informes ni *working papers* en Publications (decisión de André).
 
 ## Pendiente (a fecha de diciembre de 2026)
 

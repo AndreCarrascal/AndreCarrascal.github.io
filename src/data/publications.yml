@@ -11,7 +11,8 @@
 #   url: link to the article if there is no DOI (optional)
 #   lang: es | gl | pt                        (when the title is not in English)
 #   badges: list of {text, kind: award|info, url (optional)}
-#   code: soon | Zenodo DOI (10.5281/zenodo.NNN) | URL   (optional; "Code & data" button)
+#   code: Zenodo DOI (10.5281/zenodo.NNN) or URL (Mendeley Data, GitHub…)  (optional; "Code & data" button)
+#         "soon" shows a dashed "Code & data · soon" label; use it only if André asks for it.
 #   home: position on the home page (1, 2, 3 …). Leave it out to show it only in the full list.
 #   home_authors: shorter author line for the home page (optional)
 
@@ -23,7 +24,6 @@
   venue: Spatial Economic Analysis
   details: 21(1), 27–40
   doi: 10.1080/17421772.2026.2631413
-  code: soon
   home: 1
 
 - year: 2026
@@ -50,7 +50,6 @@
   venue: Journal of Productivity Analysis
   details: 64(3), 255–303
   doi: 10.1007/s11123-025-00753-7
-  code: soon
   home: 4
 
 - year: 2025
@@ -68,6 +67,7 @@
   venue: Economic Modelling
   details: 141, 106909
   doi: 10.1016/j.econmod.2024.106909
+  code: https://data.mendeley.com/datasets/c3zh4k89nx/1
 
 - year: 2024
   title: "Income interdependence in the UK multi-regional economy: a meso-level analysis"
@@ -221,7 +221,7 @@
   details: 48, 11–20
   doi: 10.1016/j.tourman.2014.10.016
   badges:
-    - {text: Valentín Paz Andrade Award 2015, kind: award}
+    - {text: Valentín Paz Andrade Award 2015, kind: award, url: "https://www.usc.gal/gl/xornal/novas/traballo-efectos-turismo-economia-rexional-gana-premio-investigacion-economia-galicia"}
 
 - year: 2015
   title: "Spillover effects of tourism consumption between Galicia and the rest of Spain"

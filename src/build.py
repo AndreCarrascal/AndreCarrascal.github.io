@@ -142,9 +142,9 @@ person = {
 nav = [
     {"key": "research", "text": "Research", "href": "/research/"},
     {"key": "publications", "text": "Publications", "href": "/publications/"},
+    {"key": "projects", "text": "Projects", "href": "/projects/"},
     {"key": "teaching", "text": "Teaching", "href": "/teaching/"},
     {"key": "book", "text": "Book", "href": "/book/"},
-    {"key": "projects", "text": "Projects", "href": "/projects/"},
     {"key": "outreach", "text": "Outreach", "href": "/outreach/"},
 ]
 if site.get("cv"):
@@ -202,7 +202,7 @@ render("outreach.html", "outreach/index.html", "/outreach/", current="outreach",
 render("404.html", "404.html", "/404.html")
 
 today = datetime.date.today().isoformat()
-urls = ["/", "/research/", "/publications/", "/teaching/", "/book/", "/projects/", "/outreach/"]
+urls = ["/", "/research/", "/publications/", "/projects/", "/teaching/", "/book/", "/outreach/"]
 sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 sitemap += [f"  <url><loc>{site['url']}{u}</loc><lastmod>{today}</lastmod></url>" for u in urls]
