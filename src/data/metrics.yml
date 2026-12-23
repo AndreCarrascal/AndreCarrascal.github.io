@@ -1,0 +1,8 @@
+# Citation metrics shown on the Publications page. Update by hand from Google Scholar
+# (the page cannot be read automatically) and change "date" when you do.
+source: Google Scholar
+url: https://scholar.google.es/citations?user=NmYHpNMAAAAJ
+date: December 2026
+citations: 1114
+h_index: 15
+i10_index: 17

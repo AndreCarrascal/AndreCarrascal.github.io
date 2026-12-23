@@ -1,5 +1,5 @@
 {% macro pub_row(p, short=False, show_year=True) -%}
-<div class="pub">
+<div class="pub" data-lines="{{ (p.lines or [])|join(' ') }}" data-type="{{ p.type }}">
 {%- if show_year %}<span class="year">{{ p.year }}</span>{% endif %}
 <div class="main">
 {%- set link = p.doi and ('https://doi.org/' ~ p.doi) or p.url %}

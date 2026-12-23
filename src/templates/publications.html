@@ -1,35 +1,71 @@
 {% extends "base.html" %}
-{% from "macros.html" import pub_row %}
+{% from "macros.html" import pub_row, page_head %}
 {% block title %}Publications · {{ site.name }}{% endblock %}
 {% block description %}Journal articles and book chapters by {{ site.name }}, with links to DOIs, code and data.{% endblock %}
 {% block main %}
-<section class="page-head">
-<div class="wrap">
-<p class="eyebrow">Research</p>
-<h1>Publications</h1>
-<p class="lead">Journal articles and book chapters, newest first. Where a paper has code and data, they are archived on Zenodo with their own DOI.</p>
-<div class="stats">
-{%- for g in groups %}<span><strong>{{ g.entries|length }}</strong> {{ g.label|lower }}</span>{% endfor %}
-</div>
-<div class="pub-intro">
-{%- for p in site.profiles if p.name in ['Google Scholar', 'ORCID'] %}
-<a href="{{ p.url }}">{{ p.name }} ↗</a>
-{%- endfor %}
-</div>
-</div>
-</section>
+{{ page_head('Research', 'Publications', 'Journal articles and book chapters, newest first. Where a paper has code and data, they are archived on Zenodo with their own DOI.') }}
+
 <section style="padding-bottom:88px">
 <div class="wrap">
-{%- for g in groups %}
-<div class="pub-group" id="{{ g.id }}">
-<h2>{{ g.label }}</h2>
-<div class="pubs">
-{%- for p in g.entries %}
-{{ pub_row(p) }}
+<div class="metrics">
+<div class="metric"><span class="num">{{ pub_count }}</span><span class="lab">publications</span></div>
+<div class="metric"><span class="num">{{ "{:,}".format(metrics.citations) }}</span><span class="lab">citations</span></div>
+<div class="metric"><span class="num">{{ metrics.h_index }}</span><span class="lab">h-index</span></div>
+<div class="metric"><span class="num">{{ metrics.i10_index }}</span><span class="lab">i10-index</span></div>
+<p class="metrics-src">Citations from <a href="{{ metrics.url }}">{{ metrics.source }}</a>, {{ metrics.date }}. Also on {% for p in site.profiles if p.name == 'ORCID' %}<a href="{{ p.url }}">ORCID</a>{% endfor %}.</p>
+</div>
+
+<div class="filters" role="group" aria-label="Filter publications">
+<span class="filters-lab">Show</span>
+{%- for f in filters %}
+<button type="button" class="filter" data-filter="{{ f.key }}" aria-pressed="{{ 'true' if f.key == 'all' else 'false' }}">{{ f.label|safe }} <span class="count">{{ f.count }}</span></button>
+{%- endfor %}
+</div>
+<p class="showing" aria-live="polite"></p>
+
+<div class="pubs pubs-years">
+{%- for y in years %}
+<div class="ygroup">
+<h2 class="ylabel">{{ y.year }}</h2>
+<div class="yitems">
+{%- for p in y.entries %}
+{{ pub_row(p, show_year=False) }}
 {%- endfor %}
 </div>
 </div>
 {%- endfor %}
+</div>
 </div>
 </section>
+<script>
+(function () {
+  var chips = document.querySelectorAll('.filter');
+  var pubs = document.querySelectorAll('.pub[data-type]');
+  var groups = document.querySelectorAll('.ygroup');
+  var showing = document.querySelector('.showing');
+  function apply(key, push) {
+    var n = 0;
+    chips.forEach(function (c) { c.setAttribute('aria-pressed', c.dataset.filter === key ? 'true' : 'false'); });
+    pubs.forEach(function (el) {
+      var ok = key === 'all' || (key === 'chapter' ? el.dataset.type === 'chapter'
+        : (' ' + el.dataset.lines + ' ').indexOf(' ' + key + ' ') > -1);
+      el.hidden = !ok; if (ok) n++;
+    });
+    var lastGroup = null;
+    groups.forEach(function (g) {
+      var vis = g.querySelectorAll('.pub:not([hidden])');
+      g.hidden = !vis.length; g.classList.remove('lastv');
+      g.querySelectorAll('.pub').forEach(function (el) { el.classList.remove('lastv'); });
+      if (vis.length) { vis[vis.length - 1].classList.add('lastv'); lastGroup = g; }
+    });
+    if (lastGroup) lastGroup.classList.add('lastv');
+    showing.textContent = key === 'all' ? '' : 'Showing ' + n + ' of ' + pubs.length;
+    if (push) history.replaceState(null, '', key === 'all' ? location.pathname : (key === 'chapter' ? '#chapters' : '#line-' + key));
+  }
+  chips.forEach(function (c) { c.addEventListener('click', function () { apply(c.dataset.filter, true); }); });
+  var h = location.hash;
+  if (/^#line-[1-9]$/.test(h)) apply(h.slice(6), false);
+  else if (h === '#chapters') apply('chapter', false);
+})();
+</script>
 {% endblock %}

@@ -3,21 +3,25 @@ intro: >-
   travels through the rest of the economy.
 lines:
   - title: Income distribution and interregional inequality
+    short: "Income &amp; inequality"
     text: >-
       How income is formed and shared out across regions, from tourism in Galicia to income
       links between the UK regions.
     papers: Spatial Economic Analysis 2026 · Int. Regional Science Review 2024 · NIER 2020
   - title: Transitions, sustainability and labour markets
+    short: "Transitions &amp; labour"
     text: >-
       What structural change and the green and digital transitions mean for emissions, waste
       and jobs.
     papers: Ecological Economics 2020 · Economic Systems Research 2017 · J. Cleaner Production 2017
   - title: Economic structure, productivity and resilience
+    short: "Structure &amp; resilience"
     text: >-
       Why some regions withstand shocks better, from local embeddedness and trade networks to
       the defence readiness of EU regions after the war in Ukraine.
     papers: Regional Science Policy &amp; Practice 2026 · J. Productivity Analysis 2025 · Economic Geography 2023
   - title: Methods for multisectoral and regional analysis
+    short: "Methods"
     text: >-
       New tools: bidimensional location quotients (a registered method now licensed to a
       spin-off), Miyazawa's income equation revisited, and web data to predict trade flows.

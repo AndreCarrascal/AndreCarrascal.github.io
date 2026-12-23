@@ -6,6 +6,7 @@
 #   venue: journal or book (HTML allowed: use <em>…</em> for titles inside it)
 #   details: volume(issue), pages            (optional)
 #   type: article | chapter                   (default article)
+#   lines: research lines it belongs to, numbers from research.yml (e.g. [1] or [1, 4])
 #   doi: 10.xxxx/...                          (optional; makes the "DOI" button)
 #   url: link to the article if there is no DOI (optional)
 #   lang: es | gl | pt                        (when the title is not in English)
@@ -16,6 +17,7 @@
 
 - year: 2026
   title: "Exploring the deep roots of interregional inequality: spatial income distribution in the European regions"
+  lines: [1]
   authors: A. Carrascal-Incera and G. J. D. Hewings
   home_authors: with G. J. D. Hewings
   venue: Spatial Economic Analysis
@@ -26,20 +28,23 @@
 
 - year: 2026
   title: "Rearming Europe: assessment of the defence-readiness of EU regions in the context of the War in Ukraine"
+  lines: [3]
   authors: V. Llaneza Menéndez, A. Carrascal-Incera and E. Fernández-Vázquez
   venue: Regional Science Policy &amp; Practice
-  details: "100359"
+  details: 19(1), 100359
   url: https://www.sciencedirect.com/science/article/pii/S1757780226000806
   home: 2
 
 - year: 2026
   title: "Defence readiness: how to measure it across industrial ecosystems and how it has been impacted by the war in Ukraine"
+  lines: [3]
   authors: V. Llaneza Menéndez, A. Carrascal-Incera and E. Fernández-Vázquez
   venue: Humanities and Social Sciences Communications
   home: 3
 
 - year: 2025
   title: "Beyond borders: how spillovers and commercial networks shape European productivity"
+  lines: [3]
   authors: A. Carrascal-Incera, W. Liu, L. Orea and R. C. Sickles
   home_authors: with W. Liu, L. Orea and R. C. Sickles
   venue: Journal of Productivity Analysis
@@ -50,6 +55,7 @@
 
 - year: 2025
   title: "Sectoral trade elasticities and consequences of embeddedness for the economic performance of the European regions"
+  lines: [3]
   authors: A. Carrascal-Incera and L. Orea
   venue: Empirical Economics
   details: 69(5), 2817–2863
@@ -57,6 +63,7 @@
 
 - year: 2024
   title: "A new approach for estimating trade elasticities and measuring the productivity effects associated with trade"
+  lines: [3, 4]
   authors: A. Carrascal-Incera and L. Orea
   venue: Economic Modelling
   details: 141, 106909
@@ -64,6 +71,7 @@
 
 - year: 2024
   title: "Income interdependence in the UK multi-regional economy: a meso-level analysis"
+  lines: [1]
   authors: A. Carrascal-Incera and G. J. D. Hewings
   venue: International Regional Science Review
   details: 47, 591–621
@@ -71,6 +79,7 @@
 
 - year: 2023
   title: "Industrial embeddedness and regional economic resistance in Europe"
+  lines: [3]
   authors: A. Kitsos, S. Grabner and A. Carrascal-Incera
   venue: Economic Geography
   details: 99(3), 227–252
@@ -79,6 +88,7 @@
 
 - year: 2023
   title: "Using the web to predict regional trade flows: data extraction, modeling, and validation"
+  lines: [4]
   authors: E. Tranos, A. Carrascal-Incera and G. Willis
   venue: Annals of the American Association of Geographers
   details: 113, 717–739
@@ -87,12 +97,14 @@
 - year: 2022
   type: chapter
   title: "Is it the end of world (trade) as we know it? Changes in global trade patterns after the outbreak of COVID-19"
+  lines: [3]
   authors: A. Carrascal-Incera, E. Fernández-Vázquez and M. Serrano
   venue: In <em>A Triple Bottom Line Analysis of Global Consumption</em>, Jenny Stanford Publishing
   details: 51–61
 
 - year: 2021
   title: "Universities, students and regional economies: a symbiotic relationship?"
+  lines: [1]
   authors: A. Carrascal-Incera, A. Kitsos and D. Gutiérrez-Posada
   venue: Regional Studies
   details: 56(6), 892–908
@@ -100,6 +112,7 @@
 
 - year: 2021
   title: "Revisiting the temporal Leontief inverse: new insights on the analysis of regional technological economic change"
+  lines: [4]
   authors: A. F. T. Avelino, A. Franco-Solís and A. Carrascal-Incera
   venue: Structural Change and Economic Dynamics
   details: 59, 79–89
@@ -107,6 +120,7 @@
 
 - year: 2021
   title: "COVID-19 and its economic effects: supply chain disruptions and behavioural changes"
+  lines: [3]
   authors: A. Carrascal-Incera, E. Fernández-Vázquez and M. Serrano
   venue: Revista Galega de Economía
   details: 30(1), 1–4
@@ -114,6 +128,7 @@
 - year: 2021
   type: chapter
   title: "Exploring the spatial link between tourism and construction: how touristic landmarks affect the second-home market in Spain"
+  lines: [1]
   authors: A. Carrascal-Incera and D. Gutiérrez-Posada
   venue: In <em>Regional Science Perspectives on Tourism and Hospitality</em>, Springer
   details: 233–257
@@ -121,6 +136,7 @@
 
 - year: 2020
   title: "UK interregional inequality in a historical and international comparative context"
+  lines: [1]
   authors: A. Carrascal-Incera, P. McCann, R. Ortega-Argilés and A. Rodríguez-Pose
   home_authors: with P. McCann, R. Ortega-Argilés and A. Rodríguez-Pose
   venue: National Institute Economic Review
@@ -132,6 +148,7 @@
 
 - year: 2020
   title: "Income distributions in multi-sector analysis: Miyazawa's fundamental equation of income formation revisited"
+  lines: [1, 4]
   authors: A. E. Steenge, A. Carrascal-Incera and M. Serrano
   venue: Structural Change and Economic Dynamics
   details: 53, 377–387
@@ -142,6 +159,7 @@
 
 - year: 2020
   title: "The evolution of household-induced value chains and their environmental implications"
+  lines: [2]
   authors: A. Franco-Solís, A. F. T. Avelino and A. Carrascal-Incera
   venue: Ecological Economics
   details: 174, 106667
@@ -149,6 +167,7 @@
 
 - year: 2020
   title: "A bidimensional reformulation of location quotients for generating input–output tables"
+  lines: [4]
   authors: X. Pereira-López, A. Carrascal-Incera and M. Fernández-Fernández
   venue: Spatial Economic Analysis
   details: 15, 476–493
@@ -156,6 +175,7 @@
 
 - year: 2019
   title: "Rents, resources, and multiple technologies: Ricardian mechanisms in input–output modelling"
+  lines: [4]
   authors: A. E. Steenge, M. C. Bouwmeester and A. Carrascal-Incera
   venue: Economic Systems Research
   details: 31(4), 445–466
@@ -163,6 +183,7 @@
 
 - year: 2019
   title: "The role of embeddedness on regional economic resilience: evidence from the UK"
+  lines: [3]
   authors: A. Kitsos, A. Carrascal-Incera and R. Ortega-Argilés
   venue: Sustainability
   details: 11(14), 3800
@@ -170,6 +191,7 @@
 
 - year: 2017
   title: "Drivers of change in the European youth employment: a comparative structural decomposition analysis"
+  lines: [2]
   authors: A. Carrascal-Incera
   venue: Economic Systems Research
   details: 29(4), 463–485
@@ -177,6 +199,7 @@
 
 - year: 2017
   title: "Gray water and environmental externalities: international patterns of water pollution through a structural decomposition analysis"
+  lines: [2]
   authors: A. Carrascal-Incera, A. F. T. Avelino and A. Franco-Solís
   venue: Journal of Cleaner Production
   details: 165, 1174–1187
@@ -184,6 +207,7 @@
 
 - year: 2016
   title: "The economic impact of international students in a regional economy from a tourism perspective"
+  lines: [1]
   authors: X. Pereira-López, M. Fernández-Fernández and A. Carrascal-Incera
   venue: Tourism Economics
   details: 22(1), 125–140
@@ -191,6 +215,7 @@
 
 - year: 2015
   title: "Tourism and income distribution: evidence from a developed regional economy"
+  lines: [1]
   authors: A. Carrascal-Incera and M. Fernández-Fernández
   venue: Tourism Management
   details: 48, 11–20
@@ -200,6 +225,7 @@
 
 - year: 2015
   title: "Spillover effects of tourism consumption between Galicia and the rest of Spain"
+  lines: [1]
   authors: A. Carrascal-Incera, M. Fernández-Fernández and X. Pereira-López
   venue: International Journal of Tourism Research
   details: 17(2), 185–195
@@ -207,6 +233,7 @@
 
 - year: 2015
   title: "¿Es posible aplicar el método RAS directamente sobre la inversa de Leontief?"
+  lines: [4]
   lang: es
   authors: X. Pereira-López, X. Quiñoá-López and A. Carrascal-Incera
   venue: Estadística Española
@@ -214,12 +241,14 @@
 
 - year: 2014
   title: "Rectangular input–output models by Moore–Penrose inverse"
+  lines: [4]
   authors: X. Pereira-López, M. Fernández-Fernández and A. Carrascal-Incera
   venue: Rect@
   details: 15, 13–24
 
 - year: 2014
   title: "El Plan E como estímulo fiscal: evaluación de su efectividad en la creación y mantenimiento de empleo a escala provincial"
+  lines: [2]
   lang: es
   authors: A. Carrascal-Incera, F. Corbelle-Cacabelos, M. Fernández-Fernández and M. C. Vilariño-López
   venue: Revista de Economía Laboral
@@ -228,12 +257,14 @@
 
 - year: 2013
   title: "Advances in updating input–output tables: its relevance for the analysis of regional economies"
+  lines: [4]
   authors: X. Pereira-López, A. Carrascal-Incera and M. Fernández-Fernández
   venue: Revista Portuguesa de Estudos Regionais
   details: 33, 3–12
 
 - year: 2013
   title: "Waste generation from inbound tourism in Galicia"
+  lines: [2]
   authors: A. Carrascal-Incera, M. Fernández-Fernández and X. Pereira-López
   venue: Revista Galega de Economía
   details: 22, 31–49
@@ -241,6 +272,7 @@
 - year: 2013
   type: chapter
   title: "Introdución aos modelos de medición macroeconómica"
+  lines: [4]
   lang: gl
   authors: X. Pereira-López and A. Carrascal-Incera
   venue: In <em lang="gl">Ferramentas para a formulación e avaliación de proxectos</em>, Lóstrego
@@ -249,6 +281,7 @@
 - year: 2013
   type: chapter
   title: "O modelo input–output na práctica: efectos macroeconómicos do consumo turístico en España"
+  lines: [1]
   lang: gl
   authors: A. Carrascal-Incera
   venue: In <em lang="gl">Ferramentas para a formulación e avaliación de proxectos</em>, Lóstrego
@@ -257,6 +290,7 @@
 - year: 2011
   type: chapter
   title: "Impacto económico do turismo receptor através de modelos origem-destino: uma aplicação para a Galiza"
+  lines: [1]
   lang: pt
   authors: X. Pereira-López, A. Carrascal-Incera and M. Fernández-Fernández
   venue: In <em lang="pt">Modelos operacionais de economia regional</em>, Principia

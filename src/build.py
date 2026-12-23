@@ -42,6 +42,7 @@ projects = load("projects")
 outreach = load("outreach")
 book = load("book")
 archive = load("archive")
+metrics = load("metrics")
 
 # Publications: check fields, sort by year (stable, so the order inside a year is kept).
 for i, p in enumerate(pubs):
@@ -60,6 +61,17 @@ groups = [
     {"id": "chapters", "label": "Book chapters", "entries": [p for p in pubs if p["type"] == "chapter"]},
 ]
 groups = [g for g in groups if g["entries"]]
+years = []
+for p in pubs:
+    if not years or years[-1]["year"] != p["year"]:
+        years.append({"year": p["year"], "entries": []})
+    years[-1]["entries"].append(p)
+for i, line in enumerate(research["lines"], start=1):
+    line["n"] = i
+    line["count"] = sum(1 for p in pubs if i in (p.get("lines") or []))
+filters = [{"key": "all", "label": "All", "count": len(pubs)}]
+filters += [{"key": str(l["n"]), "label": l.get("short") or l["title"], "count": l["count"]} for l in research["lines"]]
+filters.append({"key": "chapter", "label": "Book chapters", "count": sum(1 for p in pubs if p["type"] == "chapter")})
 
 news_cards = [n for n in news if n.get("image")][:4]
 news_rows = [n for n in news if n not in news_cards][:4]
@@ -181,7 +193,7 @@ render("index.html", "index.html", "/", current="home",
 render("research.html", "research/index.html", "/research/", current="research",
        research=research, home_pubs=home_pubs, pub_count=len(pubs))
 render("publications.html", "publications/index.html", "/publications/", current="publications",
-       groups=groups)
+       groups=groups, years=years, filters=filters, metrics=metrics, pub_count=len(pubs))
 render("teaching.html", "teaching/index.html", "/teaching/", current="teaching", teaching=teaching)
 render("book.html", "book/index.html", "/book/", current="book", book=book, matrix_svg=matrix_svg())
 render("projects.html", "projects/index.html", "/projects/", current="projects",
