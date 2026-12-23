@@ -33,6 +33,15 @@
 </div>
 {%- endfor %}
 
+{%- if teaching.previous %}
+<div class="previous">
+<h2 class="label">Previously taught</h2>
+{%- for p in teaching.previous %}
+<p class="plain-list"><strong style="font-weight:600;color:var(--ink)">{{ p.where }}</strong> <span class="mono" style="font-size:13px;color:var(--muted)">{{ p.years }}</span><br>{{ p.courses }}</p>
+{%- endfor %}
+</div>
+{%- endif %}
+
 <div class="own" id="courses">
 <h2 class="h2" style="font-size:28px">Short courses</h2>
 <p class="lead" style="font-size:16px">Courses of my own for students and researchers, outside my university subjects. Open courses with their own website will be listed here too.</p>
