@@ -91,7 +91,6 @@ ni `sitemap.xml`: se sobrescriben al generar.
 
 ## Pendiente (a fecha de diciembre de 2026)
 
-- Confirmar con André la fecha en que pasó a Profesor Titular (para el CV).
 - Versión en español (`/es/`) con selector EN/ES.
 - Libro online «Input–Output and Spatial Inequality» (título y capítulos son una propuesta).
 - DOI del artículo de *Humanities and Social Sciences Communications* (2026) y enlaces de los

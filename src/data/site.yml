@@ -28,6 +28,5 @@ profiles:
   - {name: ResearchGate, url: "https://www.researchgate.net/profile/Andre-Carrascal-Incera"}
   - {name: GitHub, url: "https://github.com/AndreCarrascal"}
 service:
-  - Associate Editor, <em>Regional Studies, Regional Science</em>
-  - Associate Editor, <em>Revista Galega de Economía</em>
+  - European Organising Committee, European Regional Science Association (ERSA)
   - Executive Board, Spanish Regional Science Association (AECR)

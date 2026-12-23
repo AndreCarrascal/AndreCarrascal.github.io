@@ -15,7 +15,8 @@ education:
   - {year: "2009", text: "BA in Economics, University of Santiago de Compostela"}
 
 positions:
-  - {year: "2020–", text: "Department of Economics, University of Oviedo. Currently Associate Professor (Profesor Titular); Assistant Professor from December 2020"}
+  - {year: "2025–", text: "Associate Professor (Profesor Titular), Department of Economics, University of Oviedo (since December 2025)"}
+  - {year: "2020–2025", text: "Assistant Professor, Department of Economics, University of Oviedo (from December 2020)"}
   - {year: "2018–2020", text: "Research Fellow in Economic Modelling, City-REDI, University of Birmingham (UK)"}
   - {year: "2015–2018", text: "Postdoctoral Researcher, University of Santiago de Compostela. Competitive fellowship of the Galician Government (Plan I2C)"}
 
@@ -28,7 +29,7 @@ management:
   - {year: "2022–2026", text: "Vice-Dean for International Accreditations, Faculty of Economics and Business, University of Oviedo (AACSB accreditation)"}
 
 awards:
-  - {year: "2020", text: "Best Paper Award, <em>Structural Change and Economic Dynamics</em>, for “Income distributions in multi-sector analysis: Miyazawa's fundamental equation of income formation revisited” (with A. E. Steenge and M. Serrano)"}
+  - {year: "2020", text: "Best Paper Award for 2020, <em>Structural Change and Economic Dynamics</em> (announced November 2026), for “Income distributions in multi-sector analysis: Miyazawa's fundamental equation of income formation revisited” (with A. E. Steenge and M. Serrano)"}
   - {year: "2018", text: "Cuadrado Roura Award to the best conference paper by a young scholar, International Conference on Regional Science (AECR), Valencia"}
   - {year: "2015", text: "Valentín Paz Andrade Award to the best paper on the Galician economy, for “Tourism and income distribution: evidence from a developed regional economy” (<em>Tourism Management</em>)"}
   - {year: "2014", text: "PhD Dissertation Award in Economics and Business, University of Santiago de Compostela"}
@@ -53,9 +54,8 @@ other_projects:
   - {name: "Distributive effects and economic impact of tourism in Galicia", meta: "Xunta de Galicia · 2010–2013 · participant"}
 
 service:
-  - {year: "", text: "Associate Editor, <em>Regional Studies, Regional Science</em> and <em>Revista Galega de Economía</em>"}
   - {year: "2020–", text: "Member of the Executive Board, Spanish Regional Science Association (AECR)"}
-  - {year: "2022–2026", text: "Member of the European Organizing Committee, European Regional Science Association (ERSA)"}
+  - {year: "2022–2028", text: "Member of the European Organising Committee, European Regional Science Association (ERSA); term renewed until December 2028"}
   - {year: "2020–2023", text: "Editor of the International Input–Output Association (IIOA) newsletter"}
   - {year: "2025–2026", text: "Brought the IIOA Historical Archive to the University of Oviedo and curated the exhibition “The Architecture of Economies: 85 Years of Input–Output Analysis” (29 June – 20 November 2026)"}
   - {year: "2024", text: "Chair of the organizing committee, 37th ERSA Summer School “Quantitative Methods Addressing Geographical Imbalances”, University of Oviedo"}
@@ -74,7 +74,5 @@ memberships: >-
   Society (SHAIO), Regional Studies Association (RSA), EU-REAL.
 
 teaching_history:
-  - {year: "2026–27", text: "Labour Economics (coordinator); Economic Analysis of Tourism (coordinator); Microeconomics (MSc)"}
-  - {year: "2023–26", text: "Introduction to Macroeconomics; Microeconomics (MSc); Labour Economics; Introduction to Economics"}
-  - {year: "2020–23", text: "Introduction to Macroeconomics; Introduction to Microeconomics; Introduction to Economics; Labour Economics; Economic Analysis for Business"}
+  - {year: "2020–27", text: "University of Oviedo: Labour Economics (coordinator); Economic Analysis of Tourism (coordinator); Microeconomics (MSc in Economics: Instruments of Economic Analysis); Introduction to Macroeconomics; Introduction to Microeconomics; Introduction to Economics; Economic Analysis for Business"}
   - {year: "2011–18", text: "University of Santiago de Compostela: Microeconomics II; Labour Economics; Principles of Economics"}

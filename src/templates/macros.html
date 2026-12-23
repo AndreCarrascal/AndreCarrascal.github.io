@@ -10,7 +10,7 @@
 {%- endif %}
 <span class="meta">{% if short and p.home_authors %}{{ p.home_authors }}{% else %}{{ p.authors|highlight }}{% endif %} · <em>{{ p.venue|safe }}</em>{% if not short and p.details %}, {{ p.details }}{% endif %}</span>
 {%- if p.badges %}
-<span class="badges">{% for b in p.badges %}<span class="badge{% if b.kind == 'award' %} award{% endif %}">{{ b.text }}</span>{% endfor %}</span>
+<span class="badges">{% for b in p.badges %}{% if b.url %}<a class="badge{% if b.kind == 'award' %} award{% endif %}" href="{{ b.url }}">{{ b.text }} ↗</a>{% else %}<span class="badge{% if b.kind == 'award' %} award{% endif %}">{{ b.text }}</span>{% endif %}{% endfor %}</span>
 {%- endif %}
 </div>
 {%- if p.doi or p.url or p.code %}

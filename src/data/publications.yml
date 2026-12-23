@@ -9,7 +9,7 @@
 #   doi: 10.xxxx/...                          (optional; makes the "DOI" button)
 #   url: link to the article if there is no DOI (optional)
 #   lang: es | gl | pt                        (when the title is not in English)
-#   badges: list of {text, kind: award|info}  (optional)
+#   badges: list of {text, kind: award|info, url (optional)}
 #   code: soon | Zenodo DOI (10.5281/zenodo.NNN) | URL   (optional; "Code & data" button)
 #   home: position on the home page (1, 2, 3 …). Leave it out to show it only in the full list.
 #   home_authors: shorter author line for the home page (optional)
@@ -137,7 +137,7 @@
   details: 53, 377–387
   doi: 10.1016/j.strueco.2019.04.007
   badges:
-    - {text: Best Paper Award 2020, kind: award}
+    - {text: Best Paper Award 2020, kind: award, url: "https://www.sciencedirect.com/journal/structural-change-and-economic-dynamics/about/announcements/best-paper-award-winners-for-2020-2025"}
   home: 6
 
 - year: 2020

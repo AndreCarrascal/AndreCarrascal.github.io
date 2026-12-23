@@ -120,6 +120,8 @@ a.chip:hover{border-color:var(--accent);color:var(--accent)}
 .chip.soon{border:1px dashed #9AA6B3;color:var(--muted);padding:6px 9px}
 .badge{align-self:flex-start;font-size:13px;font-weight:600;line-height:16px;padding:5px 10px;border-radius:999px;background:var(--tint);color:#154A75}
 .badge.award{background:#FBF0DD;color:#7A4A00}
+a.badge{text-decoration:none}
+a.badge:hover{text-decoration:underline}
 .badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
 @media (max-width:720px){.pubs{padding:0 18px}.pub .year{flex-basis:100%}}
 /* full list */

@@ -25,6 +25,13 @@ rows:
       6 November 2026
   - kind: Moderator
     text: >-
+      Moderated a panel at <span lang="es">“La Asturias que funciona”</span>, the annual
+      meetings of La Nueva España's Club Prensa Asturiana and the Faculty of Economics and
+      Business, October 2026
+    url: https://www.lne.es/asturias/2026/10/30/cuarta-jornada-asturias-funciona-pone-135905419.html
+    link_text: La Nueva España
+  - kind: Moderator
+    text: >-
       Co-moderated “Whatever It Takes”, Mario Draghi's meeting with students and lecturers at
       the Faculty of Economics and Business, during the 2025 Princess of Asturias Awards week.
     image: draghi-panel.jpg
