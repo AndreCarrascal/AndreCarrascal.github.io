@@ -1,6 +1,7 @@
 # Featured item (the large card) and the list of outreach rows. Newest first.
-# Row fields: kind (short label on the left), text (HTML allowed), url (optional "→" link),
-#             link_text (optional), image + alt (optional thumbnail)
+# Row fields: kind (short label on the left), text (HTML allowed), url + link_text (optional link),
+#             video (optional YouTube link, shown as "▶ Video"), image + alt (optional thumbnail),
+#             image_wide: true for wide figures such as maps
 feature:
   label: REGIOlab Regional Observatory · Nº 79 · 2026
   title: "La transformación del tejido productivo asturiano (1995–2021): una perspectiva de redes"
@@ -23,6 +24,11 @@ rows:
       centrípetas, políticas de cohesión y la búsqueda de un <em>decoupling</em> territorial”</span>,
       XVIII Colombian Congress of Regional Science, Universidad Surcolombiana, Neiva,
       6 November 2026
+  - kind: Webinar
+    text: >-
+      Speaker at the Regional Studies Association webinar for the 20th anniversary of
+      <em>Spatial Economic Analysis</em>, with authors of the anniversary special issue, July 2026
+    video: https://www.youtube.com/watch?v=1EvaBoHUoG0&t=1109s
   - kind: Moderator
     text: >-
       Moderated a panel at <span lang="es">“La Asturias que funciona”</span>, the annual
@@ -36,6 +42,12 @@ rows:
       the Faculty of Economics and Business, during the 2025 Princess of Asturias Awards week.
     image: draghi-panel.jpg
     alt: Mario Draghi on stage with the moderators of the talk, including André Carrascal-Incera
+  - kind: Webinar
+    text: >-
+      “Once upon a time in a Pandemic: Economic exposure of the UK regions to COVID-19”, invited
+      webinar at the 7th Permanent Workshop of the Hispano-American Input–Output Society (SHAIO),
+      29 October 2020
+    video: https://www.youtube.com/watch?v=WvpDREngIgQ
   - kind: Policy
     text: >-
       Our work on UK interregional inequality was cited in the <em>Levelling Up the United
@@ -48,6 +60,12 @@ rows:
       producción en Asturias: una perspectiva de las últimas 4 décadas”</a> (2024) and Nº 79
       <a href="/assets/docs/regiolab-observatorio-79.pdf" lang="es">“La transformación del tejido productivo
       asturiano (1995–2021): una perspectiva de redes”</a> (2026). PDF, in Spanish.
+    image: asturias-vab-map-1980-2020.jpg
+    image_wide: true
+    alt: >-
+      Map of Asturian municipalities coloured by their change in share of regional output between
+      1980 and 2020: gains in blue around Oviedo, Gijón, Siero and Llanera, losses in red in the
+      mining valleys and the rural south-west
   - kind: Reports
     text: >-
       Cátedra C_InnovA reports (PDF, in Spanish):
@@ -56,6 +74,10 @@ rows:
       <a href="/assets/docs/cinnova-informe-08-2023.pdf">Nº 08 (2023)</a>, short- and long-term impact of public R&amp;D support;
       <a href="/assets/docs/cinnova-informe-01-2020.pdf">Nº 01 (2020)</a>, sectoral analysis for a regional smart specialisation strategy.
       With press and TV coverage.
+    image: cinnova13-specialisation-productivity.jpg
+    alt: >-
+      Scatter plot of Asturian industries by specialisation (location quotient) and relative
+      productivity in 2021, divided into solid, potential, weak and other sectors
   - kind: Blog
     text: >-
       <a href="https://aecr.org/es/impacto-a-corto-plazo-de-la-idi-una-aproximacion-para-el-caso-de-asturias/" lang="es">“Impacto a corto plazo de la I+D+i: una aproximación para el caso de

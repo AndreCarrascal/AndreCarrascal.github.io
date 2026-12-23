@@ -44,8 +44,8 @@
 </div>
 <div class="orows">
 {%- for r in outreach.rows %}
-<div class="orow"><span class="kind">{{ r.kind }}</span><p>{{ r.text|safe }}{% if r.url %} · <a href="{{ r.url }}">{{ r.link_text or 'Link' }}</a>{% endif %}</p>
-{%- if r.image %}<img src="/assets/img/{{ r.image }}" alt="{{ r.alt }}" width="{{ img[r.image].w }}" height="{{ img[r.image].h }}" loading="lazy">{% endif %}</div>
+<div class="orow"><span class="kind">{{ r.kind }}</span><p>{{ r.text|safe }}{% if r.url %} · <a href="{{ r.url }}">{{ r.link_text or 'Link' }}</a>{% endif %}{% if r.video %} · <a class="video" href="{{ r.video }}">▶ Video</a>{% endif %}</p>
+{%- if r.image %}<img{% if r.image_wide %} class="wide"{% endif %} src="/assets/img/{{ r.image }}" alt="{{ r.alt }}" width="{{ img[r.image].w }}" height="{{ img[r.image].h }}" loading="lazy">{% endif %}</div>
 {%- endfor %}
 </div>
 </div>

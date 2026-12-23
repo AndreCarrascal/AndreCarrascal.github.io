@@ -243,6 +243,9 @@ figcaption{font-size:13px;line-height:1.5;color:var(--muted)}
 .orow .kind{flex:0 0 100px;font-family:var(--mono);font-size:12px;line-height:24px;color:var(--accent)}
 .orow p{flex:1 1 520px;font-size:16px;line-height:1.55}
 .orow img{flex:0 0 168px;width:168px;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:8px;display:block}
+.orow img.wide{flex-basis:300px;width:300px;aspect-ratio:auto;object-fit:contain;border-radius:0}
+.orow a.video{font-weight:600;white-space:nowrap}
+@media (max-width:720px){.orow img.wide{flex-basis:100%;width:100%}}
 @media (max-width:720px){.feature{padding:20px}.orow .kind{flex-basis:100%}}
 
 /* Footer */

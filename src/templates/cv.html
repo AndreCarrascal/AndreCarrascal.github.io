@@ -99,7 +99,7 @@ p{margin:0}
 <div class="row"><span class="y">member</span><span class="t">{{ cv.memberships }}</span></div>
 
 <h2>Outreach</h2>
-{%- for r in outreach.rows %}
+{%- for r in outreach.rows if r.kind not in ['Keynote', 'Webinar'] %}
 <div class="row"><span class="y">{{ r.kind|lower }}</span><span class="t">{{ r.text|safe }}</span></div>
 {%- endfor %}
 
