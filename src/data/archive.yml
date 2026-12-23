@@ -1,0 +1,20 @@
+# The IIOA Historical Archive block on the home page.
+label: IIOA Historical Archive
+title: 85 years of input–output analysis, now in Oviedo
+text: >-
+  In 2025 the International Input–Output Association entrusted the printed materials of its
+  historical archive to the University of Oviedo: 383 items, including official input–output
+  tables from more than thirty countries, personal documents of Wassily Leontief and the
+  complete run of <em>Economic Systems Research</em>. I worked to bring the archive to Oviedo
+  and curated its first exhibition, “The Architecture of Economies” (29 June – 20 November
+  2026), organised with SADEI and REGIOlab for the 50th anniversary of Economics and Business
+  studies at the University.
+image: iioa-opening.jpg
+alt: >-
+  Guests at the opening of the exhibition The Architecture of Economies, next to the
+  exhibition poster, 29 June 2026
+caption: "Opening of the exhibition, 29 June 2026. Photo: Marcial Gómez Martín, University of Oviedo."
+# Links appear only when they have a url.
+links:
+  - {text: About the archive, url: ""}
+  - {text: Exhibition catalogue (PDF), url: ""}

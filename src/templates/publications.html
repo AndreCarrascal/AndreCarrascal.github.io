@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% from "macros.html" import pub_row %}
+{% block title %}Publications · {{ site.name }}{% endblock %}
+{% block description %}Journal articles and book chapters by {{ site.name }}, with links to DOIs, code and data.{% endblock %}
+{% block main %}
+<section class="page-head">
+<div class="wrap">
+<p class="eyebrow">Research</p>
+<h1 style="margin-top:10px">Publications</h1>
+<p class="lead">Journal articles and book chapters, newest first. Where a paper has code and data, they are archived on Zenodo with their own DOI.</p>
+<div class="stats">
+{%- for g in groups %}<span><strong>{{ g.entries|length }}</strong> {{ g.label|lower }}</span>{% endfor %}
+</div>
+<div class="pub-intro">
+{%- for p in site.profiles if p.name in ['Google Scholar', 'ORCID'] %}
+<a href="{{ p.url }}">{{ p.name }} ↗</a>
+{%- endfor %}
+</div>
+</div>
+</section>
+<section style="padding-bottom:88px">
+<div class="wrap">
+{%- for g in groups %}
+<div class="pub-group" id="{{ g.id }}">
+<h2>{{ g.label }}</h2>
+<div class="pubs">
+{%- for p in g.entries %}
+{{ pub_row(p) }}
+{%- endfor %}
+</div>
+</div>
+{%- endfor %}
+</div>
+</section>
+{% endblock %}

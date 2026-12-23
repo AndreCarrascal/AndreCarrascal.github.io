@@ -1,0 +1,32 @@
+# General information shown in the header, the hero and the footer.
+name: André Carrascal-Incera
+url: https://andrecarrascal.github.io
+description: >-
+  André Carrascal-Incera, Associate Professor of Economics at the University of Oviedo.
+  Research on regional economics, input–output analysis and interregional inequality.
+eyebrow: Economics · University of Oviedo · REGIOlab
+role: Associate Professor (Profesor Titular), Department of Economics, University of Oviedo
+bio: >-
+  I study how income is generated and distributed across regions, and why those processes
+  differ from place to place. My tools are multiregional input–output tables, social
+  accounting matrices and general equilibrium models. Before Oviedo I was a Research Fellow
+  at City-REDI, University of Birmingham, and a visiting scholar at the University of
+  Illinois (REAL), Groningen and Salerno.
+portrait: portrait.jpg
+portrait_alt: Portrait of André Carrascal-Incera
+email: carrascalandre@uniovi.es
+# Leave cv empty until a public CV PDF is in assets/docs/. Then write e.g. cv: /assets/docs/cv.pdf
+cv: ""
+address: |-
+  Department of Economics, Faculty of Economics and Business<br>
+  University of Oviedo, Avda. del Cristo s/n, 33006 Oviedo, Spain
+profiles:
+  - {name: ORCID, url: "https://orcid.org/0000-0001-9762-1636"}
+  - {name: Google Scholar, url: "https://scholar.google.es/citations?user=NmYHpNMAAAAJ"}
+  - {name: Bluesky, url: "https://bsky.app/profile/andrecarrascal.bsky.social"}
+  - {name: ResearchGate, url: "https://www.researchgate.net/profile/Andre-Carrascal-Incera"}
+  - {name: GitHub, url: "https://github.com/AndreCarrascal"}
+service:
+  - Associate Editor, <em>Regional Studies, Regional Science</em>
+  - Executive Board, Spanish Regional Science Association (AECR)
+  - Editorial Board, <em>Revista Galega de Economía</em>

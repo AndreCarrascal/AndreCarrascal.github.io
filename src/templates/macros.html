@@ -1,0 +1,25 @@
+{% macro pub_row(p, short=False, show_year=True) -%}
+<div class="pub">
+{%- if show_year %}<span class="year">{{ p.year }}</span>{% endif %}
+<div class="main">
+{%- set link = p.doi and ('https://doi.org/' ~ p.doi) or p.url %}
+{%- if link %}
+<a class="title" href="{{ link }}"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.title }}</a>
+{%- else %}
+<span class="title"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.title }}</span>
+{%- endif %}
+<span class="meta">{% if short and p.home_authors %}{{ p.home_authors }}{% else %}{{ p.authors|highlight }}{% endif %} · <em>{{ p.venue|safe }}</em>{% if not short and p.details %}, {{ p.details }}{% endif %}</span>
+{%- if p.badges %}
+<span class="badges">{% for b in p.badges %}<span class="badge{% if b.kind == 'award' %} award{% endif %}">{{ b.text }}</span>{% endfor %}</span>
+{%- endif %}
+</div>
+{%- if p.doi or p.url or p.code %}
+<div class="actions">
+{%- if p.doi %}<a class="chip" href="https://doi.org/{{ p.doi }}" aria-label="DOI for {{ p.title }}">DOI ↗</a>
+{%- elif p.url %}<a class="chip" href="{{ p.url }}" aria-label="Article page for {{ p.title }}">Article ↗</a>{% endif %}
+{%- if p.code == 'soon' %}<span class="chip soon">Code &amp; data · soon</span>
+{%- elif p.code %}<a class="chip" href="{{ p.code|codelink }}" aria-label="Code and data for {{ p.title }}">Code &amp; data ↗</a>{% endif %}
+</div>
+{%- endif %}
+</div>
+{%- endmacro %}

@@ -1,0 +1,42 @@
+# News on the home page. Newest first.
+# The first four items with an image are shown as photo cards; the rest as text rows.
+# Fields: date (shown as written), text (HTML allowed), image (file in assets/img/),
+#         alt (image description), focus (which part of the photo to keep, CSS object-position).
+- date: Dec 2026
+  text: >-
+    Completed my term as Vice-Dean for International Accreditations (2022–2026), helping the
+    Faculty earn and keep AACSB accreditation.
+  image: aacsb.jpg
+  alt: Faculty team holding the AACSB accreditation certificate on a terrace in Oviedo
+  focus: 50% 40%
+
+- date: Nov 2026
+  text: >-
+    Keynote <span lang="es">“¿Es posible el crecimiento territorialmente inclusivo?”</span>
+    at the XVIII Colombian Congress of Regional Science, Neiva.
+  image: neiva.jpg
+  alt: André Carrascal-Incera in the auditorium of the Universidad Surcolombiana, Neiva
+  focus: 50% 30%
+
+- date: Jul 2026
+  text: >-
+    Presented C_InnovA report Nº 13 on the transformation of the Asturian economy and its
+    smart specialisation strategy.
+  image: cinnova-13.jpg
+  alt: André Carrascal-Incera presenting a C_InnovA report to a meeting around a conference table
+  focus: 40% 45%
+
+- date: Jun 2026
+  text: >-
+    Curated “The Architecture of Economies: 85 Years of Input–Output Analysis”, from the IIOA
+    Historical Archive (29 June – 20 November). <a href="#archive">Read more</a>
+  image: iioa-poster.jpg
+  alt: Kurt Kratena, Albert Steenge, Josef Richter and André Carrascal-Incera beside the exhibition poster
+  focus: 50% 58%
+
+- date: "2026"
+  text: >-
+    Three new papers: on the deep roots of interregional inequality in Europe
+    (<em>Spatial Economic Analysis</em>, with G. J. D. Hewings), and two on the defence
+    readiness of EU regions and industries after the war in Ukraine, with V. Llaneza Menéndez
+    and E. Fernández-Vázquez.

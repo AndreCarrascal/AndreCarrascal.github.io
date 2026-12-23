@@ -1,0 +1,58 @@
+# Featured item (the large card) and the list of outreach rows. Newest first.
+# Row fields: kind (short label on the left), text (HTML allowed), url (optional "→" link),
+#             link_text (optional), image + alt (optional thumbnail)
+feature:
+  label: REGIOlab Regional Observatory · Nº 79 · 2026
+  title: "La transformación del tejido productivo asturiano (1995–2021): una perspectiva de redes"
+  lang: es
+  text: >-
+    How the links between Asturian industries have changed over a quarter of a century, read
+    as a network of input–output flows. The same analysis underpins C_InnovA report Nº 13.
+  image: asturias-network-2021.jpg
+  alt: >-
+    Network diagram of the Asturian economy in 2021: industries drawn as circles coloured by
+    sector and joined by their input–output flows
+  caption: Input–output network of the Asturian economy, 2021, from SADEI tables.
+  url: ""
+  link_text: Read the report
+
+rows:
+  - kind: Keynote
+    text: >-
+      <span lang="es">“¿Es posible el crecimiento territorialmente inclusivo? Fuerzas
+      centrípetas, políticas de cohesión y la búsqueda de un <em>decoupling</em> territorial”</span>,
+      XVIII Colombian Congress of Regional Science, Universidad Surcolombiana, Neiva,
+      6 November 2026
+  - kind: Moderator
+    text: >-
+      Co-moderated “Whatever It Takes”, Mario Draghi's meeting with students and lecturers at
+      the Faculty of Economics and Business, during the 2025 Princess of Asturias Awards week.
+    image: draghi-panel.jpg
+    alt: Mario Draghi on stage with the moderators of the talk, including André Carrascal-Incera
+  - kind: Policy
+    text: >-
+      Our work on UK interregional inequality was cited in the <em>Levelling Up the United
+      Kingdom</em> White Paper and in OECD Regional Development Papers, and covered by the
+      Financial Times, The Guardian and The Conversation.
+  - kind: Observatory
+    text: >-
+      REGIOlab Regional Observatory: Nº 73 <span lang="es">“La concentración espacial de la
+      producción en Asturias: una perspectiva de las últimas 4 décadas”</span> (2024) and Nº 79
+      <span lang="es">“La transformación del tejido productivo asturiano (1995–2021): una
+      perspectiva de redes”</span> (2026)
+  - kind: Reports
+    text: >-
+      Cátedra C_InnovA reports Nº 01, 08, 10 and 13: the Asturian economy and its smart
+      specialisation strategy, the impact and fiscal return of public R&amp;D support, and the
+      transformation of the region's productive structure (2026). With press and TV coverage.
+  - kind: Blog
+    text: >-
+      <span lang="es">“Impacto a corto plazo de la I+D+i: una aproximación para el caso de
+      Asturias”</span>, <em lang="es">La riqueza de las regiones</em> (ABC and AECR), 2024
+  - kind: TV
+    text: Interviews on TPA about Mario Draghi's visit to the Faculty of Economics and Business
+  - kind: Birmingham
+    text: >-
+      City-REDI blogs and briefings (2019–2020): the three-part “Economic Exposure to COVID-19”
+      series, “Universities and Regional Economies: A Peek Into the Wild Side”, two briefings on
+      the West Midlands economy and a video on the economic impacts of COVID-19.

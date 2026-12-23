@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}Teaching · {{ site.name }}{% endblock %}
+{% block description %}Courses and teaching materials by {{ site.name }}, University of Oviedo. Materials free to reuse under CC BY-NC 4.0.{% endblock %}
+{% block main %}
+<section class="page-head">
+<div class="wrap">
+<p class="eyebrow">Teaching · {{ teaching.year }}</p>
+<h1 style="margin-top:10px">Teaching</h1>
+<p class="lead">{{ teaching.intro }}</p>
+</div>
+</section>
+<section style="padding-top:24px;padding-bottom:88px">
+<div class="wrap">
+{%- for c in teaching.courses %}
+<div class="course-block" id="{{ c.slug }}">
+<h2>{{ c.name }}</h2>
+<p class="sub">{% if c.name_es %}<span lang="es">{{ c.name_es }}</span> · {% endif %}{{ c.programme }}{% if c.role %} · {{ c.role }}{% endif %}</p>
+{%- if c.materials %}
+<ul class="materials">
+{%- for m in c.materials %}
+<li><span class="kind">{{ m.kind or 'File' }}</span><a href="{{ m.file }}">{{ m.title }}</a></li>
+{%- endfor %}
+</ul>
+{%- else %}
+<span class="empty">Materials coming soon</span>
+{%- endif %}
+</div>
+{%- endfor %}
+
+<div class="two-col">
+<div>
+<h2 class="label">Workshops and short courses</h2>
+<p class="plain-list">{% for w in teaching.workshops %}{{ w }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
+</div>
+<div>
+<h2 class="label">PhD supervision</h2>
+<p class="plain-list">{% for w in teaching.phd %}{{ w }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
+</div>
+</div>
+
+<div class="licence" id="licence">
+<strong>Reusing these materials.</strong> Unless a file says otherwise, the teaching materials on this site are © {{ site.name }} and licensed under
+<a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)</a>.
+You may share and adapt them for non-commercial purposes, as long as you credit the author and link to this page. Uploading them to note-sharing platforms that make money from uploads is commercial use and is not allowed; please link here instead.
+</div>
+</div>
+</section>
+{% endblock %}

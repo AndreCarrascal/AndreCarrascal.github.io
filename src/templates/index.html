@@ -1,0 +1,207 @@
+{% extends "base.html" %}
+{% from "macros.html" import pub_row %}
+{% block title %}{{ site.name }} · Economics, University of Oviedo{% endblock %}
+{% block og_type %}profile{% endblock %}
+{% block head %}
+<script type="application/ld+json">{{ person_json|safe }}</script>
+{% endblock %}
+{% block main %}
+
+<section class="hero" aria-labelledby="hero-h">
+<div class="wrap">
+<div class="hero-text">
+<p class="eyebrow">{{ site.eyebrow }}</p>
+<h1 id="hero-h">{{ site.name }}</h1>
+<p class="role">{{ site.role }}</p>
+<p class="bio">{{ site.bio }}</p>
+<div class="btns">
+<a class="btn primary" href="mailto:{{ site.email }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email me</a>
+{%- if site.cv %}
+<a class="btn" href="{{ site.cv }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>CV (PDF)</a>
+{%- else %}
+<a class="btn" href="/publications/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Publications</a>
+{%- endif %}
+</div>
+<div class="profiles">
+{%- for p in site.profiles %}
+<a href="{{ p.url }}" rel="me">{{ p.name }}</a>
+{%- endfor %}
+</div>
+</div>
+<div class="portrait">
+<img src="/assets/img/{{ site.portrait }}" alt="{{ site.portrait_alt }}" width="{{ img[site.portrait].w }}" height="{{ img[site.portrait].h }}" fetchpriority="high">
+</div>
+</div>
+</section>
+
+<section class="news" aria-labelledby="news-h">
+<div class="wrap">
+<div class="head-row">
+<h2 class="h2" id="news-h">News</h2>
+</div>
+<div class="cards">
+{%- for n in news_cards %}
+<article class="card">
+<img src="/assets/img/{{ n.image }}" alt="{{ n.alt }}" width="{{ img[n.image].w }}" height="{{ img[n.image].h }}" loading="lazy"{% if n.focus %} style="object-position:{{ n.focus }}"{% endif %}>
+<div class="body">
+<span class="date">{{ n.date }}</span>
+<p>{{ n.text|safe }}</p>
+</div>
+</article>
+{%- endfor %}
+</div>
+{%- if news_rows %}
+<div class="rows">
+{%- for n in news_rows %}
+<div class="textrow"><span class="date">{{ n.date }}</span><p>{{ n.text|safe }}</p></div>
+{%- endfor %}
+</div>
+{%- endif %}
+</div>
+</section>
+
+<section class="section" id="research" aria-labelledby="research-h">
+<div class="wrap">
+<h2 class="h2" id="research-h">Research</h2>
+<p class="lead">{{ research.intro }}</p>
+<div class="tiles">
+{%- for r in research.lines %}
+<div class="tile">
+<span class="num">{{ '%02d' % loop.index }}</span>
+<h3>{{ r.title }}</h3>
+<p>{{ r.text }}</p>
+<p class="papers">{{ r.papers|safe }}</p>
+</div>
+{%- endfor %}
+</div>
+</div>
+</section>
+
+<section class="section alt" id="publications" aria-labelledby="pubs-h">
+<div class="wrap">
+<div class="head-row">
+<div style="max-width:680px">
+<h2 class="h2" id="pubs-h">Selected publications</h2>
+<p class="lead" style="font-size:16px">Each paper links to its code and data where available, archived on Zenodo with its own DOI.</p>
+</div>
+<a class="more" href="/publications/">Full list ({{ pub_count }}) →</a>
+</div>
+<div class="pubs">
+{%- for p in home_pubs %}
+{{ pub_row(p, short=True) }}
+{%- endfor %}
+</div>
+</div>
+</section>
+
+<section class="book" id="book" aria-labelledby="book-h">
+<div class="wrap">
+<div class="text">
+<p class="eyebrow">{{ book.label }}</p>
+<h2 id="book-h">{{ book.title }}</h2>
+<p class="desc">{{ book.text }}</p>
+<ol class="chapters">
+{%- for c in book.chapters %}
+<li><span class="n">{{ '%02d' % loop.index }}</span>{{ c }}</li>
+{%- endfor %}
+</ol>
+<p class="note">{{ book.note }}</p>
+</div>
+<div class="art" aria-hidden="true">{{ matrix_svg|safe }}</div>
+</div>
+</section>
+
+<section class="section" id="teaching" aria-labelledby="teach-h">
+<div class="wrap">
+<h2 class="h2" id="teach-h">Teaching</h2>
+<p class="lead">{{ teaching.intro }}</p>
+<div class="courses">
+{%- for c in teaching.courses %}
+<div class="course">
+<h3>{{ c.name }}</h3>
+<p>{{ c.programme }}{% if c.role %} · {{ c.role }}{% endif %}</p>
+<a class="more" href="/teaching/#{{ c.slug }}" aria-label="Materials for {{ c.name }}">Materials →</a>
+</div>
+{%- endfor %}
+</div>
+<div class="two-col">
+<div>
+<h3 class="label">Workshops and short courses</h3>
+<p class="plain-list">{% for w in teaching.workshops %}{{ w }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
+</div>
+<div>
+<h3 class="label">PhD supervision</h3>
+<p class="plain-list">{% for w in teaching.phd %}{{ w }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section alt" id="archive" aria-labelledby="archive-h">
+<div class="wrap split">
+<figure>
+<img src="/assets/img/{{ archive.image }}" alt="{{ archive.alt }}" width="{{ img[archive.image].w }}" height="{{ img[archive.image].h }}" loading="lazy">
+<figcaption>{{ archive.caption }}</figcaption>
+</figure>
+<div class="text">
+<p class="eyebrow">{{ archive.label }}</p>
+<h2 id="archive-h">{{ archive.title }}</h2>
+<p>{{ archive.text|safe }}</p>
+{%- set alinks = archive.links|selectattr('url')|list %}
+{%- if alinks %}
+<div class="links">{% for l in alinks %}<a class="more" href="{{ l.url }}">{{ l.text }} →</a>{% endfor %}</div>
+{%- endif %}
+</div>
+</div>
+</section>
+
+<section class="section" id="projects" aria-labelledby="proj-h">
+<div class="wrap">
+<h2 class="h2" id="proj-h">Projects</h2>
+<div class="proj-cols">
+<div>
+<h3 class="label">Ongoing</h3>
+{%- for p in projects.ongoing %}
+<div class="proj">
+<p class="name">{{ p.name }}</p>
+<p class="text">{{ p.text }}</p>
+<p class="meta">{{ p.meta }}</p>
+</div>
+{%- endfor %}
+</div>
+<div>
+<h3 class="label">Recent</h3>
+{%- for p in projects.recent %}
+<div class="proj small"><p class="name">{{ p.name }}</p><p class="meta">{{ p.meta }}</p></div>
+{%- endfor %}
+</div>
+</div>
+<p class="proj-note">{{ projects.note }}</p>
+</div>
+</section>
+
+<section class="section alt" id="outreach" aria-labelledby="out-h">
+<div class="wrap">
+<h2 class="h2" id="out-h">Outreach and media</h2>
+{%- set f = outreach.feature %}
+<div class="feature">
+<figure>
+<img src="/assets/img/{{ f.image }}" alt="{{ f.alt }}" width="{{ img[f.image].w }}" height="{{ img[f.image].h }}" loading="lazy">
+<figcaption>{{ f.caption }}</figcaption>
+</figure>
+<div class="text">
+<p class="eyebrow">{{ f.label }}</p>
+<h3{% if f.lang %} lang="{{ f.lang }}"{% endif %}>{{ f.title }}</h3>
+<p>{{ f.text }}</p>
+{%- if f.url %}<a class="more" href="{{ f.url }}">{{ f.link_text }} →</a>{% endif %}
+</div>
+</div>
+<div class="orows">
+{%- for r in outreach.rows %}
+<div class="orow"><span class="kind">{{ r.kind }}</span><p>{{ r.text|safe }}{% if r.url %} · <a href="{{ r.url }}">{{ r.link_text or 'Link' }}</a>{% endif %}</p>
+{%- if r.image %}<img src="/assets/img/{{ r.image }}" alt="{{ r.alt }}" width="{{ img[r.image].w }}" height="{{ img[r.image].h }}" loading="lazy">{% endif %}</div>
+{%- endfor %}
+</div>
+</div>
+</section>
+{% endblock %}

@@ -1,0 +1,34 @@
+# Teaching. "slug" is the anchor on the Teaching page (and the folder name for materials:
+# teaching/<slug>/). Materials are listed under each course; leave "materials" empty until
+# there is something to share.
+year: 2026–27
+intro: >-
+  My courses in 2026–27. Slides, problem sets and readings are free to reuse with credit under
+  a Creative Commons licence (CC BY-NC 4.0).
+courses:
+  - name: Labour Economics
+    slug: labour-economics
+    programme: BSc Labour Relations and Human Resources
+    role: course coordinator
+    name_es: Economía Laboral
+    materials: []
+  - name: Economic Analysis of Tourism
+    slug: economic-analysis-of-tourism
+    programme: BSc Tourism
+    role: course coordinator
+    name_es: Análisis Económico del Turismo
+    materials: []
+  - name: Microeconomics
+    slug: microeconomics
+    programme: "MSc in Economics: Instruments of Economic Analysis"
+    name_es: Microeconomía
+    materials: []
+# Example of a material entry, for later:
+#   materials:
+#     - {title: "Topic 1. The labour market", file: /teaching/labour-economics/topic-1.pdf, kind: Slides}
+workshops:
+  - "“You can do it! (with Input–Output)”, a hands-on introduction to input–output analysis · City-REDI, 2020"
+  - "“Input–Output Analysis: Past, Present and Future” · PhD programme, University of Macerata, 2018"
+phd:
+  - M. C. Vilariño-López, Santiago de Compostela, 2023 (co-supervised)
+  - Currently co-supervising V. Llaneza Menéndez (Oviedo) and R. Zhang (Barcelona)

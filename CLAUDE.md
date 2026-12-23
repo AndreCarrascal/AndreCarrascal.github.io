@@ -1,0 +1,87 @@
+# Instrucciones para Claude · web personal de André Carrascal-Incera
+
+Este repositorio es la web académica de André Carrascal-Incera (Profesor Titular de Economía,
+Universidad de Oviedo), publicada con GitHub Pages en **https://andrecarrascal.github.io**.
+André pide los cambios desde el chat; Claude los hace aquí y los sube.
+
+- **Idioma:** André escribe en español; respóndele siempre en español. El contenido de la web
+  está en inglés (hay una versión en español pendiente: ver «Pendiente»).
+- **Tono de las respuestas:** breve; di qué cambiaste y dónde se ve. Nada de jerga técnica
+  innecesaria.
+
+## Cómo funciona
+
+El contenido vive en archivos de datos; las páginas HTML se generan con un script.
+
+| Para cambiar…                         | Edita                          |
+|---------------------------------------|--------------------------------|
+| Nombre, bio, email, perfiles, cargos  | `src/data/site.yml`            |
+| Noticias de la portada                | `src/data/news.yml`            |
+| Publicaciones (lista completa y portada) | `src/data/publications.yml` |
+| Líneas de investigación               | `src/data/research.yml`        |
+| Docencia y materiales                 | `src/data/teaching.yml`        |
+| Proyectos                             | `src/data/projects.yml`        |
+| Difusión y medios                     | `src/data/outreach.yml`        |
+| Libro online                          | `src/data/book.yml`            |
+| Archivo histórico IIOA                | `src/data/archive.yml`         |
+| Diseño (colores, tamaños)             | `assets/css/site.css`          |
+| Estructura de las páginas             | `src/templates/*.html`         |
+
+Cada archivo `.yml` explica sus campos en los comentarios del principio.
+
+### Pasos para cualquier cambio
+
+1. Edita el `.yml` (o la plantilla) que corresponda.
+2. Genera la web desde la raíz del repositorio:
+   ```
+   pip install -r src/requirements.txt   # solo la primera vez en cada sesión, con --break-system-packages si hace falta
+   python3 src/build.py
+   ```
+   El script se para y dice qué falta si un dato está mal (p. ej. una imagen que no existe).
+3. Revisa el resultado: sirve la carpeta en local (`python3 -m http.server`) y haz una captura
+   con Playwright/Chrome si el cambio es visual. Comprueba también el móvil (390 px de ancho).
+4. Haz commit de **todo** (datos + HTML generado) con un mensaje claro y súbelo a `main`.
+   GitHub Pages publica en uno o dos minutos.
+5. Dile a André qué cambiaste.
+
+Nunca edites a mano `index.html`, `publications/index.html`, `teaching/index.html`, `404.html`
+ni `sitemap.xml`: se sobrescriben al generar.
+
+## Cuándo subir directamente y cuándo enseñar antes
+
+- **Cambios pequeños → directamente:** añadir una noticia, una publicación, un DOI, un enlace,
+  un material de clase, corregir una errata, actualizar un cargo. Súbelo y avisa.
+- **Cambios grandes → enseña antes y espera su visto bueno:** secciones o páginas nuevas,
+  cambios de diseño, quitar contenido, reorganizar, muchos cambios a la vez, o cualquier cosa
+  en la que dudes. Enséñale capturas y pregunta antes de subir.
+
+## Reglas de contenido
+
+- **Privacidad:** no publiques nunca DNI, teléfono personal, domicilio, fecha de nacimiento ni
+  datos de terceros que no sean públicos. Solo el email y la dirección institucionales.
+- **Fotos:** guárdalas en `assets/img/`, como máximo 1200 px de ancho, JPEG calidad ~82 y
+  **sin metadatos EXIF/GPS**. Escribe siempre un texto alternativo (`alt`) que describa la
+  foto. Si la foto es de prensa o de un fotógrafo, pon el crédito y recuerda a André que
+  confirme que puede usarla.
+- **Publicaciones:** usa el DOI siempre que exista (compruébalo, no lo inventes). Si no hay DOI,
+  usa `url`; si no hay ninguno, déjalo sin enlace. Para que salga en la portada, pon `home:` con
+  su posición.
+- **Noticias:** la más reciente arriba. Las cuatro primeras con foto salen como tarjetas.
+- **Materiales docentes:** PDF en `teaching/<slug-de-la-asignatura>/` y una entrada en
+  `materials:` de esa asignatura en `teaching.yml`. Licencia CC BY-NC 4.0 (ver `LICENSE.md`).
+  Si André no lo indica, añade en la portada del PDF la línea «© André Carrascal-Incera ·
+  CC BY-NC 4.0 · andrecarrascal.github.io».
+- **Código y datos de artículos:** cada artículo va en su propio repositorio de GitHub, conectado
+  a Zenodo para tener DOI. Cuando exista, pon `code: 10.5281/zenodo.NNNN` en la publicación.
+
+## Pendiente (a fecha de diciembre de 2026)
+
+- CV en PDF público (sin datos personales) → `assets/docs/` y `cv:` en `site.yml`.
+- Versión en español (`/es/`) con selector EN/ES.
+- Libro online «Input–Output and Spatial Inequality» (título y capítulos son una propuesta).
+- DOI del artículo de *Humanities and Social Sciences Communications* (2026) y enlaces de los
+  informes (Observatorio REGIOlab Nº 73 y 79, C_InnovA Nº 01, 08, 10, 13), de la página del
+  archivo IIOA y del catálogo de la exposición.
+- Diapositivas de la conferencia de Neiva (solo si André quiere publicarlas).
+- Materiales de las asignaturas 2026–27.
+- Aviso y botón en la web antigua de Google Sites apuntando a la nueva (lo hace André).

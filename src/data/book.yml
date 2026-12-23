@@ -1,0 +1,14 @@
+# The open online book (in preparation). Title and chapters are a proposal.
+label: Open online book · in preparation
+title: Input–Output and Spatial Inequality
+text: >-
+  A free, interactive introduction to input–output analysis and the geography of income, from
+  Leontief's first tables to how income travels between regions. Written for students, with
+  figures you can explore and data you can download.
+chapters:
+  - From Leontief to today
+  - Multipliers and linkages
+  - Building regional tables
+  - "How income is formed: Miyazawa"
+  - Interregional inequality
+note: Proposed chapters · first ones coming soon
