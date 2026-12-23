@@ -39,8 +39,11 @@
 <p class="plain-list">{% for w in teaching.workshops %}{{ w }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
 </div>
 <div>
-<h2 class="label">PhD supervision</h2>
-<p class="plain-list">{% for w in teaching.phd %}{{ w }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
+<h2 class="label">Supervision</h2>
+<p class="plain-list"><strong style="font-weight:600;color:var(--ink)">PhD:</strong> {% for w in teaching.phd %}{{ w }}{% if not loop.last %}; {% endif %}{% endfor %}.</p>
+{%- if teaching.theses %}
+<p class="plain-list" style="margin-top:10px">{{ teaching.theses }}</p>
+{%- endif %}
 </div>
 </div>
 

@@ -90,6 +90,7 @@ p{margin:0}
 <h2>Teaching</h2>
 {{ rows(cv.teaching_history) }}
 <div class="row"><span class="y">PhD</span><span class="t">{% for w in teaching.phd %}{{ w }}{% if not loop.last %}; {% endif %}{% endfor %}</span></div>
+{%- if teaching.theses %}<div class="row"><span class="y">TFG/TFM</span><span class="t">{{ teaching.theses }}</span></div>{% endif %}
 <div class="row"><span class="y">courses</span><span class="t">{% for w in teaching.workshops %}{{ w }}{% if not loop.last %}; {% endif %}{% endfor %}</span></div>
 
 <h2>Service to the profession</h2>
